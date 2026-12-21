@@ -1,0 +1,549 @@
+[2026-12-17 14:11:08] watcher start: waiting for v9 export pid 2679733, then finetune (no GPU used while waiting)
+[2026-12-17 14:21:38] export gone total_episodes=487 expected=487
+[2026-12-17 14:21:38] finetune found pid=2760853 out=top1_moe_act/runs/twohandedsortv9_final
+[2026-12-17 14:36:35] watcher-v2 start: wait for finetune reaching 240000 steps (no GPU used while waiting)
+[2026-12-17 14:36:35] train pid=2760853 out=top1_moe_act/runs/twohandedsortv9_final
+[2026-12-17 15:37:37] no-train out=top1_moe_act/runs/twohandedsortv9_final last=180000 target=180000
+[2026-12-17 15:38:07] train pid=1191465 out=top1_moe_act/runs/twohandedsortv9_final_long
+[2026-12-17 17:32:11] finetune complete at 240000: out=top1_moe_act/runs/twohandedsortv9_final_long
+[2026-12-17 17:32:21] extraction start ckpt=top1_moe_act/runs/twohandedsortv9_final_long/checkpoints/last -> top1_moe_act/router_features/v9_from_twohandedsortv9_final_long
+[1/487] episode 0 (train) frames=562 elapsed=15s
+[2/487] episode 1 (train) frames=581 elapsed=30s
+[3/487] episode 2 (val) frames=564 elapsed=45s
+[4/487] episode 3 (train) frames=578 elapsed=60s
+[5/487] episode 4 (train) frames=577 elapsed=75s
+[6/487] episode 5 (val) frames=585 elapsed=91s
+[7/487] episode 6 (train) frames=572 elapsed=106s
+[8/487] episode 7 (train) frames=559 elapsed=119s
+[9/487] episode 8 (train) frames=593 elapsed=134s
+[10/487] episode 9 (train) frames=593 elapsed=150s
+[11/487] episode 10 (train) frames=601 elapsed=166s
+[12/487] episode 11 (train) frames=586 elapsed=180s
+[13/487] episode 12 (train) frames=569 elapsed=194s
+[14/487] episode 13 (train) frames=592 elapsed=209s
+[15/487] episode 14 (train) frames=595 elapsed=223s
+[16/487] episode 15 (val) frames=572 elapsed=238s
+[17/487] episode 16 (train) frames=580 elapsed=252s
+[18/487] episode 17 (train) frames=610 elapsed=267s
+[19/487] episode 18 (train) frames=575 elapsed=282s
+[20/487] episode 19 (train) frames=595 elapsed=298s
+[21/487] episode 20 (train) frames=584 elapsed=312s
+[22/487] episode 21 (train) frames=587 elapsed=326s
+[23/487] episode 22 (train) frames=598 elapsed=342s
+[24/487] episode 23 (train) frames=559 elapsed=358s
+[25/487] episode 24 (train) frames=568 elapsed=373s
+[26/487] episode 25 (train) frames=583 elapsed=389s
+[27/487] episode 26 (train) frames=589 elapsed=400s
+[28/487] episode 27 (train) frames=587 elapsed=412s
+[29/487] episode 28 (train) frames=583 elapsed=427s
+[30/487] episode 29 (train) frames=559 elapsed=442s
+[31/487] episode 30 (train) frames=589 elapsed=458s
+[32/487] episode 31 (train) frames=578 elapsed=473s
+[33/487] episode 32 (train) frames=574 elapsed=489s
+[34/487] episode 33 (train) frames=566 elapsed=503s
+[35/487] episode 34 (train) frames=568 elapsed=519s
+[36/487] episode 35 (train) frames=562 elapsed=533s
+[37/487] episode 36 (train) frames=560 elapsed=548s
+[38/487] episode 37 (train) frames=574 elapsed=563s
+[39/487] episode 38 (train) frames=584 elapsed=578s
+[40/487] episode 39 (train) frames=589 elapsed=593s
+[41/487] episode 40 (train) frames=588 elapsed=609s
+[42/487] episode 41 (val) frames=579 elapsed=625s
+[43/487] episode 42 (train) frames=556 elapsed=640s
+[44/487] episode 43 (train) frames=572 elapsed=655s
+[45/487] episode 44 (train) frames=558 elapsed=670s
+[46/487] episode 45 (train) frames=570 elapsed=685s
+[47/487] episode 46 (train) frames=590 elapsed=700s
+[48/487] episode 47 (train) frames=555 elapsed=715s
+[49/487] episode 48 (train) frames=584 elapsed=730s
+[50/487] episode 49 (train) frames=561 elapsed=746s
+[51/487] episode 50 (train) frames=591 elapsed=761s
+[52/487] episode 51 (train) frames=587 elapsed=777s
+[53/487] episode 52 (train) frames=563 elapsed=792s
+[54/487] episode 53 (train) frames=591 elapsed=808s
+[55/487] episode 54 (val) frames=585 elapsed=823s
+[56/487] episode 55 (train) frames=552 elapsed=838s
+[57/487] episode 56 (train) frames=604 elapsed=854s
+[58/487] episode 57 (train) frames=558 elapsed=870s
+[59/487] episode 58 (train) frames=570 elapsed=885s
+[60/487] episode 59 (train) frames=610 elapsed=901s
+[61/487] episode 60 (train) frames=556 elapsed=916s
+[62/487] episode 61 (train) frames=579 elapsed=931s
+[63/487] episode 62 (train) frames=585 elapsed=947s
+[64/487] episode 63 (val) frames=582 elapsed=962s
+[65/487] episode 64 (train) frames=557 elapsed=977s
+[66/487] episode 65 (train) frames=577 elapsed=993s
+[67/487] episode 66 (train) frames=585 elapsed=1008s
+[68/487] episode 67 (train) frames=562 elapsed=1023s
+[69/487] episode 68 (train) frames=591 elapsed=1039s
+[70/487] episode 69 (train) frames=576 elapsed=1054s
+[71/487] episode 70 (train) frames=582 elapsed=1069s
+[72/487] episode 71 (train) frames=563 elapsed=1084s
+[73/487] episode 72 (train) frames=556 elapsed=1099s
+[74/487] episode 73 (train) frames=580 elapsed=1114s
+[75/487] episode 74 (train) frames=569 elapsed=1129s
+[76/487] episode 75 (val) frames=576 elapsed=1144s
+[77/487] episode 76 (train) frames=559 elapsed=1159s
+[78/487] episode 77 (train) frames=579 elapsed=1174s
+[79/487] episode 78 (train) frames=576 elapsed=1189s
+[80/487] episode 79 (train) frames=590 elapsed=1202s
+[81/487] episode 80 (train) frames=604 elapsed=1217s
+[82/487] episode 81 (train) frames=581 elapsed=1232s
+[83/487] episode 82 (train) frames=592 elapsed=1248s
+[84/487] episode 83 (val) frames=578 elapsed=1264s
+[85/487] episode 84 (train) frames=555 elapsed=1278s
+[86/487] episode 85 (train) frames=609 elapsed=1294s
+[87/487] episode 86 (train) frames=566 elapsed=1310s
+[88/487] episode 87 (train) frames=553 elapsed=1324s
+[89/487] episode 88 (val) frames=572 elapsed=1340s
+[90/487] episode 89 (train) frames=587 elapsed=1355s
+[91/487] episode 90 (train) frames=583 elapsed=1371s
+[92/487] episode 91 (train) frames=571 elapsed=1386s
+[93/487] episode 92 (train) frames=566 elapsed=1401s
+[94/487] episode 93 (train) frames=595 elapsed=1417s
+[95/487] episode 94 (val) frames=586 elapsed=1433s
+[96/487] episode 95 (train) frames=579 elapsed=1449s
+[97/487] episode 96 (train) frames=586 elapsed=1464s
+[98/487] episode 97 (train) frames=604 elapsed=1481s
+[99/487] episode 98 (val) frames=564 elapsed=1496s
+[100/487] episode 99 (train) frames=555 elapsed=1511s
+[101/487] episode 100 (train) frames=563 elapsed=1526s
+[102/487] episode 101 (train) frames=578 elapsed=1541s
+[103/487] episode 102 (train) frames=578 elapsed=1557s
+[104/487] episode 103 (val) frames=578 elapsed=1573s
+[105/487] episode 104 (train) frames=590 elapsed=1588s
+[106/487] episode 105 (train) frames=574 elapsed=1603s
+[107/487] episode 106 (train) frames=585 elapsed=1618s
+[108/487] episode 107 (train) frames=574 elapsed=1634s
+[109/487] episode 108 (train) frames=581 elapsed=1649s
+[110/487] episode 109 (train) frames=568 elapsed=1664s
+[111/487] episode 110 (train) frames=569 elapsed=1679s
+[112/487] episode 111 (train) frames=589 elapsed=1695s
+[113/487] episode 112 (train) frames=576 elapsed=1710s
+[114/487] episode 113 (train) frames=570 elapsed=1726s
+[115/487] episode 114 (train) frames=586 elapsed=1741s
+[116/487] episode 115 (train) frames=598 elapsed=1757s
+[117/487] episode 116 (train) frames=589 elapsed=1772s
+[118/487] episode 117 (train) frames=565 elapsed=1788s
+[119/487] episode 118 (train) frames=579 elapsed=1803s
+[120/487] episode 119 (val) frames=580 elapsed=1818s
+[121/487] episode 120 (train) frames=584 elapsed=1834s
+[122/487] episode 121 (train) frames=575 elapsed=1849s
+[123/487] episode 122 (train) frames=584 elapsed=1865s
+[124/487] episode 123 (train) frames=577 elapsed=1880s
+[125/487] episode 124 (train) frames=560 elapsed=1895s
+[126/487] episode 125 (train) frames=602 elapsed=1911s
+[127/487] episode 126 (train) frames=597 elapsed=1926s
+[128/487] episode 127 (train) frames=561 elapsed=1941s
+[129/487] episode 128 (train) frames=578 elapsed=1957s
+[130/487] episode 129 (train) frames=576 elapsed=1972s
+[131/487] episode 130 (train) frames=600 elapsed=1988s
+[132/487] episode 131 (train) frames=592 elapsed=2004s
+[133/487] episode 132 (train) frames=575 elapsed=2019s
+[134/487] episode 133 (val) frames=582 elapsed=2034s
+[135/487] episode 134 (train) frames=584 elapsed=2050s
+[136/487] episode 135 (train) frames=575 elapsed=2065s
+[137/487] episode 136 (train) frames=565 elapsed=2080s
+[138/487] episode 137 (train) frames=593 elapsed=2094s
+[139/487] episode 138 (train) frames=566 elapsed=2107s
+[140/487] episode 139 (train) frames=575 elapsed=2123s
+[141/487] episode 140 (train) frames=580 elapsed=2138s
+[142/487] episode 141 (train) frames=603 elapsed=2154s
+[143/487] episode 142 (train) frames=562 elapsed=2170s
+[144/487] episode 143 (train) frames=586 elapsed=2185s
+[145/487] episode 144 (train) frames=575 elapsed=2201s
+[146/487] episode 145 (train) frames=586 elapsed=2216s
+[147/487] episode 146 (train) frames=584 elapsed=2232s
+[148/487] episode 147 (train) frames=586 elapsed=2248s
+[149/487] episode 148 (train) frames=590 elapsed=2263s
+[150/487] episode 149 (train) frames=568 elapsed=2279s
+[151/487] episode 150 (train) frames=563 elapsed=2293s
+[152/487] episode 151 (train) frames=596 elapsed=2309s
+[153/487] episode 152 (train) frames=582 elapsed=2325s
+[154/487] episode 153 (train) frames=578 elapsed=2340s
+[155/487] episode 154 (train) frames=595 elapsed=2356s
+[156/487] episode 155 (train) frames=566 elapsed=2371s
+[157/487] episode 156 (train) frames=578 elapsed=2387s
+[158/487] episode 157 (train) frames=564 elapsed=2402s
+[159/487] episode 158 (train) frames=584 elapsed=2417s
+[160/487] episode 159 (train) frames=600 elapsed=2433s
+[161/487] episode 160 (train) frames=580 elapsed=2449s
+[162/487] episode 161 (train) frames=572 elapsed=2464s
+[163/487] episode 162 (val) frames=576 elapsed=2479s
+[164/487] episode 163 (train) frames=575 elapsed=2494s
+[165/487] episode 164 (train) frames=602 elapsed=2510s
+[166/487] episode 165 (train) frames=600 elapsed=2526s
+[167/487] episode 166 (val) frames=573 elapsed=2541s
+[168/487] episode 167 (val) frames=603 elapsed=2557s
+[169/487] episode 168 (train) frames=588 elapsed=2572s
+[170/487] episode 169 (train) frames=584 elapsed=2588s
+[171/487] episode 170 (train) frames=582 elapsed=2603s
+[172/487] episode 171 (train) frames=578 elapsed=2618s
+[173/487] episode 172 (train) frames=608 elapsed=2634s
+[174/487] episode 173 (train) frames=587 elapsed=2650s
+[175/487] episode 174 (train) frames=583 elapsed=2665s
+[176/487] episode 175 (train) frames=571 elapsed=2680s
+[177/487] episode 176 (train) frames=572 elapsed=2695s
+[178/487] episode 177 (train) frames=585 elapsed=2711s
+[179/487] episode 178 (train) frames=562 elapsed=2726s
+[180/487] episode 179 (train) frames=571 elapsed=2741s
+[181/487] episode 180 (train) frames=577 elapsed=2756s
+[182/487] episode 181 (train) frames=581 elapsed=2772s
+[183/487] episode 182 (train) frames=602 elapsed=2788s
+[184/487] episode 183 (train) frames=602 elapsed=2804s
+[185/487] episode 184 (train) frames=564 elapsed=2819s
+[186/487] episode 185 (train) frames=602 elapsed=2834s
+[187/487] episode 186 (train) frames=561 elapsed=2849s
+[188/487] episode 187 (train) frames=604 elapsed=2865s
+[189/487] episode 188 (train) frames=588 elapsed=2880s
+[190/487] episode 189 (train) frames=583 elapsed=2896s
+[191/487] episode 190 (train) frames=588 elapsed=2909s
+[192/487] episode 191 (train) frames=588 elapsed=2920s
+[193/487] episode 192 (train) frames=595 elapsed=2935s
+[194/487] episode 193 (train) frames=554 elapsed=2949s
+[195/487] episode 194 (train) frames=588 elapsed=2965s
+[196/487] episode 195 (train) frames=558 elapsed=2980s
+[197/487] episode 196 (train) frames=582 elapsed=2996s
+[198/487] episode 197 (train) frames=598 elapsed=3010s
+[199/487] episode 198 (train) frames=584 elapsed=3024s
+[200/487] episode 199 (val) frames=560 elapsed=3040s
+[201/487] episode 200 (train) frames=604 elapsed=3056s
+[202/487] episode 201 (train) frames=581 elapsed=3071s
+[203/487] episode 202 (train) frames=602 elapsed=3085s
+[204/487] episode 203 (train) frames=592 elapsed=3100s
+[205/487] episode 204 (train) frames=586 elapsed=3114s
+[206/487] episode 205 (train) frames=552 elapsed=3122s
+[207/487] episode 206 (train) frames=560 elapsed=3131s
+[208/487] episode 207 (train) frames=599 elapsed=3140s
+[209/487] episode 208 (val) frames=557 elapsed=3149s
+[210/487] episode 209 (train) frames=580 elapsed=3158s
+[211/487] episode 210 (train) frames=586 elapsed=3167s
+[212/487] episode 211 (train) frames=597 elapsed=3177s
+[213/487] episode 212 (train) frames=585 elapsed=3186s
+[214/487] episode 213 (train) frames=561 elapsed=3194s
+[215/487] episode 214 (train) frames=577 elapsed=3203s
+[216/487] episode 215 (train) frames=590 elapsed=3213s
+[217/487] episode 216 (train) frames=571 elapsed=3222s
+[218/487] episode 217 (train) frames=575 elapsed=3231s
+[219/487] episode 218 (train) frames=591 elapsed=3240s
+[220/487] episode 219 (val) frames=593 elapsed=3249s
+[221/487] episode 220 (train) frames=597 elapsed=3258s
+[222/487] episode 221 (train) frames=563 elapsed=3267s
+[223/487] episode 222 (train) frames=594 elapsed=3276s
+[224/487] episode 223 (val) frames=580 elapsed=3286s
+[225/487] episode 224 (train) frames=584 elapsed=3295s
+[226/487] episode 225 (val) frames=583 elapsed=3304s
+[227/487] episode 226 (train) frames=586 elapsed=3313s
+[228/487] episode 227 (train) frames=577 elapsed=3322s
+[229/487] episode 228 (train) frames=580 elapsed=3331s
+[230/487] episode 229 (train) frames=558 elapsed=3340s
+[231/487] episode 230 (train) frames=564 elapsed=3348s
+[232/487] episode 231 (train) frames=573 elapsed=3357s
+[233/487] episode 232 (val) frames=595 elapsed=3366s
+[234/487] episode 233 (train) frames=594 elapsed=3375s
+[235/487] episode 234 (train) frames=553 elapsed=3384s
+[236/487] episode 235 (val) frames=595 elapsed=3393s
+[237/487] episode 236 (train) frames=586 elapsed=3403s
+[238/487] episode 237 (train) frames=596 elapsed=3412s
+[239/487] episode 238 (train) frames=560 elapsed=3421s
+[240/487] episode 239 (train) frames=5095 elapsed=3500s
+[241/487] episode 240 (train) frames=562 elapsed=3509s
+[242/487] episode 241 (train) frames=582 elapsed=3518s
+[243/487] episode 242 (train) frames=592 elapsed=3528s
+[244/487] episode 243 (train) frames=579 elapsed=3537s
+[245/487] episode 244 (train) frames=580 elapsed=3546s
+[246/487] episode 245 (train) frames=581 elapsed=3555s
+[247/487] episode 246 (val) frames=577 elapsed=3565s
+[248/487] episode 247 (train) frames=559 elapsed=3574s
+[249/487] episode 248 (train) frames=589 elapsed=3583s
+[250/487] episode 249 (train) frames=565 elapsed=3592s
+[251/487] episode 250 (train) frames=560 elapsed=3600s
+[252/487] episode 251 (train) frames=568 elapsed=3609s
+[253/487] episode 252 (train) frames=563 elapsed=3618s
+[254/487] episode 253 (train) frames=584 elapsed=3628s
+[255/487] episode 254 (train) frames=559 elapsed=3637s
+[256/487] episode 255 (train) frames=571 elapsed=3646s
+[257/487] episode 256 (train) frames=577 elapsed=3655s
+[258/487] episode 257 (train) frames=578 elapsed=3664s
+[259/487] episode 258 (train) frames=593 elapsed=3673s
+[260/487] episode 259 (train) frames=592 elapsed=3682s
+[261/487] episode 260 (train) frames=554 elapsed=3691s
+[262/487] episode 261 (train) frames=566 elapsed=3700s
+[263/487] episode 262 (val) frames=561 elapsed=3708s
+[264/487] episode 263 (train) frames=563 elapsed=3717s
+[265/487] episode 264 (train) frames=604 elapsed=3727s
+[266/487] episode 265 (train) frames=573 elapsed=3735s
+[267/487] episode 266 (train) frames=580 elapsed=3744s
+[268/487] episode 267 (train) frames=585 elapsed=3753s
+[269/487] episode 268 (train) frames=594 elapsed=3762s
+[270/487] episode 269 (val) frames=576 elapsed=3771s
+[271/487] episode 270 (train) frames=562 elapsed=3780s
+[272/487] episode 271 (train) frames=586 elapsed=3789s
+[273/487] episode 272 (train) frames=593 elapsed=3798s
+[274/487] episode 273 (train) frames=566 elapsed=3807s
+[275/487] episode 274 (train) frames=584 elapsed=3816s
+[276/487] episode 275 (train) frames=582 elapsed=3825s
+[277/487] episode 276 (train) frames=565 elapsed=3834s
+[278/487] episode 277 (train) frames=580 elapsed=3843s
+[279/487] episode 278 (train) frames=589 elapsed=3852s
+[280/487] episode 279 (train) frames=580 elapsed=3861s
+[281/487] episode 280 (train) frames=581 elapsed=3870s
+[282/487] episode 281 (train) frames=554 elapsed=3879s
+[283/487] episode 282 (train) frames=563 elapsed=3888s
+[284/487] episode 283 (train) frames=577 elapsed=3897s
+[285/487] episode 284 (val) frames=573 elapsed=3905s
+[286/487] episode 285 (train) frames=569 elapsed=3914s
+[287/487] episode 286 (train) frames=581 elapsed=3923s
+[288/487] episode 287 (train) frames=581 elapsed=3932s
+[289/487] episode 288 (train) frames=589 elapsed=3941s
+[290/487] episode 289 (train) frames=566 elapsed=3950s
+[291/487] episode 290 (train) frames=587 elapsed=3959s
+[292/487] episode 291 (train) frames=567 elapsed=3968s
+[293/487] episode 292 (train) frames=573 elapsed=3977s
+[294/487] episode 293 (train) frames=564 elapsed=3985s
+[295/487] episode 294 (train) frames=567 elapsed=3994s
+[296/487] episode 295 (train) frames=571 elapsed=4003s
+[297/487] episode 296 (train) frames=579 elapsed=4012s
+[298/487] episode 297 (train) frames=569 elapsed=4021s
+[299/487] episode 298 (train) frames=599 elapsed=4031s
+[300/487] episode 299 (val) frames=558 elapsed=4039s
+[301/487] episode 300 (train) frames=563 elapsed=4048s
+[302/487] episode 301 (train) frames=574 elapsed=4057s
+[303/487] episode 302 (train) frames=562 elapsed=4066s
+[304/487] episode 303 (train) frames=577 elapsed=4075s
+[305/487] episode 304 (train) frames=591 elapsed=4084s
+[306/487] episode 305 (train) frames=606 elapsed=4093s
+[307/487] episode 306 (train) frames=557 elapsed=4102s
+[308/487] episode 307 (train) frames=558 elapsed=4111s
+[309/487] episode 308 (val) frames=567 elapsed=4120s
+[310/487] episode 309 (train) frames=570 elapsed=4129s
+[311/487] episode 310 (val) frames=560 elapsed=4138s
+[312/487] episode 311 (train) frames=601 elapsed=4147s
+[313/487] episode 312 (train) frames=596 elapsed=4157s
+[314/487] episode 313 (train) frames=741 elapsed=4168s
+[315/487] episode 314 (train) frames=734 elapsed=4179s
+[316/487] episode 315 (train) frames=733 elapsed=4191s
+[317/487] episode 316 (val) frames=744 elapsed=4202s
+[318/487] episode 317 (train) frames=730 elapsed=4213s
+[319/487] episode 318 (train) frames=732 elapsed=4224s
+[320/487] episode 319 (train) frames=741 elapsed=4236s
+[321/487] episode 320 (train) frames=715 elapsed=4247s
+[322/487] episode 321 (train) frames=717 elapsed=4258s
+[323/487] episode 322 (train) frames=733 elapsed=4269s
+[324/487] episode 323 (train) frames=727 elapsed=4280s
+[325/487] episode 324 (train) frames=715 elapsed=4291s
+[326/487] episode 325 (train) frames=722 elapsed=4302s
+[327/487] episode 326 (val) frames=735 elapsed=4314s
+[328/487] episode 327 (train) frames=708 elapsed=4324s
+[329/487] episode 328 (train) frames=730 elapsed=4336s
+[330/487] episode 329 (train) frames=724 elapsed=4347s
+[331/487] episode 330 (train) frames=738 elapsed=4359s
+[332/487] episode 331 (train) frames=735 elapsed=4371s
+[333/487] episode 332 (train) frames=739 elapsed=4382s
+[334/487] episode 333 (train) frames=721 elapsed=4393s
+[335/487] episode 334 (train) frames=733 elapsed=4405s
+[336/487] episode 335 (train) frames=732 elapsed=4416s
+[337/487] episode 336 (train) frames=733 elapsed=4428s
+[338/487] episode 337 (val) frames=739 elapsed=4439s
+[339/487] episode 338 (train) frames=728 elapsed=4451s
+[340/487] episode 339 (train) frames=709 elapsed=4462s
+[341/487] episode 340 (train) frames=707 elapsed=4474s
+[342/487] episode 341 (train) frames=728 elapsed=4485s
+[343/487] episode 342 (train) frames=725 elapsed=4496s
+[344/487] episode 343 (val) frames=747 elapsed=4508s
+[345/487] episode 344 (train) frames=726 elapsed=4519s
+[346/487] episode 345 (train) frames=735 elapsed=4531s
+[347/487] episode 346 (train) frames=717 elapsed=4542s
+[348/487] episode 347 (train) frames=713 elapsed=4553s
+[349/487] episode 348 (val) frames=716 elapsed=4564s
+[350/487] episode 349 (train) frames=742 elapsed=4576s
+[351/487] episode 350 (train) frames=725 elapsed=4587s
+[352/487] episode 351 (train) frames=739 elapsed=4599s
+[353/487] episode 352 (train) frames=704 elapsed=4610s
+[354/487] episode 353 (train) frames=712 elapsed=4622s
+[355/487] episode 354 (train) frames=729 elapsed=4633s
+[356/487] episode 355 (train) frames=731 elapsed=4645s
+[357/487] episode 356 (train) frames=720 elapsed=4656s
+[358/487] episode 357 (train) frames=732 elapsed=4668s
+[359/487] episode 358 (val) frames=736 elapsed=4679s
+[360/487] episode 359 (train) frames=711 elapsed=4690s
+[361/487] episode 360 (train) frames=743 elapsed=4701s
+[362/487] episode 361 (train) frames=706 elapsed=4712s
+[363/487] episode 362 (val) frames=724 elapsed=4723s
+[364/487] episode 363 (train) frames=747 elapsed=4735s
+[365/487] episode 364 (train) frames=750 elapsed=4747s
+[366/487] episode 365 (train) frames=725 elapsed=4758s
+[367/487] episode 366 (train) frames=737 elapsed=4769s
+[368/487] episode 367 (train) frames=750 elapsed=4781s
+[369/487] episode 368 (train) frames=725 elapsed=4792s
+[370/487] episode 369 (train) frames=723 elapsed=4803s
+[371/487] episode 370 (train) frames=732 elapsed=4814s
+[372/487] episode 371 (train) frames=736 elapsed=4826s
+[373/487] episode 372 (val) frames=731 elapsed=4837s
+[374/487] episode 373 (train) frames=725 elapsed=4849s
+[375/487] episode 374 (train) frames=747 elapsed=4860s
+[376/487] episode 375 (val) frames=716 elapsed=4872s
+[377/487] episode 376 (train) frames=742 elapsed=4883s
+[378/487] episode 377 (train) frames=710 elapsed=4894s
+[379/487] episode 378 (train) frames=725 elapsed=4905s
+[380/487] episode 379 (train) frames=705 elapsed=4916s
+[381/487] episode 380 (train) frames=731 elapsed=4928s
+[382/487] episode 381 (val) frames=713 elapsed=4939s
+[383/487] episode 382 (train) frames=738 elapsed=4950s
+[384/487] episode 383 (train) frames=753 elapsed=4962s
+[385/487] episode 384 (train) frames=722 elapsed=4973s
+[386/487] episode 385 (train) frames=743 elapsed=4985s
+[387/487] episode 386 (train) frames=739 elapsed=4996s
+[388/487] episode 387 (train) frames=741 elapsed=5008s
+[389/487] episode 388 (train) frames=742 elapsed=5020s
+[390/487] episode 389 (train) frames=720 elapsed=5031s
+[391/487] episode 390 (train) frames=726 elapsed=5043s
+[392/487] episode 391 (train) frames=733 elapsed=5054s
+[393/487] episode 392 (train) frames=703 elapsed=5065s
+[394/487] episode 393 (train) frames=735 elapsed=5077s
+[395/487] episode 394 (train) frames=708 elapsed=5088s
+[396/487] episode 395 (train) frames=752 elapsed=5100s
+[397/487] episode 396 (train) frames=717 elapsed=5111s
+[398/487] episode 397 (train) frames=720 elapsed=5122s
+[399/487] episode 398 (train) frames=734 elapsed=5134s
+[400/487] episode 399 (train) frames=714 elapsed=5146s
+[401/487] episode 400 (train) frames=751 elapsed=5157s
+[402/487] episode 401 (train) frames=760 elapsed=5169s
+[403/487] episode 402 (train) frames=757 elapsed=5181s
+[404/487] episode 403 (train) frames=741 elapsed=5193s
+[405/487] episode 404 (train) frames=763 elapsed=5204s
+[406/487] episode 405 (train) frames=740 elapsed=5216s
+[407/487] episode 406 (train) frames=725 elapsed=5227s
+[408/487] episode 407 (train) frames=765 elapsed=5239s
+[409/487] episode 408 (val) frames=727 elapsed=5250s
+[410/487] episode 409 (train) frames=716 elapsed=5261s
+[411/487] episode 410 (train) frames=753 elapsed=5273s
+[412/487] episode 411 (train) frames=717 elapsed=5284s
+[413/487] episode 412 (train) frames=764 elapsed=5296s
+[414/487] episode 413 (train) frames=748 elapsed=5308s
+[415/487] episode 414 (train) frames=747 elapsed=5319s
+[416/487] episode 415 (train) frames=742 elapsed=5331s
+[417/487] episode 416 (train) frames=760 elapsed=5342s
+[418/487] episode 417 (train) frames=717 elapsed=5353s
+[419/487] episode 418 (val) frames=727 elapsed=5365s
+[420/487] episode 419 (train) frames=757 elapsed=5377s
+[421/487] episode 420 (train) frames=717 elapsed=5388s
+[422/487] episode 421 (train) frames=754 elapsed=5400s
+[423/487] episode 422 (train) frames=718 elapsed=5411s
+[424/487] episode 423 (train) frames=725 elapsed=5423s
+[425/487] episode 424 (train) frames=714 elapsed=5434s
+[426/487] episode 425 (train) frames=735 elapsed=5445s
+[427/487] episode 426 (train) frames=737 elapsed=5457s
+[428/487] episode 427 (train) frames=741 elapsed=5468s
+[429/487] episode 428 (train) frames=765 elapsed=5480s
+[430/487] episode 429 (val) frames=740 elapsed=5492s
+[431/487] episode 430 (train) frames=757 elapsed=5503s
+[432/487] episode 431 (train) frames=755 elapsed=5515s
+[433/487] episode 432 (train) frames=763 elapsed=5527s
+[434/487] episode 433 (train) frames=749 elapsed=5539s
+[435/487] episode 434 (train) frames=715 elapsed=5550s
+[436/487] episode 435 (train) frames=733 elapsed=5562s
+[437/487] episode 436 (train) frames=719 elapsed=5573s
+[438/487] episode 437 (train) frames=742 elapsed=5585s
+[439/487] episode 438 (train) frames=732 elapsed=5596s
+[440/487] episode 439 (train) frames=723 elapsed=5608s
+[441/487] episode 440 (train) frames=728 elapsed=5619s
+[442/487] episode 441 (train) frames=739 elapsed=5631s
+[443/487] episode 442 (train) frames=717 elapsed=5642s
+[444/487] episode 443 (val) frames=719 elapsed=5654s
+[445/487] episode 444 (train) frames=752 elapsed=5665s
+[446/487] episode 445 (train) frames=759 elapsed=5677s
+[447/487] episode 446 (train) frames=766 elapsed=5689s
+[448/487] episode 447 (train) frames=743 elapsed=5701s
+[449/487] episode 448 (train) frames=768 elapsed=5713s
+[450/487] episode 449 (train) frames=720 elapsed=5724s
+[451/487] episode 450 (train) frames=758 elapsed=5735s
+[452/487] episode 451 (train) frames=724 elapsed=5746s
+[453/487] episode 452 (train) frames=719 elapsed=5758s
+[454/487] episode 453 (train) frames=739 elapsed=5769s
+[455/487] episode 454 (train) frames=746 elapsed=5781s
+[456/487] episode 455 (train) frames=719 elapsed=5792s
+[457/487] episode 456 (train) frames=735 elapsed=5803s
+[458/487] episode 457 (train) frames=719 elapsed=5814s
+[459/487] episode 458 (train) frames=722 elapsed=5826s
+[460/487] episode 459 (train) frames=756 elapsed=5837s
+[461/487] episode 460 (train) frames=743 elapsed=5848s
+[462/487] episode 461 (train) frames=721 elapsed=5860s
+[463/487] episode 462 (train) frames=731 elapsed=5871s
+[464/487] episode 463 (train) frames=717 elapsed=5882s
+[465/487] episode 464 (train) frames=721 elapsed=5893s
+[466/487] episode 465 (val) frames=722 elapsed=5905s
+[467/487] episode 466 (train) frames=720 elapsed=5916s
+[468/487] episode 467 (train) frames=715 elapsed=5927s
+[469/487] episode 468 (train) frames=758 elapsed=5939s
+[470/487] episode 469 (train) frames=734 elapsed=5951s
+[471/487] episode 470 (val) frames=733 elapsed=5962s
+[472/487] episode 471 (val) frames=746 elapsed=5974s
+[473/487] episode 472 (train) frames=736 elapsed=5985s
+[474/487] episode 473 (train) frames=740 elapsed=5997s
+[475/487] episode 474 (train) frames=717 elapsed=6008s
+[476/487] episode 475 (train) frames=742 elapsed=6019s
+[477/487] episode 476 (train) frames=740 elapsed=6031s
+[478/487] episode 477 (train) frames=754 elapsed=6043s
+[479/487] episode 478 (train) frames=768 elapsed=6055s
+[480/487] episode 479 (train) frames=715 elapsed=6067s
+[481/487] episode 480 (train) frames=745 elapsed=6078s
+[482/487] episode 481 (train) frames=753 elapsed=6090s
+[483/487] episode 482 (train) frames=720 elapsed=6102s
+[484/487] episode 483 (train) frames=729 elapsed=6113s
+[485/487] episode 484 (val) frames=731 elapsed=6125s
+[486/487] episode 485 (train) frames=714 elapsed=6136s
+[487/487] episode 486 (train) frames=741 elapsed=6148s
+wrote 487 episodes, 313165 frames to top1_moe_act/router_features/v9_from_twohandedsortv9_final_long in 6148s
+[2026-12-17 19:14:59] extraction exit=0
+[2026-12-17 19:14:59] head training start (epochs 30, best-val saved)
+487 cached episodes (313165 frames): 438 train / 49 val; input_dim=2048
+head params: 1.35M
+epoch 1/30 loss=0.0560 val head_acc=0.9651 trans_acc=0.8818 (old router 0.9623 / 0.8745) elapsed=12s
+epoch 2/30 loss=0.0212 val head_acc=0.9636 trans_acc=0.8793 (old router 0.9623 / 0.8745) elapsed=24s
+epoch 3/30 loss=0.0162 val head_acc=0.9658 trans_acc=0.8840 (old router 0.9623 / 0.8745) elapsed=36s
+epoch 4/30 loss=0.0152 val head_acc=0.9653 trans_acc=0.8851 (old router 0.9623 / 0.8745) elapsed=48s
+epoch 5/30 loss=0.0163 val head_acc=0.9635 trans_acc=0.8759 (old router 0.9623 / 0.8745) elapsed=60s
+epoch 6/30 loss=0.0133 val head_acc=0.9671 trans_acc=0.8859 (old router 0.9623 / 0.8745) elapsed=72s
+epoch 7/30 loss=0.0115 val head_acc=0.9668 trans_acc=0.8846 (old router 0.9623 / 0.8745) elapsed=84s
+epoch 8/30 loss=0.0089 val head_acc=0.9665 trans_acc=0.8837 (old router 0.9623 / 0.8745) elapsed=96s
+epoch 9/30 loss=0.0090 val head_acc=0.9665 trans_acc=0.8833 (old router 0.9623 / 0.8745) elapsed=108s
+epoch 10/30 loss=0.0088 val head_acc=0.9658 trans_acc=0.8828 (old router 0.9623 / 0.8745) elapsed=120s
+epoch 11/30 loss=0.0079 val head_acc=0.9669 trans_acc=0.8867 (old router 0.9623 / 0.8745) elapsed=132s
+epoch 12/30 loss=0.0062 val head_acc=0.9666 trans_acc=0.8873 (old router 0.9623 / 0.8745) elapsed=144s
+epoch 13/30 loss=0.0063 val head_acc=0.9671 trans_acc=0.8862 (old router 0.9623 / 0.8745) elapsed=156s
+epoch 14/30 loss=0.0063 val head_acc=0.9659 trans_acc=0.8851 (old router 0.9623 / 0.8745) elapsed=167s
+epoch 15/30 loss=0.0054 val head_acc=0.9664 trans_acc=0.8866 (old router 0.9623 / 0.8745) elapsed=179s
+epoch 16/30 loss=0.0047 val head_acc=0.9672 trans_acc=0.8882 (old router 0.9623 / 0.8745) elapsed=191s
+epoch 17/30 loss=0.0039 val head_acc=0.9675 trans_acc=0.8885 (old router 0.9623 / 0.8745) elapsed=203s
+epoch 18/30 loss=0.0035 val head_acc=0.9674 trans_acc=0.8865 (old router 0.9623 / 0.8745) elapsed=215s
+epoch 19/30 loss=0.0036 val head_acc=0.9678 trans_acc=0.8889 (old router 0.9623 / 0.8745) elapsed=227s
+epoch 20/30 loss=0.0031 val head_acc=0.9676 trans_acc=0.8886 (old router 0.9623 / 0.8745) elapsed=239s
+epoch 21/30 loss=0.0023 val head_acc=0.9676 trans_acc=0.8880 (old router 0.9623 / 0.8745) elapsed=251s
+epoch 22/30 loss=0.0022 val head_acc=0.9674 trans_acc=0.8875 (old router 0.9623 / 0.8745) elapsed=263s
+epoch 23/30 loss=0.0021 val head_acc=0.9675 trans_acc=0.8881 (old router 0.9623 / 0.8745) elapsed=275s
+epoch 24/30 loss=0.0018 val head_acc=0.9670 trans_acc=0.8861 (old router 0.9623 / 0.8745) elapsed=287s
+epoch 25/30 loss=0.0015 val head_acc=0.9674 trans_acc=0.8880 (old router 0.9623 / 0.8745) elapsed=299s
+epoch 26/30 loss=0.0015 val head_acc=0.9677 trans_acc=0.8888 (old router 0.9623 / 0.8745) elapsed=311s
+epoch 27/30 loss=0.0013 val head_acc=0.9676 trans_acc=0.8885 (old router 0.9623 / 0.8745) elapsed=324s
+epoch 28/30 loss=0.0012 val head_acc=0.9676 trans_acc=0.8884 (old router 0.9623 / 0.8745) elapsed=335s
+epoch 29/30 loss=0.0013 val head_acc=0.9675 trans_acc=0.8881 (old router 0.9623 / 0.8745) elapsed=348s
+epoch 30/30 loss=0.0013 val head_acc=0.9676 trans_acc=0.8882 (old router 0.9623 / 0.8745) elapsed=360s
+best epoch 19/30: trans_acc=0.8889
+saved top1_moe_act/router_features/v9_from_twohandedsortv9_final_long/router_head.pt
+{
+  "head_acc": 0.9677905308464849,
+  "old_acc": 0.9623027259684361,
+  "head_transition_acc": 0.8889039793562407,
+  "old_transition_acc": 0.8745076735026484,
+  "head_per_class_acc": {
+    "0": 0.9546466037935785,
+    "1": 0.9731277533039647,
+    "2": 0.9767376286479628
+  },
+  "frames": 27880,
+  "transition_frames": 7363,
+  "episodes": 49
+}
+[2026-12-17 19:21:02] head training exit=0
+[2026-12-17 19:21:02] ALL DONE features=top1_moe_act/router_features/v9_from_twohandedsortv9_final_long head=top1_moe_act/router_features/v9_from_twohandedsortv9_final_long/router_head.pt

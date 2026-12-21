@@ -1,0 +1,55 @@
+{
+  "revision": "dd7364b4c075",
+  "env": {
+    "task": "specialist_sim.tasks.sort_pile.task:SortPile",
+    "fields": {
+      "colors": [
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "red",
+        "blue",
+        "red",
+        "red",
+        "red"
+      ],
+      "pinned": []
+    },
+    "cfg": {
+      "clock": {
+        "per_row": 40,
+        "per_action": 1,
+        "per_step": 1
+      },
+      "embodiment": "specialist_sim.embodiment:Floating",
+      "lenses": {},
+      "image_size": 360,
+      "supersample": 2,
+      "finger": [
+        116.0,
+        1.27
+      ],
+      "camera_latency": 0.0,
+      "driven": [
+        "right"
+      ],
+      "image_hands": [
+        "right"
+      ],
+      "autoreset": false
+    }
+  },
+  "n_episodes": 1,
+  "time_limit": 5.0,
+  "success_rate": 0.0,
+  "progress": 0.0,
+  "unstable_rate": 0.0,
+  "time_to_success": NaN,
+  "tracking_error": 0.2454065708209624,
+  "oracle_agreement": 0.0,
+  "experts": {
+    "0": "1"
+  }
+}

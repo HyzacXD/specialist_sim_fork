@@ -1,0 +1,248 @@
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/010000/pretrained_model
+Loading weights from local directory
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/student/.cache/warp/1.17.0
+Module specialist_sim.camera.kernels 6ff31b2 load on device 'cuda:0' took 0.86 ms  (cached)
+[act w1/2] act_v5_010000_fixed_0_19 seed 1 success 0 progress 0.50 sim 45.0s wall 51.7s
+[act w1/2] act_v5_010000_fixed_0_19 seed 2 success 0 progress 0.00 sim 17.3s wall 20.8s
+[act w1/2] act_v5_010000_fixed_0_19 seed 3 success 0 progress 0.50 sim 45.0s wall 47.3s
+[act w1/2] act_v5_010000_fixed_0_19 seed 4 success 1 progress 1.00 sim 14.8s wall 16.7s
+[act w1/2] act_v5_010000_fixed_0_19 seed 5 success 0 progress 0.00 sim 13.8s wall 16.2s
+[act w1/2] act_v5_010000_fixed_0_19 seed 6 success 0 progress 0.50 sim 45.0s wall 47.3s
+[act w1/2] act_v5_010000_fixed_0_19 seed 7 success 0 progress 0.00 sim 6.6s wall 8.0s
+[act w1/2] act_v5_010000_fixed_0_19 seed 8 success 0 progress 0.00 sim 45.0s wall 51.7s
+[act w1/2] act_v5_010000_fixed_0_19 seed 9 success 0 progress 0.50 sim 45.0s wall 47.4s
+[act w1/2] act_v5_010000_fixed_0_19 seed 10 success 0 progress 0.50 sim 45.0s wall 49.8s
+[act w1/2] act_v5_010000_fixed_0_19 seed 11 success 1 progress 1.00 sim 14.8s wall 18.9s
+[act w1/2] act_v5_010000_fixed_0_19 seed 12 success 0 progress 0.50 sim 45.0s wall 53.7s
+[act w1/2] act_v5_010000_fixed_0_19 seed 13 success 0 progress 0.50 sim 45.0s wall 52.6s
+[act w1/2] act_v5_010000_fixed_0_19 seed 14 success 1 progress 1.00 sim 13.5s wall 15.4s
+[act w1/2] act_v5_010000_fixed_0_19 seed 15 success 0 progress 0.50 sim 45.0s wall 53.8s
+[act w1/2] act_v5_010000_fixed_0_19 seed 16 success 1 progress 1.00 sim 14.4s wall 17.9s
+[act w1/2] act_v5_010000_fixed_0_19 seed 17 success 0 progress 0.00 sim 5.7s wall 8.2s
+[act w1/2] act_v5_010000_fixed_0_19 seed 18 success 0 progress 0.00 sim 45.0s wall 53.3s
+[act w1/2] act_v5_010000_fixed_0_19 seed 19 success 0 progress 0.00 sim 45.0s wall 50.4s
+[act w1/2] DONE act_v5_010000_fixed_0_19
+[act w1/2] skip claimed act_v5_010000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/020000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_020000_fixed_0_19 seed 0 success 1 progress 1.00 sim 13.7s wall 17.2s
+[act w1/2] act_v5_020000_fixed_0_19 seed 1 success 0 progress 0.50 sim 45.0s wall 53.4s
+[act w1/2] act_v5_020000_fixed_0_19 seed 2 success 0 progress 0.50 sim 45.0s wall 52.9s
+[act w1/2] act_v5_020000_fixed_0_19 seed 3 success 1 progress 1.00 sim 13.9s wall 16.0s
+[act w1/2] act_v5_020000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 47.6s
+[act w1/2] act_v5_020000_fixed_0_19 seed 5 success 0 progress 0.00 sim 45.0s wall 47.5s
+[act w1/2] act_v5_020000_fixed_0_19 seed 6 success 1 progress 1.00 sim 13.6s wall 15.2s
+[act w1/2] act_v5_020000_fixed_0_19 seed 7 success 1 progress 1.00 sim 14.9s wall 16.7s
+[act w1/2] act_v5_020000_fixed_0_19 seed 8 success 0 progress 0.50 sim 45.0s wall 47.8s
+[act w1/2] act_v5_020000_fixed_0_19 seed 9 success 0 progress 0.50 sim 45.0s wall 47.6s
+[act w1/2] act_v5_020000_fixed_0_19 seed 10 success 0 progress 0.50 sim 45.0s wall 46.5s
+[act w1/2] act_v5_020000_fixed_0_19 seed 11 success 1 progress 1.00 sim 14.5s wall 16.1s
+[act w1/2] act_v5_020000_fixed_0_19 seed 12 success 0 progress 0.50 sim 45.0s wall 47.5s
+[act w1/2] act_v5_020000_fixed_0_19 seed 13 success 1 progress 1.00 sim 13.5s wall 14.9s
+[act w1/2] act_v5_020000_fixed_0_19 seed 14 success 1 progress 1.00 sim 13.6s wall 15.2s
+[act w1/2] act_v5_020000_fixed_0_19 seed 15 success 1 progress 1.00 sim 13.7s wall 15.5s
+[act w1/2] act_v5_020000_fixed_0_19 seed 16 success 1 progress 1.00 sim 14.8s wall 16.6s
+[act w1/2] act_v5_020000_fixed_0_19 seed 17 success 0 progress 0.00 sim 5.6s wall 7.1s
+[act w1/2] act_v5_020000_fixed_0_19 seed 18 success 0 progress 0.50 sim 45.0s wall 44.6s
+[act w1/2] act_v5_020000_fixed_0_19 seed 19 success 1 progress 1.00 sim 13.5s wall 15.6s
+[act w1/2] DONE act_v5_020000_fixed_0_19
+[act w1/2] skip claimed act_v5_020000_random20
+[act w1/2] skip claimed act_v5_030000_fixed_0_19
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/030000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_030000_random20 seed 5344 success 1 progress 1.00 sim 15.2s wall 17.3s
+[act w1/2] act_v5_030000_random20 seed 11077 success 1 progress 1.00 sim 14.5s wall 16.7s
+[act w1/2] act_v5_030000_random20 seed 15066 success 1 progress 1.00 sim 14.9s wall 16.2s
+[act w1/2] act_v5_030000_random20 seed 26906 success 0 progress 0.50 sim 13.8s wall 16.0s
+[act w1/2] act_v5_030000_random20 seed 27258 success 1 progress 1.00 sim 14.4s wall 16.1s
+[act w1/2] act_v5_030000_random20 seed 37777 success 1 progress 1.00 sim 15.6s wall 17.6s
+[act w1/2] act_v5_030000_random20 seed 39266 success 1 progress 1.00 sim 14.4s wall 15.8s
+[act w1/2] act_v5_030000_random20 seed 42594 success 1 progress 1.00 sim 15.1s wall 17.5s
+[act w1/2] act_v5_030000_random20 seed 45762 success 0 progress 0.50 sim 45.0s wall 46.8s
+[act w1/2] act_v5_030000_random20 seed 48857 success 1 progress 1.00 sim 14.1s wall 15.7s
+[act w1/2] act_v5_030000_random20 seed 52669 success 0 progress 0.50 sim 45.0s wall 46.0s
+[act w1/2] act_v5_030000_random20 seed 59246 success 1 progress 1.00 sim 14.3s wall 15.8s
+[act w1/2] act_v5_030000_random20 seed 66264 success 0 progress 0.50 sim 45.0s wall 48.0s
+[act w1/2] act_v5_030000_random20 seed 80317 success 1 progress 1.00 sim 15.1s wall 16.9s
+[act w1/2] act_v5_030000_random20 seed 85887 success 1 progress 1.00 sim 14.6s wall 15.9s
+[act w1/2] act_v5_030000_random20 seed 85927 success 1 progress 1.00 sim 14.7s wall 16.6s
+[act w1/2] act_v5_030000_random20 seed 91198 success 1 progress 1.00 sim 14.2s wall 15.9s
+[act w1/2] act_v5_030000_random20 seed 92729 success 0 progress 0.00 sim 6.2s wall 7.9s
+[act w1/2] act_v5_030000_random20 seed 93070 success 1 progress 1.00 sim 15.6s wall 17.1s
+[act w1/2] act_v5_030000_random20 seed 94870 success 1 progress 1.00 sim 14.7s wall 16.8s
+[act w1/2] DONE act_v5_030000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/040000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_040000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.1s wall 16.0s
+[act w1/2] act_v5_040000_fixed_0_19 seed 1 success 1 progress 1.00 sim 14.7s wall 16.5s
+[act w1/2] act_v5_040000_fixed_0_19 seed 2 success 1 progress 1.00 sim 14.7s wall 16.4s
+[act w1/2] act_v5_040000_fixed_0_19 seed 3 success 1 progress 1.00 sim 14.3s wall 16.4s
+[act w1/2] act_v5_040000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 47.4s
+[act w1/2] act_v5_040000_fixed_0_19 seed 5 success 0 progress 0.50 sim 45.0s wall 46.5s
+[act w1/2] act_v5_040000_fixed_0_19 seed 6 success 1 progress 1.00 sim 14.1s wall 15.3s
+[act w1/2] act_v5_040000_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.3s wall 17.1s
+[act w1/2] act_v5_040000_fixed_0_19 seed 8 success 0 progress 0.50 sim 45.0s wall 46.5s
+[act w1/2] act_v5_040000_fixed_0_19 seed 9 success 0 progress 0.50 sim 45.0s wall 46.6s
+[act w1/2] act_v5_040000_fixed_0_19 seed 10 success 1 progress 1.00 sim 14.5s wall 16.1s
+[act w1/2] act_v5_040000_fixed_0_19 seed 11 success 1 progress 1.00 sim 14.4s wall 16.4s
+[act w1/2] act_v5_040000_fixed_0_19 seed 12 success 1 progress 1.00 sim 13.7s wall 16.1s
+[act w1/2] act_v5_040000_fixed_0_19 seed 13 success 1 progress 1.00 sim 14.7s wall 16.6s
+[act w1/2] act_v5_040000_fixed_0_19 seed 14 success 1 progress 1.00 sim 13.7s wall 15.6s
+[act w1/2] act_v5_040000_fixed_0_19 seed 15 success 1 progress 1.00 sim 14.3s wall 15.7s
+[act w1/2] act_v5_040000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 47.7s
+[act w1/2] act_v5_040000_fixed_0_19 seed 17 success 1 progress 1.00 sim 15.2s wall 16.7s
+[act w1/2] act_v5_040000_fixed_0_19 seed 18 success 1 progress 1.00 sim 14.2s wall 15.9s
+[act w1/2] act_v5_040000_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.1s wall 15.4s
+[act w1/2] DONE act_v5_040000_fixed_0_19
+[act w1/2] skip claimed act_v5_040000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/050000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_050000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.0s wall 16.2s
+[act w1/2] act_v5_050000_fixed_0_19 seed 1 success 1 progress 1.00 sim 14.5s wall 16.3s
+[act w1/2] act_v5_050000_fixed_0_19 seed 2 success 1 progress 1.00 sim 14.6s wall 15.8s
+[act w1/2] act_v5_050000_fixed_0_19 seed 3 success 1 progress 1.00 sim 14.5s wall 16.3s
+[act w1/2] act_v5_050000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 46.7s
+[act w1/2] act_v5_050000_fixed_0_19 seed 5 success 1 progress 1.00 sim 14.8s wall 16.9s
+[act w1/2] act_v5_050000_fixed_0_19 seed 6 success 1 progress 1.00 sim 14.0s wall 15.7s
+[act w1/2] act_v5_050000_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.2s wall 16.8s
+[act w1/2] act_v5_050000_fixed_0_19 seed 8 success 0 progress 0.50 sim 45.0s wall 46.9s
+[act w1/2] act_v5_050000_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.2s wall 16.0s
+[act w1/2] act_v5_050000_fixed_0_19 seed 10 success 1 progress 1.00 sim 14.6s wall 16.5s
+[act w1/2] act_v5_050000_fixed_0_19 seed 11 success 1 progress 1.00 sim 14.7s wall 16.5s
+[act w1/2] act_v5_050000_fixed_0_19 seed 12 success 1 progress 1.00 sim 13.9s wall 15.3s
+[act w1/2] act_v5_050000_fixed_0_19 seed 13 success 1 progress 1.00 sim 14.1s wall 15.5s
+[act w1/2] act_v5_050000_fixed_0_19 seed 14 success 1 progress 1.00 sim 13.7s wall 15.1s
+[act w1/2] act_v5_050000_fixed_0_19 seed 15 success 1 progress 1.00 sim 14.1s wall 15.6s
+[act w1/2] act_v5_050000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 46.9s
+[act w1/2] act_v5_050000_fixed_0_19 seed 17 success 1 progress 1.00 sim 15.2s wall 16.6s
+[act w1/2] act_v5_050000_fixed_0_19 seed 18 success 1 progress 1.00 sim 14.4s wall 15.6s
+[act w1/2] act_v5_050000_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.1s wall 16.0s
+[act w1/2] DONE act_v5_050000_fixed_0_19
+[act w1/2] skip claimed act_v5_050000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/060000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_060000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.2s wall 16.0s
+[act w1/2] act_v5_060000_fixed_0_19 seed 1 success 1 progress 1.00 sim 14.9s wall 16.4s
+[act w1/2] act_v5_060000_fixed_0_19 seed 2 success 1 progress 1.00 sim 15.3s wall 16.4s
+[act w1/2] act_v5_060000_fixed_0_19 seed 3 success 1 progress 1.00 sim 14.6s wall 16.1s
+[act w1/2] act_v5_060000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 46.7s
+[act w1/2] act_v5_060000_fixed_0_19 seed 5 success 1 progress 1.00 sim 15.4s wall 16.7s
+[act w1/2] act_v5_060000_fixed_0_19 seed 6 success 1 progress 1.00 sim 14.4s wall 16.2s
+[act w1/2] act_v5_060000_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.5s wall 15.9s
+[act w1/2] act_v5_060000_fixed_0_19 seed 8 success 1 progress 1.00 sim 15.0s wall 16.7s
+[act w1/2] act_v5_060000_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.3s wall 15.6s
+[act w1/2] act_v5_060000_fixed_0_19 seed 10 success 1 progress 1.00 sim 14.6s wall 16.4s
+[act w1/2] act_v5_060000_fixed_0_19 seed 11 success 1 progress 1.00 sim 15.3s wall 16.7s
+[act w1/2] act_v5_060000_fixed_0_19 seed 12 success 1 progress 1.00 sim 14.0s wall 15.6s
+[act w1/2] act_v5_060000_fixed_0_19 seed 13 success 1 progress 1.00 sim 14.5s wall 15.9s
+[act w1/2] act_v5_060000_fixed_0_19 seed 14 success 1 progress 1.00 sim 13.9s wall 15.6s
+[act w1/2] act_v5_060000_fixed_0_19 seed 15 success 1 progress 1.00 sim 14.4s wall 15.7s
+[act w1/2] act_v5_060000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 45.7s
+[act w1/2] act_v5_060000_fixed_0_19 seed 17 success 1 progress 1.00 sim 15.3s wall 16.9s
+[act w1/2] act_v5_060000_fixed_0_19 seed 18 success 1 progress 1.00 sim 14.6s wall 15.8s
+[act w1/2] act_v5_060000_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.2s wall 16.0s
+[act w1/2] DONE act_v5_060000_fixed_0_19
+[act w1/2] skip claimed act_v5_060000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/070000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_070000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.0s wall 16.2s
+[act w1/2] act_v5_070000_fixed_0_19 seed 1 success 1 progress 1.00 sim 15.2s wall 16.9s
+[act w1/2] act_v5_070000_fixed_0_19 seed 2 success 1 progress 1.00 sim 15.6s wall 17.2s
+[act w1/2] act_v5_070000_fixed_0_19 seed 3 success 1 progress 1.00 sim 14.5s wall 15.6s
+[act w1/2] act_v5_070000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 46.0s
+[act w1/2] act_v5_070000_fixed_0_19 seed 5 success 1 progress 1.00 sim 15.5s wall 16.7s
+[act w1/2] act_v5_070000_fixed_0_19 seed 6 success 1 progress 1.00 sim 14.1s wall 15.7s
+[act w1/2] act_v5_070000_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.4s wall 17.3s
+[act w1/2] act_v5_070000_fixed_0_19 seed 8 success 1 progress 1.00 sim 15.1s wall 16.2s
+[act w1/2] act_v5_070000_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.3s wall 15.7s
+[act w1/2] act_v5_070000_fixed_0_19 seed 10 success 1 progress 1.00 sim 14.7s wall 16.1s
+[act w1/2] act_v5_070000_fixed_0_19 seed 11 success 1 progress 1.00 sim 14.9s wall 16.8s
+[act w1/2] act_v5_070000_fixed_0_19 seed 12 success 1 progress 1.00 sim 13.9s wall 14.7s
+[act w1/2] act_v5_070000_fixed_0_19 seed 13 success 1 progress 1.00 sim 14.4s wall 15.7s
+[act w1/2] act_v5_070000_fixed_0_19 seed 14 success 1 progress 1.00 sim 13.8s wall 16.0s
+[act w1/2] act_v5_070000_fixed_0_19 seed 15 success 1 progress 1.00 sim 14.3s wall 16.2s
+[act w1/2] act_v5_070000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 46.2s
+[act w1/2] act_v5_070000_fixed_0_19 seed 17 success 1 progress 1.00 sim 15.4s wall 17.2s
+[act w1/2] act_v5_070000_fixed_0_19 seed 18 success 1 progress 1.00 sim 14.4s wall 15.4s
+[act w1/2] act_v5_070000_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.2s wall 16.0s
+[act w1/2] DONE act_v5_070000_fixed_0_19
+[act w1/2] skip claimed act_v5_070000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/080000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_080000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.2s wall 15.6s
+[act w1/2] act_v5_080000_fixed_0_19 seed 1 success 1 progress 1.00 sim 14.9s wall 16.6s
+[act w1/2] act_v5_080000_fixed_0_19 seed 2 success 1 progress 1.00 sim 15.5s wall 16.6s
+[act w1/2] act_v5_080000_fixed_0_19 seed 3 success 1 progress 1.00 sim 14.5s wall 15.8s
+[act w1/2] act_v5_080000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 45.5s
+[act w1/2] act_v5_080000_fixed_0_19 seed 5 success 1 progress 1.00 sim 15.6s wall 16.9s
+[act w1/2] act_v5_080000_fixed_0_19 seed 6 success 1 progress 1.00 sim 14.3s wall 15.6s
+[act w1/2] act_v5_080000_fixed_0_19 seed 7 success 1 progress 1.00 sim 14.9s wall 16.0s
+[act w1/2] act_v5_080000_fixed_0_19 seed 8 success 1 progress 1.00 sim 15.0s wall 16.7s
+[act w1/2] act_v5_080000_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.4s wall 15.4s
+[act w1/2] act_v5_080000_fixed_0_19 seed 10 success 1 progress 1.00 sim 14.7s wall 16.2s
+[act w1/2] act_v5_080000_fixed_0_19 seed 11 success 1 progress 1.00 sim 14.8s wall 16.0s
+[act w1/2] act_v5_080000_fixed_0_19 seed 12 success 1 progress 1.00 sim 14.1s wall 15.9s
+[act w1/2] act_v5_080000_fixed_0_19 seed 13 success 1 progress 1.00 sim 14.4s wall 16.0s
+[act w1/2] act_v5_080000_fixed_0_19 seed 14 success 1 progress 1.00 sim 14.0s wall 15.7s
+[act w1/2] act_v5_080000_fixed_0_19 seed 15 success 1 progress 1.00 sim 14.2s wall 16.4s
+[act w1/2] act_v5_080000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 46.6s
+[act w1/2] act_v5_080000_fixed_0_19 seed 17 success 1 progress 1.00 sim 15.0s wall 17.0s
+[act w1/2] act_v5_080000_fixed_0_19 seed 18 success 1 progress 1.00 sim 14.5s wall 16.6s
+[act w1/2] act_v5_080000_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.4s wall 16.0s
+[act w1/2] DONE act_v5_080000_fixed_0_19
+[act w1/2] skip claimed act_v5_080000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/090000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_090000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.2s wall 15.8s
+[act w1/2] act_v5_090000_fixed_0_19 seed 1 success 1 progress 1.00 sim 14.6s wall 16.5s
+[act w1/2] act_v5_090000_fixed_0_19 seed 2 success 1 progress 1.00 sim 15.3s wall 16.5s
+[act w1/2] act_v5_090000_fixed_0_19 seed 3 success 1 progress 1.00 sim 14.5s wall 16.0s
+[act w1/2] act_v5_090000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 45.5s
+[act w1/2] act_v5_090000_fixed_0_19 seed 5 success 1 progress 1.00 sim 15.5s wall 16.4s
+[act w1/2] act_v5_090000_fixed_0_19 seed 6 success 1 progress 1.00 sim 14.4s wall 15.9s
+[act w1/2] act_v5_090000_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.3s wall 16.5s
+[act w1/2] act_v5_090000_fixed_0_19 seed 8 success 1 progress 1.00 sim 14.9s wall 15.8s
+[act w1/2] act_v5_090000_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.4s wall 15.9s
+[act w1/2] act_v5_090000_fixed_0_19 seed 10 success 1 progress 1.00 sim 14.6s wall 16.1s
+[act w1/2] act_v5_090000_fixed_0_19 seed 11 success 1 progress 1.00 sim 14.8s wall 16.4s
+[act w1/2] act_v5_090000_fixed_0_19 seed 12 success 1 progress 1.00 sim 14.1s wall 15.6s
+[act w1/2] act_v5_090000_fixed_0_19 seed 13 success 1 progress 1.00 sim 14.4s wall 15.5s
+[act w1/2] act_v5_090000_fixed_0_19 seed 14 success 1 progress 1.00 sim 14.0s wall 15.8s
+[act w1/2] act_v5_090000_fixed_0_19 seed 15 success 1 progress 1.00 sim 14.2s wall 15.7s
+[act w1/2] act_v5_090000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 46.3s
+[act w1/2] act_v5_090000_fixed_0_19 seed 17 success 1 progress 1.00 sim 15.4s wall 17.1s
+[act w1/2] act_v5_090000_fixed_0_19 seed 18 success 1 progress 1.00 sim 14.7s wall 16.0s
+[act w1/2] act_v5_090000_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.3s wall 15.9s
+[act w1/2] DONE act_v5_090000_fixed_0_19
+[act w1/2] skip claimed act_v5_090000_random20
+[act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/100000/pretrained_model
+Loading weights from local directory
+[act w1/2] act_v5_100000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.2s wall 15.7s
+[act w1/2] act_v5_100000_fixed_0_19 seed 1 success 1 progress 1.00 sim 14.7s wall 16.4s
+[act w1/2] act_v5_100000_fixed_0_19 seed 2 success 1 progress 1.00 sim 15.4s wall 16.5s
+[act w1/2] act_v5_100000_fixed_0_19 seed 3 success 1 progress 1.00 sim 14.7s wall 15.9s
+[act w1/2] act_v5_100000_fixed_0_19 seed 4 success 0 progress 0.50 sim 45.0s wall 47.0s
+[act w1/2] act_v5_100000_fixed_0_19 seed 5 success 1 progress 1.00 sim 15.6s wall 19.6s
+[act w1/2] act_v5_100000_fixed_0_19 seed 6 success 1 progress 1.00 sim 14.5s wall 20.0s
+[act w1/2] act_v5_100000_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.3s wall 21.1s
+[act w1/2] act_v5_100000_fixed_0_19 seed 8 success 1 progress 1.00 sim 15.0s wall 20.8s
+[act w1/2] act_v5_100000_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.4s wall 20.2s
+[act w1/2] act_v5_100000_fixed_0_19 seed 10 success 1 progress 1.00 sim 14.6s wall 20.8s
+[act w1/2] act_v5_100000_fixed_0_19 seed 11 success 1 progress 1.00 sim 15.4s wall 20.9s
+[act w1/2] act_v5_100000_fixed_0_19 seed 12 success 1 progress 1.00 sim 14.2s wall 20.1s
+[act w1/2] act_v5_100000_fixed_0_19 seed 13 success 1 progress 1.00 sim 14.5s wall 19.9s
+[act w1/2] act_v5_100000_fixed_0_19 seed 14 success 1 progress 1.00 sim 14.1s wall 19.8s
+[act w1/2] act_v5_100000_fixed_0_19 seed 15 success 1 progress 1.00 sim 14.5s wall 20.5s
+[act w1/2] act_v5_100000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 58.8s
+[act w1/2] act_v5_100000_fixed_0_19 seed 17 success 0 progress 0.50 sim 45.0s wall 58.6s
+[act w1/2] act_v5_100000_fixed_0_19 seed 18 success 1 progress 1.00 sim 14.6s wall 20.6s
+[act w1/2] act_v5_100000_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.5s wall 19.3s
+[act w1/2] DONE act_v5_100000_fixed_0_19
+[act w1/2] skip claimed act_v5_100000_random20
+[act w1/2] all claimed/available tasks finished

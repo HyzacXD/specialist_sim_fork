@@ -1,0 +1,130 @@
+# Implementation Plan: `Top1MoEACT` (DINOv2 + Supervised 3-Token Phase-Routed MoE Policy)
+
+## 1. Objective & Problem Context
+Build a modular PyTorch bimanual manipulation policy (`Top1MoEACT`) that preserves ACT's `(chunk_size, B, 512)` decoder-to-action-head contract (so it can run in a lightweight custom runner now and wrap cleanly into Hugging Face `lerobot` later) while solving two failure modes observed in vanilla ACT:
+
+1. **Pickup misses & lack of recovery:** Caused by rectangular brick yaw symmetry aliasing ($180^\circ$ / $\pm \pi$ flips), slow-decay temporal ensembling (`0.01`) smearing gripper-closure timing, and zero-failure scripted demos lacking whiff-and-retry trajectories.
+2. **Sorting confusion & dropping between boxes:** Caused by L1/MSE mode-averaging when solving a rotated-frame color-to-box XOR (randomly swapped red/blue boxes scaled `100%–125%` viewed through two rotating `480×640` ultra-wide fisheye wrist cameras), compounded by temporal ensembling blending left/right trajectory chunks.
+
+### Core Architectural Solution
+- **Vision Encoder:** Pretrained `facebook/dinov2-with-registers-small` (`ViT-S/14`, `384`-dim) preserving 4:3 aspect ratio (`476×644`(fill in with whatever resolution sim-state renders) -> `34×46` spatial patch grid per camera) for global self-attention between central held bricks and warped peripheral boxes.
+- **Shared Multimodal Encoder with 3-Token Router Readout:** Prepends **3 learnable router readout tokens** (`[ROUTE_CLS, ROUTE_LEFT, ROUTE_RIGHT]`) alongside CVAE latent `z`, proprioceptive `state`, and dual-camera spatial tokens (`3,133` total tokens at `d_model = 512`). Using 3 readout slots instead of 1 prevents single-vector compression bottlenecks across `3,128` visual patches by giving the encoder dedicated capacity for global phase context plus per-arm brick-to-box binding.
+- **Supervised Top-1 Router + 3 Parallel Expert Decoders:** Splits control into three mutually exclusive decoders—`0: Pickup`, `1: Sort-Uncrossed`, and `2: Sort-Crossed`. Ground-truth phase labels from the simulator script supervise the router via Cross-Entropy and teacher-force dispatch during training; inference uses hard `argmax` Top-1 dispatch so sorting experts do not blend opposite box trajectories.
+
+---
+
+## 2. Simulator Data & Scripted Oracle Contract
+
+### 2.1 Ground-Truth Phase Label (`observation.expert_id` — Training Only) add this labeling into plan as all data used is likely to be synthesized by pathing/
+Log a 0-indexed integer class label at every timestep from simulator state during dataset generation:
+- **`0` (`Pickup`):** Either gripper has not yet closed on and lifted its target brick (`left_held is None or right_held is None`).
+- **`1` (`Sort-Uncrossed`):** Both bricks are held, and the brick in the left gripper matches the color of the left destination box (`left_held_color == left_box_color` -> L-to-L, R-to-R).
+- **`2` (`Sort-Crossed`):** Both bricks are held, and the brick in the left gripper matches the color of the right destination box (`left_held_color != left_box_color` -> L-to-R, R-to-L).
+
+> **Critical Train vs. Eval & Schema Rules:**
+> 1. **Training-Only Supervision Label:** `observation.expert_id` is passed into `forward(..., phase_gt=...)` **only during training** for Cross-Entropy router loss and teacher-forced expert dispatch. At eval/inference, `phase_gt` is `None` and must **not** be required in the observation dict.
+> 2. **Never Feed as an Encoder Input Token:** Do **not** embed `observation.expert_id` or pass it into the Shared Encoder—doing so leaks the ground-truth class during training and causes collapse at eval. Only the 3 learnable `router_tokens` parameters enter the encoder.
+> 3. **Separate `int64` Dataset Key:** Store `observation.expert_id` as its own `int64` key of shape `(1,)` (never concatenated into `observation.state`, which gets float mean/std normalized).
+
+### 2.2 Scripted Data Generation Guardrails
+- **Rectangular Yaw Canonicalization:** Fold target grasp yaw modulo $180^\circ$ to select the symmetry-equivalent brick orientation closest to the arm's neutral wrist angle. Eliminate $\pm \pi$ wrap-around jumps in joint targets.
+- **Image Augmentations:** Normalize RGB frames with ImageNet mean/std (`[0.485, 0.456, 0.406]`, `[0.229, 0.224, 0.225]`). Do **not** apply random cropping (clips peripheral fisheye boxes) or aggressive color jitter (degrades red/blue matching).
+- **Optional Grasp Recovery Injection:** Once single-attempt pickup is stable, perturb pre-grasp alignment on ~10–15% of scripted episodes so the oracle whiffs, detects an empty closed gripper, reopens, re-aligns, and re-grasps.
+
+---
+
+## 3. Model Architecture Specification (`Top1MoEACT`)
+
+All internal transformer representations use `d_model = 512`, `nhead = 8`, `dim_feedforward = 2048`, `activation = "gelu"`, Pre-LN (`norm_first = True`), and `dropout = 0.1`.
+
+### 3.1 Stage-by-Stage Tensor Pipeline (`B` = batch size, `T` = `chunk_size`, default `100`)
+
+| Stage | Module | Input Shape | Output Shape | Notes |
+|---|---|---|---|---|
+| **1. Vision Backbone** | `DINOv2Backbone` (`facebook/dinov2-with-registers-small`) + `Conv2d(384, 512, 1)` | `2 × (B, 3, 480, 640)` | `(3128, B, 512)` | Bilinear resize to `476×644` (`÷14` = `34×46` grid). Call `vit(pixel_values=x, interpolate_pos_encoding=True)`. Slice `last_hidden_state[:, 5:, :]` to drop `[CLS]` (idx 0) and 4 register tokens (idxs 1..4). Add 2D sinusoidal pos-embed + learned `cam_embed` (`nn.Embedding(2, 512)`). |
+| **2. Non-Visual Tokens** | `state_proj`, `latent_proj`, `router_tokens` | `state: (B, state_dim)`, `z: (B, 32)` | `(5, B, 512)` | `router_tokens = Parameter(3, 1, 512)` (`[ROUTE_CLS, ROUTE_LEFT, ROUTE_RIGHT]`); `latent_proj = Linear(32, 512)` (`z = 0` at eval, or omit if `use_vae=False`); `state_proj = Linear(state_dim, 512)`. |
+| **3. Shared Encoder** | 4-layer `TransformerEncoder` | `(3133, B, 512)` | `h_router: (3, B, 512)`, `enc_memory: (3130, B, 512)` | Sequence order: `[route_cls, route_left, route_right, z_tok, state_tok, cam0_patches, cam1_patches]`. `h_router = memory[:3]`; `enc_memory = memory[3:]`. |
+| **4. Top-1 Router** | `Linear(2048, 256) -> GELU -> Dropout(0.1) -> Linear(256, 3)` | `concat(memory[0], memory[1], memory[2], state_tok)` `(B, 2048)` | `logits: (B, 3)`, `route_idx: (B,)` | Flattens all 3 updated router readout tokens (`3 × 512 = 1536`) and concatenates `state_tok` (`512`) for direct gripper proprioception skip access. |
+| **5. Parallel Experts** | `nn.ModuleList` of 3 `ExpertDecoder` towers (4-layer `TransformerDecoder` each) | `enc_memory: (3130, B, 512)` | `dec_out: (T, B, 512)` | Each expert owns independent learned action queries `nn.Embedding(T, 512)`. Slice batch indices by `route_idx == k` so only active samples execute per expert. |
+| **6. Action Head** | `nn.Linear(512, action_dim)` | `(T, B, 512)` | `(B, T, action_dim)` | Standard ACT output projection; transpose `(T, B, action_dim)` -> `(B, T, action_dim)`. |
+
+### 3.2 Routing Execution Modes & Modularity
+- **Training (`self.training == True` and `phase_gt is not None`):** Teacher-forced routing (`route_idx = phase_gt`). Keeps expert gradients completely isolated so `Sort-Uncrossed` and `Sort-Crossed` each learn purely unimodal trajectories.
+- **Inference / Eval (`phase_gt is None`):** Hard Top-1 routing (`route_idx = route_logits.argmax(dim=-1)`). Guarantees discrete branch selection with zero midpoint blending and no dependency on ground-truth labels.
+- **Modular Hot-Swap Support:** Keep `Top1Router` encapsulated as its own `nn.Module` (`router(h_router, enc_memory, state_tok) -> logits`). Because experts train via teacher-forced labels, the router can be swapped (e.g., to a recurrent cross-attention router) and retrained standalone later with the backbone, Shared Encoder, and Expert Decoders frozen.
+
+### 3.3 Parameter & Compute Budget (`state_dim=14`, `action_dim=14`, `chunk_size=100`)
+
+| Component | Configuration | Total Weights | Active / Step | Trainable (Phase 1) |
+|---|---|---:|---:|---:|
+| **DINOv2 Backbone** | `dinov2-with-registers-small` (`ViT-S/14`, shared across 2 cams) | ~22.06M | ~22.06M | 0 (frozen) |
+| **Input & Token Projections** | `Conv2d(384→512)`, `cam_embed`, `state_proj`, `latent_proj`, `router_tokens` | ~0.22M | ~0.22M | ~0.22M |
+| **Shared Encoder** | 4 × `TransformerEncoderLayer` (`d=512`, `ffn=2048`) | ~12.61M | ~12.61M | ~12.61M |
+| **Top-1 Router MLP** | `Linear(2048→256) → GELU → Dropout(0.1) → Linear(256→3)` | ~0.53M | ~0.53M | ~0.53M |
+| **Parallel Expert Decoders** | 3 × `ExpertDecoder` (4 layers each, ~16.87M per expert) | ~50.61M | ~16.87M | ~50.61M |
+| **Action Head** | `Linear(512→14)` | ~0.01M | ~0.01M | ~0.01M |
+| **Inference Total** | | **~86.04M** | **~52.30M** | **~63.98M** |
+
+*(When `use_vae=True` during training, ACT's 4-layer CVAE encoder adds `~12.66M` train-only parameters before being dropped at inference.)*
+
+---
+
+## 4. Loss Function & Training Protocol
+
+### 4.1 Multi-Task Objective
+$$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{L1}}(\hat{a}, a) + \beta \cdot \mathcal{L}_{\text{KL}}(q(z \mid s, a) \parallel \mathcal{N}(0, I)) + \lambda_{\text{route}} \cdot \mathcal{L}_{\text{CE}}(\text{logits}, y_{\text{expert}})$$
+
+- **Action Loss ($\mathcal{L}_{\text{L1}}$):** Mean L1 error masked by `~batch["action_is_pad"]`.
+- **KL Loss ($\mathcal{L}_{\text{KL}}$):** Standard ACT CVAE KL divergence (`beta = 10.0`). Include a `use_vae: bool = True` config flag so deterministic ablation (`use_vae = False`) can be tested easily.
+- **Router Loss ($\mathcal{L}_{\text{CE}}$):** `F.cross_entropy(route_logits, expert_gt)` with `lambda_route = 0.5` (tunable `0.5–1.0`).
+
+### 4.2 Backbone Freezing & Diagnostics
+- **Phase 1 (Default):** Freeze all `DINOv2` parameters (`requires_grad = False`, `vit.eval()`); train `proj`, `cam_embed`, `router_tokens`, `state_proj`, `latent_proj`, `shared_encoder`, `router`, `experts`, and `action_head` with `AdamW` (`lr = 1e-4`, `weight_decay = 1e-4`, `bf16` mixed precision for FlashAttention/SDPA over the `3,133`-token sequence).
+- **Phase 2 (Optional Fine-Tune):** Unfreeze the final 2 ViT transformer blocks with `lr = 1e-5` if peripheral fisheye distortion adaptation is needed.
+- **Key Metrics to Log:** `loss/total`, `loss/l1`, `loss/kl`, `loss/route_ce`, and `metrics/route_acc` (expected to reach `>98%` quickly; if `route_acc` plateaus around `65–70%`, the router is distinguishing Pickup vs. Sort but failing on peripheral color-to-box matching).
+
+---
+
+## 5. Inference & Chunk Execution Rules
+
+1. **Disable `temporal_ensemble_coeff = 0.01`:** Do not blend chunks across time with slow exponential decay, which averages conflicting trajectories and smears gripper closure.
+2. **Open-Loop Sub-Chunk Execution:** Execute `n_action_steps = 15` to `20` steps per predicted chunk (`chunk_size = 100`) before replanning.
+3. **Buffer Flush on Expert Switch:** Track `prev_route_idx` in the rollout runner. Whenever `route_idx` transitions (e.g., `0 -> 1` or `0 -> 2` right after grasping both bricks, or `1/2 -> 0` if a brick slips), immediately discard any remaining queued actions from the previous expert and execute from the newly routed expert's chunk.
+
+---
+
+## 6. Suggested Repository Structure for Implementation
+
+```text
+top1_moe_act/
+├── config.py          # Dataclass config (image_size, chunk_size, d_model, num_router_tokens=3, use_vae, weights)
+├── backbone.py        # DINOv2Backbone (476x644 resize, register strip, 1x1 proj, 2D pos + cam_embed)
+├── model.py           # CVAE encoder, SharedEncoder (3 router tokens), Top1Router, ExpertDecoder, Top1MoEACT
+├── loss.py            # Masked L1 + KL + Supervised Router Cross-Entropy + route_acc metric
+├── runner.py          # Standalone inference controller with action queue & route-switch flush
+└── lerobot_wrapper.py # Thin PreTrainedPolicy adapter exposing forward(batch) & select_action(batch)
+
+
+7. Suggested Build & Verification Order
+​Execute implementation and testing in this exact sequence so shape bugs, routing bugs, and control bugs are isolated early:
+​Stage 1 — Unit-Test Tensor Shapes, Sparse Dispatch & Eval Independence:
+​Run a synthetic dummy batch (B = 4, 2 cams @ 480×640, state_dim = 14, action_dim = 14, chunk_size = 100) in bf16 through forward() and backward().
+​Verify:
+​DINOv2Backbone outputs (B, 512, 34, 46) per camera (3,128 vision tokens total).
+​h_router slices (3, B, 512) -> flattened (B, 1536) + state_tok (B, 512) -> (B, 2048) into Top1Router.
+​Sparse dispatch handles skewed batches cleanly without error (including when an expert receives 0 samples, e.g., phase_gt = [0, 0, 0, 0]).
+​Calling model.eval() with phase_gt=None and no observation.expert_id key in the batch runs cleanly and produces valid route_idx predictions.
+​Stage 2 — Dataset Audit & Oracle Sanity Check:
+​Inspect 5–10 recorded episodes before full training:
+​Confirm observation.expert_id is stored as int64 (1,) and transitions cleanly 0 -> 1 (uncrossed) or 0 -> 2 (crossed) right when both bricks are grasped.
+​Verify rectangular brick wrist yaw targets have no \pm \pi wrap-around discontinuities.
+​Visually inspect decoded .mp4 frames at the 0 -> 1/2 transition to ensure both held bricks and both peripheral boxes are visible.
+​Stage 3 — Offline Training & Router Convergence Gate:
+​Train Phase 1 (DINOv2 frozen) and monitor metrics/route_acc alongside loss/l1.
+​Pass Gate: metrics/route_acc exceeds 98% on held-out validation episodes across all three classes (0, 1, 2), and loss/l1 converges smoothly for each expert. (If route_acc stalls around 65–70%, inspect transition-frame occlusion or hot-swap Top1Router for a looped cross-attention router without retraining the experts.)
+​Stage 4 — Closed-Loop Simulator Rollout Evaluation:
+​Evaluate in the simulator using runner.py (temporal_ensemble_coeff = None, n_action_steps = 15–20, buffer flush enabled on route_idx change) across randomized brick xy + yaw, swapped red/blue boxes, and 100%–125% box scaling.
+​Verify:
+​No trajectory hovering/dropping in the gap between the two boxes.
+​Smooth arm transition at lift-off when route_idx switches from 0 to 1 or 2.
+​High end-to-end pickup + color-matched placement success rate.

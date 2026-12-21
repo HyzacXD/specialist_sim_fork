@@ -1,0 +1,215 @@
+"""Record one-handed episodes: only the right gripper moves.
+
+The right wrist and the overview are traced later by
+``state_overview_right``. The left gripper is left out of the scene and waits
+aside, below the desk. The left controller still starts a take and recenters.
+The right gripper rides the right controller.
+
+  uv run --extra handheld python -m specialist_sim.scripts.record_right sort_to_random --out ~/recordings/NAME
+  uv run --extra handheld python -m specialist_sim.scripts.record_right sort_pile --out ~/recordings/NAME
+  uv run --extra handheld python -m specialist_sim.scripts.record_right sort --out ~/recordings/NAME
+  uv run --extra handheld python -m specialist_sim.scripts.record_right sort-lego --out ~/recordings/NAME
+  uv run --extra handheld python -m specialist_sim.scripts.record_right pick-place --out ~/recordings/NAME
+  uv run --extra handheld python -m specialist_sim.scripts.record_right box-tray --out ~/recordings/NAME
+
+Each task's fields are its flags, ``... sort-lego --mode pile``.
+
+The headset opens http://localhost:8012, then Enter VR or Enter AR. With the
+headset on USB, the run keeps the adb reverse in place. Over Wi-Fi, serve with
+``--cert`` and ``--key``. The left controller starts and the right one ends:
+
+    trigger    close the right gripper
+    X          paused: record
+    Y          stand the scene in front of you again
+    A          recording: keep the episode, lay a new layout, and pause
+    B          recording: drop the episode, lay a new layout, and pause
+
+An episode that ends on its own is kept, less its last ``cut`` seconds if it
+failed, and recording goes on in the next layout. An episode without progress is
+never kept. A new layout keeps the grippers where they stand, and one that would
+put an object in a gripper is passed over.
+"""
+
+import time
+from datetime import datetime
+from pathlib import Path
+from typing import Annotated
+
+import numpy as np
+import tyro
+
+from specialist_sim import episode
+from specialist_sim.env import ROWWISE, Cfg, Env, Start
+from specialist_sim.episode import Episode, Rows
+from specialist_sim.handheld import server, xr
+from specialist_sim.handheld.server import Page
+from specialist_sim.handheld.xr import Inputs
+from specialist_sim.tasks.box_tray import BoxTray
+from specialist_sim.tasks.pick_place import PickPlace
+from specialist_sim.tasks.sort import Sort
+from specialist_sim.tasks.sort_lego import SortLego
+from specialist_sim.tasks.sort_pile import SortPile
+from specialist_sim.tasks.sort_to_random import SortToRandom
+
+Recorded = (
+  Annotated[Sort, tyro.conf.subcommand("sort")]
+  | Annotated[SortToRandom, tyro.conf.subcommand("sort_to_random")]
+  | Annotated[SortPile, tyro.conf.subcommand("sort_pile")]
+  | Annotated[SortLego, tyro.conf.subcommand("sort-lego")]
+  | Annotated[PickPlace, tyro.conf.subcommand("pick-place")]
+  | Annotated[BoxTray, tyro.conf.subcommand("box-tray")]
+)
+
+NOTICE = 2.0
+RED, GREY = "rgba(190, 25, 20, 0.88)", "rgba(30, 30, 30, 0.8)"
+GREEN, AMBER = "rgba(25, 135, 60, 0.9)", "rgba(200, 120, 0, 0.9)"
+DRIVEN = ("right",)
+
+
+def main() -> None:
+  tyro.cli(
+    record,
+    description=__doc__,
+    config=(tyro.conf.CascadeSubcommandArgs, tyro.conf.OmitSubcommandPrefixes),
+  )
+
+
+def record(
+  task: Recorded,
+  out: Path,
+  port: int = 8012,
+  cert: Path | None = None,
+  key: Path | None = None,
+  cut: float = 1.0,
+) -> None:
+  """Record episodes of ``task`` into ``out``, moving only the right gripper.
+
+  Args:
+    task: The task.
+    out: Where the episodes are written.
+    port: The port the headset opens.
+    cert: A TLS certificate, to serve over Wi-Fi.
+    key: Its private key.
+    cut: Seconds a failed episode loses from its end.
+  """
+  env = Env(task, Cfg(clock=ROWWISE, finger=xr.FINGER, image_hands=(), driven=DRIVEN))
+  focus = env.task.focus
+  observation, info = env.reset([int(time.time())])
+  page = Page(
+    env.model,
+    env.sim.geom_xpos[0],
+    env.sim.geom_xmat[0],
+    focus,
+    port,
+    cert,
+    key,
+    hands=DRIVEN,
+  )
+  print(f"the headset opens http://localhost:{port}")
+  server.keep_reversed(port)
+
+  # The first headset frame centers the scene, then each recenter does.
+  anchor = np.array([0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0])
+  centered = False
+  newest: Inputs | None = None
+  older: Inputs | None = None
+  sent = observation.state[0, -1].copy()
+  taken: list[Rows] | None = None
+  name = ""
+  meta = env.describe()
+  scene_gen = env.generation
+  kept, total = 0, 0.0
+  period = ROWWISE.row_dt
+  notice = ("", GREY, 0.0)
+
+  def notify(headline: str, color: str) -> None:
+    nonlocal notice
+    notice = (headline, color, time.perf_counter() + NOTICE)
+
+  def sync() -> None:
+    """Keep the saved fields and the page on the seed the room is showing."""
+    nonlocal meta, scene_gen
+    if env.generation == scene_gen:
+      return
+    meta = env.describe()
+    page.restage(env.model, env.sim.geom_xpos[0], env.sim.geom_xmat[0])
+    scene_gen = env.generation
+
+  def save(rows: list[Rows], headline: str, color: str) -> None:
+    """Save ``rows`` as episode ``name`` unless empty or without progress."""
+    nonlocal kept, total
+    if rows and info["progress"][0] > 0:
+      counts = {key: int(value[0]) for key, value in info["counts"].items()}
+      episode.save(out, Episode(name, episode.joined(rows), {**meta, "score": counts}))
+      kept += 1
+      total += len(rows) * period
+      notify(f"{headline} #{kept}", color)
+      print(f"kept {name}, progress {info['progress'][0]:.2f}")
+    elif rows:
+      notify("Not kept", GREY)
+
+  due = time.perf_counter()
+  while True:
+    poll = page.poll()
+    inputs = poll.inputs
+    if inputs is not None and (newest is None or inputs.at != newest.at):
+      older, newest = newest, inputs
+    if inputs is not None and not centered:
+      anchor, centered = xr.facing(inputs.head, focus), True
+    for command in poll.commands:
+      if command == "record" and taken is None:
+        taken = []
+      elif command in ("keep", "drop") and taken is not None:
+        if command == "keep":
+          save(taken, "Kept", GREEN)
+        elif taken:
+          notify("Dropped", GREY)
+        taken = None
+        observation, info = env.reset(
+          [info["seed"][0] + 1], start=Start(env.rows(0).state[-1])
+        )
+        sent = observation.state[0, -1].copy()
+      elif command == "recenter" and inputs is not None:
+        anchor = xr.facing(inputs.head, focus)
+
+    if inputs is not None and "right" in inputs.hands:
+      now = time.perf_counter()
+      placed = xr.to_room(anchor, xr.carried(inputs, older, "right", now))
+      sent[0] = xr.target(placed, inputs.hands["right"].trigger)
+    _, info = env.step(sent[None, None])
+    sync()
+    if taken is not None:
+      if not taken:
+        name = datetime.now().strftime("%Y%m%d_%H%M%S_%f")[:-3]
+      taken.append(env.rows(0))
+      if info["done"][0]:
+        if info["success"][0]:
+          save(taken, "Success", GREEN)
+        else:
+          save(taken[: -round(cut / period) or None], "Failed", AMBER)
+        taken = []
+
+    headline, color, until = notice
+    if time.perf_counter() >= until:
+      headline, color = "Paused", GREY
+      if taken is not None:
+        headline, color = f"REC {len(taken) * period:5.1f} s", RED
+    status = {
+      "headline": headline,
+      "color": color,
+      "detail": f"{kept} kept · {total / 60:.1f} min",
+      "progress": float(info["progress"][0]),
+      "buttons": "X record · Y recenter" if taken is None else "A keep · B drop",
+      "ended": until,
+    }
+    page.show(env.sim.geom_xpos[0], env.sim.geom_xmat[0], anchor, status)
+    due += period
+    wait = due - time.perf_counter()
+    if wait > 0:
+      time.sleep(wait)
+    elif wait < -0.1:  # fell behind: the clock restarts from now
+      due = time.perf_counter()
+
+
+if __name__ == "__main__":
+  main()

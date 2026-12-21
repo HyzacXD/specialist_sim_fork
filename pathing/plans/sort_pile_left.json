@@ -1,0 +1,210 @@
+{
+  "task": "sort_pile",
+  "fields": {},
+  "hand": "left",
+  "speed": 0.25,
+  "turn": 2.5,
+  "arrive": 0.008,
+  "arrive_yaw": 0.15,
+  "hold": 0.35,
+  "grip_time": 0.25,
+  "seconds": 240.0,
+  "motion": "ease",
+  "runs": [
+    {
+      "name": "left cycle",
+      "hand": "left",
+      "start": 0.0,
+      "repeat": true,
+      "stages": [
+        {
+          "name": "above the top brick",
+          "kind": "object",
+          "color": null,
+          "target": "brick",
+          "select": "top",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.14,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": [
+            {
+              "name": "red_bin",
+              "radius": 0.22
+            },
+            {
+              "name": "blue_bin",
+              "radius": 0.22
+            }
+          ],
+          "expert": "pickup"
+        },
+        {
+          "name": "down onto the brick",
+          "kind": "object",
+          "color": "same",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.02,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": [],
+          "seat": 0.012
+        },
+        {
+          "name": "close gripper",
+          "kind": "object",
+          "color": "same",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.02,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": [],
+          "seat": 0.012
+        },
+        {
+          "name": "lift",
+          "kind": "object",
+          "color": "same",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.24,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": [],
+          "expert": "sort"
+        },
+        {
+          "name": "above the bin",
+          "kind": "anchor",
+          "color": "same",
+          "target": "bin",
+          "select": "nearest",
+          "x": "(^bin_along)",
+          "y": "(^bin_across)",
+          "z": 0.26,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": []
+        },
+        {
+          "name": "down to the bin",
+          "kind": "anchor",
+          "color": "same",
+          "target": "bin",
+          "select": "same",
+          "x": "(^bin_along)",
+          "y": "(^bin_across)",
+          "z": 0.2,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": []
+        },
+        {
+          "name": "open gripper",
+          "kind": "anchor",
+          "color": "same",
+          "target": "bin",
+          "select": "same",
+          "x": "(^bin_along)",
+          "y": "(^bin_across)",
+          "z": 0.2,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": []
+        },
+        {
+          "name": "back off the bin",
+          "kind": "anchor",
+          "color": "same",
+          "target": "bin",
+          "select": "same",
+          "x": "(^bin_along)",
+          "y": "(^bin_across)",
+          "z": 0.26,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": [],
+          "expert": "pickup"
+        },
+        {
+          "name": "back above the tray",
+          "kind": "anchor",
+          "color": null,
+          "target": "tray",
+          "select": "nearest",
+          "x": 0.0,
+          "y": 0.12,
+          "z": 0.22,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "frame": "target",
+          "clear_of": []
+        }
+      ]
+    },
+    {
+      "name": "right hold",
+      "hand": "right",
+      "start": 0.0,
+      "repeat": false,
+      "stages": [
+        {
+          "name": "home",
+          "kind": "object",
+          "color": null,
+          "target": "brick",
+          "select": "nearest",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "frame": "home",
+          "clear_of": [],
+          "expert": "pickup"
+        }
+      ]
+    }
+  ],
+  "vary": {
+    "bin_along": 0.055,
+    "bin_across": 0.065
+  }
+}

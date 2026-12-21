@@ -1,0 +1,70 @@
+t=   1.0 hand xyz=[-0.171 -0.146  1.11 ] opening=-0.081 act_open=-0.081 route=0 raw=1 oracle=0
+t=   2.0 hand xyz=[-0.002 -0.131  1.137] opening=-0.153 act_open=-0.163 route=0 raw=0 oracle=0
+t=   3.0 hand xyz=[ 0.259 -0.106  1.065] opening=-0.152 act_open=-0.155 route=0 raw=0 oracle=0
+t=   4.0 hand xyz=[ 0.355 -0.127  1.017] opening=-0.153 act_open=-0.161 route=0 raw=0 oracle=0
+t=   5.0 hand xyz=[ 0.368 -0.094  0.994] opening=0.687 act_open=0.689 route=0 raw=0 oracle=0
+t=   6.0 hand xyz=[ 0.247 -0.087  1.019] opening=0.699 act_open=0.709 route=0 raw=0 oracle=0
+t=   7.0 hand xyz=[ 0.059 -0.109  1.01 ] opening=0.699 act_open=0.705 route=0 raw=0 oracle=0
+t=   8.0 hand xyz=[-0.076 -0.086  0.988] opening=0.699 act_open=0.702 route=0 raw=0 oracle=0
+t=   9.0 hand xyz=[-0.055 -0.045  0.938] opening=0.217 act_open=0.139 route=0 raw=0 oracle=0
+t=  10.0 hand xyz=[-0.052 -0.024  1.089] opening=-0.152 act_open=-0.154 route=0 raw=0 oracle=0
+t=  11.0 hand xyz=[ 0.126 -0.039  1.074] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  12.0 hand xyz=[ 0.324 -0.088  1.04 ] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  13.0 hand xyz=[ 0.346 -0.091  0.983] opening=0.435 act_open=0.466 route=0 raw=0 oracle=0
+t=  14.0 hand xyz=[ 0.335 -0.063  1.009] opening=0.699 act_open=0.710 route=0 raw=0 oracle=0
+t=  15.0 hand xyz=[ 0.119 -0.087  1.015] opening=0.699 act_open=0.705 route=0 raw=0 oracle=0
+t=  16.0 hand xyz=[-0.077 -0.11   0.994] opening=0.699 act_open=0.701 route=0 raw=0 oracle=0
+t=  17.0 hand xyz=[-0.053 -0.043  0.96 ] opening=0.547 act_open=0.523 route=0 raw=0 oracle=0
+t=  18.0 hand xyz=[-0.052 -0.03   1.028] opening=-0.152 act_open=-0.151 route=0 raw=0 oracle=0
+t=  19.0 hand xyz=[ 0.043 -0.033  1.092] opening=-0.152 act_open=-0.160 route=0 raw=0 oracle=0
+t=  20.0 hand xyz=[ 0.311 -0.086  1.045] opening=-0.152 act_open=-0.159 route=0 raw=0 oracle=0
+t=  21.0 hand xyz=[ 0.348 -0.107  0.983] opening=0.044 act_open=0.067 route=0 raw=0 oracle=0
+t=  22.0 hand xyz=[ 0.353 -0.073  1.002] opening=0.699 act_open=0.707 route=0 raw=0 oracle=0
+t=  23.0 hand xyz=[ 0.135 -0.082  1.016] opening=0.699 act_open=0.704 route=0 raw=0 oracle=0
+t=  24.0 hand xyz=[-0.076 -0.119  0.997] opening=0.699 act_open=0.703 route=0 raw=0 oracle=0
+t=  25.0 hand xyz=[-0.064 -0.048  0.97 ] opening=0.636 act_open=0.623 route=0 raw=0 oracle=0
+t=  26.0 hand xyz=[-0.057 -0.038  1.015] opening=-0.152 act_open=-0.154 route=0 raw=0 oracle=0
+t=  27.0 hand xyz=[ 0.002 -0.032  1.103] opening=-0.153 act_open=-0.164 route=0 raw=0 oracle=0
+t=  28.0 hand xyz=[ 0.292 -0.076  1.049] opening=-0.152 act_open=-0.158 route=0 raw=0 oracle=0
+t=  29.0 hand xyz=[ 0.347 -0.104  0.994] opening=-0.152 act_open=-0.153 route=0 raw=0 oracle=0
+t=  30.0 hand xyz=[ 0.357 -0.093  1.035] opening=0.699 act_open=0.703 route=0 raw=0 oracle=0
+t=  31.0 hand xyz=[ 0.248 -0.099  1.028] opening=0.699 act_open=0.703 route=0 raw=0 oracle=0
+t=  32.0 hand xyz=[-0.036 -0.118  1.001] opening=0.699 act_open=0.703 route=0 raw=0 oracle=0
+t=  33.0 hand xyz=[-0.067 -0.056  0.982] opening=0.699 act_open=0.703 route=0 raw=0 oracle=0
+t=  34.0 hand xyz=[-0.052 -0.064  0.962] opening=-0.140 act_open=-0.139 route=0 raw=0 oracle=0
+t=  35.0 hand xyz=[-0.033 -0.025  1.095] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  36.0 hand xyz=[ 0.224 -0.056  1.056] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  37.0 hand xyz=[ 0.339 -0.094  1.028] opening=-0.152 act_open=-0.160 route=0 raw=0 oracle=0
+t=  38.0 hand xyz=[ 0.356 -0.067  0.99 ] opening=0.670 act_open=0.677 route=0 raw=0 oracle=0
+t=  39.0 hand xyz=[ 0.245 -0.062  1.016] opening=0.699 act_open=0.708 route=0 raw=0 oracle=0
+t=  40.0 hand xyz=[ 0.034 -0.102  1.007] opening=0.699 act_open=0.704 route=0 raw=0 oracle=0
+t=  41.0 hand xyz=[-0.072 -0.088  0.99 ] opening=0.699 act_open=0.701 route=0 raw=0 oracle=0
+t=  42.0 hand xyz=[-0.051 -0.061  0.948] opening=0.045 act_open=0.012 route=0 raw=0 oracle=0
+t=  43.0 hand xyz=[-0.041 -0.027  1.101] opening=-0.152 act_open=-0.156 route=0 raw=0 oracle=0
+t=  44.0 hand xyz=[ 0.199 -0.056  1.06 ] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  45.0 hand xyz=[ 0.336 -0.094  1.034] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  46.0 hand xyz=[ 0.355 -0.075  0.987] opening=0.617 act_open=0.641 route=0 raw=0 oracle=0
+t=  47.0 hand xyz=[ 0.299 -0.065  1.015] opening=0.699 act_open=0.709 route=0 raw=0 oracle=0
+t=  48.0 hand xyz=[ 0.076 -0.098  1.012] opening=0.699 act_open=0.705 route=0 raw=0 oracle=0
+t=  49.0 hand xyz=[-0.074 -0.091  0.992] opening=0.698 act_open=0.701 route=0 raw=0 oracle=0
+t=  50.0 hand xyz=[-0.047 -0.053  0.949] opening=0.263 act_open=0.198 route=0 raw=0 oracle=0
+t=  51.0 hand xyz=[-0.048 -0.026  1.076] opening=-0.151 act_open=-0.152 route=0 raw=0 oracle=0
+t=  52.0 hand xyz=[ 0.127 -0.041  1.074] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  53.0 hand xyz=[ 0.326 -0.092  1.04 ] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  54.0 hand xyz=[ 0.346 -0.094  0.983] opening=0.449 act_open=0.455 route=0 raw=0 oracle=0
+t=  55.0 hand xyz=[ 0.332 -0.069  1.01 ] opening=0.699 act_open=0.710 route=0 raw=0 oracle=0
+t=  56.0 hand xyz=[ 0.099 -0.093  1.014] opening=0.699 act_open=0.704 route=0 raw=0 oracle=0
+t=  57.0 hand xyz=[-0.076 -0.105  0.993] opening=0.699 act_open=0.701 route=0 raw=0 oracle=0
+t=  58.0 hand xyz=[-0.054 -0.04   0.964] opening=0.522 act_open=0.499 route=0 raw=0 oracle=0
+t=  59.0 hand xyz=[-0.054 -0.03   1.039] opening=-0.151 act_open=-0.151 route=0 raw=0 oracle=0
+t=  60.0 hand xyz=[ 0.05  -0.031  1.093] opening=-0.152 act_open=-0.160 route=0 raw=0 oracle=0
+t=  61.0 hand xyz=[ 0.311 -0.085  1.044] opening=-0.152 act_open=-0.157 route=0 raw=0 oracle=0
+t=  62.0 hand xyz=[ 0.345 -0.101  0.984] opening=0.126 act_open=0.147 route=0 raw=0 oracle=0
+t=  63.0 hand xyz=[ 0.356 -0.093  1.037] opening=0.699 act_open=0.704 route=0 raw=0 oracle=0
+t=  64.0 hand xyz=[ 0.184 -0.104  1.022] opening=0.699 act_open=0.704 route=0 raw=0 oracle=0
+t=  65.0 hand xyz=[-0.063 -0.119  0.998] opening=0.699 act_open=0.704 route=0 raw=0 oracle=0
+t=  66.0 hand xyz=[-0.059 -0.044  0.977] opening=0.698 act_open=0.694 route=0 raw=0 oracle=0
+t=  67.0 hand xyz=[-0.054 -0.054  0.998] opening=-0.152 act_open=-0.152 route=0 raw=0 oracle=0
+t=  68.0 hand xyz=[-0.016 -0.035  1.108] opening=-0.153 act_open=-0.163 route=0 raw=0 oracle=0
+t=  69.0 hand xyz=[ 0.288 -0.076  1.049] opening=-0.152 act_open=-0.159 route=0 raw=0 oracle=0
+t=  70.0 hand xyz=[ 0.344 -0.106  0.999] opening=-0.153 act_open=-0.156 route=0 raw=0 oracle=0

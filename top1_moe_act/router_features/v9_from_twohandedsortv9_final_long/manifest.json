@@ -1,0 +1,2937 @@
+{
+  "dataset": "/home/student/specialist_sim_fork/lerobotdata/twohandedsortv9",
+  "checkpoint": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv9_final_long/checkpoints/last",
+  "device": "cuda",
+  "created": "2026-12-17T11:14:58.660641+00:00",
+  "layout": "summary = concat[h_router.transpose(0,1).flatten(1) (1536), state_tok (512)]",
+  "summary_dim": 2048,
+  "transition_weight": {
+    "peak_add": 4.0,
+    "scale_frames": 30.0
+  },
+  "episodes": [
+    {
+      "episode": 0,
+      "file": "episode_0000.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 1,
+      "file": "episode_0001.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 2,
+      "file": "episode_0002.npz",
+      "frames": 564,
+      "split": "val"
+    },
+    {
+      "episode": 3,
+      "file": "episode_0003.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 4,
+      "file": "episode_0004.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 5,
+      "file": "episode_0005.npz",
+      "frames": 585,
+      "split": "val"
+    },
+    {
+      "episode": 6,
+      "file": "episode_0006.npz",
+      "frames": 572,
+      "split": "train"
+    },
+    {
+      "episode": 7,
+      "file": "episode_0007.npz",
+      "frames": 559,
+      "split": "train"
+    },
+    {
+      "episode": 8,
+      "file": "episode_0008.npz",
+      "frames": 593,
+      "split": "train"
+    },
+    {
+      "episode": 9,
+      "file": "episode_0009.npz",
+      "frames": 593,
+      "split": "train"
+    },
+    {
+      "episode": 10,
+      "file": "episode_0010.npz",
+      "frames": 601,
+      "split": "train"
+    },
+    {
+      "episode": 11,
+      "file": "episode_0011.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 12,
+      "file": "episode_0012.npz",
+      "frames": 569,
+      "split": "train"
+    },
+    {
+      "episode": 13,
+      "file": "episode_0013.npz",
+      "frames": 592,
+      "split": "train"
+    },
+    {
+      "episode": 14,
+      "file": "episode_0014.npz",
+      "frames": 595,
+      "split": "train"
+    },
+    {
+      "episode": 15,
+      "file": "episode_0015.npz",
+      "frames": 572,
+      "split": "val"
+    },
+    {
+      "episode": 16,
+      "file": "episode_0016.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 17,
+      "file": "episode_0017.npz",
+      "frames": 610,
+      "split": "train"
+    },
+    {
+      "episode": 18,
+      "file": "episode_0018.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 19,
+      "file": "episode_0019.npz",
+      "frames": 595,
+      "split": "train"
+    },
+    {
+      "episode": 20,
+      "file": "episode_0020.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 21,
+      "file": "episode_0021.npz",
+      "frames": 587,
+      "split": "train"
+    },
+    {
+      "episode": 22,
+      "file": "episode_0022.npz",
+      "frames": 598,
+      "split": "train"
+    },
+    {
+      "episode": 23,
+      "file": "episode_0023.npz",
+      "frames": 559,
+      "split": "train"
+    },
+    {
+      "episode": 24,
+      "file": "episode_0024.npz",
+      "frames": 568,
+      "split": "train"
+    },
+    {
+      "episode": 25,
+      "file": "episode_0025.npz",
+      "frames": 583,
+      "split": "train"
+    },
+    {
+      "episode": 26,
+      "file": "episode_0026.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 27,
+      "file": "episode_0027.npz",
+      "frames": 587,
+      "split": "train"
+    },
+    {
+      "episode": 28,
+      "file": "episode_0028.npz",
+      "frames": 583,
+      "split": "train"
+    },
+    {
+      "episode": 29,
+      "file": "episode_0029.npz",
+      "frames": 559,
+      "split": "train"
+    },
+    {
+      "episode": 30,
+      "file": "episode_0030.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 31,
+      "file": "episode_0031.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 32,
+      "file": "episode_0032.npz",
+      "frames": 574,
+      "split": "train"
+    },
+    {
+      "episode": 33,
+      "file": "episode_0033.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 34,
+      "file": "episode_0034.npz",
+      "frames": 568,
+      "split": "train"
+    },
+    {
+      "episode": 35,
+      "file": "episode_0035.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 36,
+      "file": "episode_0036.npz",
+      "frames": 560,
+      "split": "train"
+    },
+    {
+      "episode": 37,
+      "file": "episode_0037.npz",
+      "frames": 574,
+      "split": "train"
+    },
+    {
+      "episode": 38,
+      "file": "episode_0038.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 39,
+      "file": "episode_0039.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 40,
+      "file": "episode_0040.npz",
+      "frames": 588,
+      "split": "train"
+    },
+    {
+      "episode": 41,
+      "file": "episode_0041.npz",
+      "frames": 579,
+      "split": "val"
+    },
+    {
+      "episode": 42,
+      "file": "episode_0042.npz",
+      "frames": 556,
+      "split": "train"
+    },
+    {
+      "episode": 43,
+      "file": "episode_0043.npz",
+      "frames": 572,
+      "split": "train"
+    },
+    {
+      "episode": 44,
+      "file": "episode_0044.npz",
+      "frames": 558,
+      "split": "train"
+    },
+    {
+      "episode": 45,
+      "file": "episode_0045.npz",
+      "frames": 570,
+      "split": "train"
+    },
+    {
+      "episode": 46,
+      "file": "episode_0046.npz",
+      "frames": 590,
+      "split": "train"
+    },
+    {
+      "episode": 47,
+      "file": "episode_0047.npz",
+      "frames": 555,
+      "split": "train"
+    },
+    {
+      "episode": 48,
+      "file": "episode_0048.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 49,
+      "file": "episode_0049.npz",
+      "frames": 561,
+      "split": "train"
+    },
+    {
+      "episode": 50,
+      "file": "episode_0050.npz",
+      "frames": 591,
+      "split": "train"
+    },
+    {
+      "episode": 51,
+      "file": "episode_0051.npz",
+      "frames": 587,
+      "split": "train"
+    },
+    {
+      "episode": 52,
+      "file": "episode_0052.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 53,
+      "file": "episode_0053.npz",
+      "frames": 591,
+      "split": "train"
+    },
+    {
+      "episode": 54,
+      "file": "episode_0054.npz",
+      "frames": 585,
+      "split": "val"
+    },
+    {
+      "episode": 55,
+      "file": "episode_0055.npz",
+      "frames": 552,
+      "split": "train"
+    },
+    {
+      "episode": 56,
+      "file": "episode_0056.npz",
+      "frames": 604,
+      "split": "train"
+    },
+    {
+      "episode": 57,
+      "file": "episode_0057.npz",
+      "frames": 558,
+      "split": "train"
+    },
+    {
+      "episode": 58,
+      "file": "episode_0058.npz",
+      "frames": 570,
+      "split": "train"
+    },
+    {
+      "episode": 59,
+      "file": "episode_0059.npz",
+      "frames": 610,
+      "split": "train"
+    },
+    {
+      "episode": 60,
+      "file": "episode_0060.npz",
+      "frames": 556,
+      "split": "train"
+    },
+    {
+      "episode": 61,
+      "file": "episode_0061.npz",
+      "frames": 579,
+      "split": "train"
+    },
+    {
+      "episode": 62,
+      "file": "episode_0062.npz",
+      "frames": 585,
+      "split": "train"
+    },
+    {
+      "episode": 63,
+      "file": "episode_0063.npz",
+      "frames": 582,
+      "split": "val"
+    },
+    {
+      "episode": 64,
+      "file": "episode_0064.npz",
+      "frames": 557,
+      "split": "train"
+    },
+    {
+      "episode": 65,
+      "file": "episode_0065.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 66,
+      "file": "episode_0066.npz",
+      "frames": 585,
+      "split": "train"
+    },
+    {
+      "episode": 67,
+      "file": "episode_0067.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 68,
+      "file": "episode_0068.npz",
+      "frames": 591,
+      "split": "train"
+    },
+    {
+      "episode": 69,
+      "file": "episode_0069.npz",
+      "frames": 576,
+      "split": "train"
+    },
+    {
+      "episode": 70,
+      "file": "episode_0070.npz",
+      "frames": 582,
+      "split": "train"
+    },
+    {
+      "episode": 71,
+      "file": "episode_0071.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 72,
+      "file": "episode_0072.npz",
+      "frames": 556,
+      "split": "train"
+    },
+    {
+      "episode": 73,
+      "file": "episode_0073.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 74,
+      "file": "episode_0074.npz",
+      "frames": 569,
+      "split": "train"
+    },
+    {
+      "episode": 75,
+      "file": "episode_0075.npz",
+      "frames": 576,
+      "split": "val"
+    },
+    {
+      "episode": 76,
+      "file": "episode_0076.npz",
+      "frames": 559,
+      "split": "train"
+    },
+    {
+      "episode": 77,
+      "file": "episode_0077.npz",
+      "frames": 579,
+      "split": "train"
+    },
+    {
+      "episode": 78,
+      "file": "episode_0078.npz",
+      "frames": 576,
+      "split": "train"
+    },
+    {
+      "episode": 79,
+      "file": "episode_0079.npz",
+      "frames": 590,
+      "split": "train"
+    },
+    {
+      "episode": 80,
+      "file": "episode_0080.npz",
+      "frames": 604,
+      "split": "train"
+    },
+    {
+      "episode": 81,
+      "file": "episode_0081.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 82,
+      "file": "episode_0082.npz",
+      "frames": 592,
+      "split": "train"
+    },
+    {
+      "episode": 83,
+      "file": "episode_0083.npz",
+      "frames": 578,
+      "split": "val"
+    },
+    {
+      "episode": 84,
+      "file": "episode_0084.npz",
+      "frames": 555,
+      "split": "train"
+    },
+    {
+      "episode": 85,
+      "file": "episode_0085.npz",
+      "frames": 609,
+      "split": "train"
+    },
+    {
+      "episode": 86,
+      "file": "episode_0086.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 87,
+      "file": "episode_0087.npz",
+      "frames": 553,
+      "split": "train"
+    },
+    {
+      "episode": 88,
+      "file": "episode_0088.npz",
+      "frames": 572,
+      "split": "val"
+    },
+    {
+      "episode": 89,
+      "file": "episode_0089.npz",
+      "frames": 587,
+      "split": "train"
+    },
+    {
+      "episode": 90,
+      "file": "episode_0090.npz",
+      "frames": 583,
+      "split": "train"
+    },
+    {
+      "episode": 91,
+      "file": "episode_0091.npz",
+      "frames": 571,
+      "split": "train"
+    },
+    {
+      "episode": 92,
+      "file": "episode_0092.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 93,
+      "file": "episode_0093.npz",
+      "frames": 595,
+      "split": "train"
+    },
+    {
+      "episode": 94,
+      "file": "episode_0094.npz",
+      "frames": 586,
+      "split": "val"
+    },
+    {
+      "episode": 95,
+      "file": "episode_0095.npz",
+      "frames": 579,
+      "split": "train"
+    },
+    {
+      "episode": 96,
+      "file": "episode_0096.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 97,
+      "file": "episode_0097.npz",
+      "frames": 604,
+      "split": "train"
+    },
+    {
+      "episode": 98,
+      "file": "episode_0098.npz",
+      "frames": 564,
+      "split": "val"
+    },
+    {
+      "episode": 99,
+      "file": "episode_0099.npz",
+      "frames": 555,
+      "split": "train"
+    },
+    {
+      "episode": 100,
+      "file": "episode_0100.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 101,
+      "file": "episode_0101.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 102,
+      "file": "episode_0102.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 103,
+      "file": "episode_0103.npz",
+      "frames": 578,
+      "split": "val"
+    },
+    {
+      "episode": 104,
+      "file": "episode_0104.npz",
+      "frames": 590,
+      "split": "train"
+    },
+    {
+      "episode": 105,
+      "file": "episode_0105.npz",
+      "frames": 574,
+      "split": "train"
+    },
+    {
+      "episode": 106,
+      "file": "episode_0106.npz",
+      "frames": 585,
+      "split": "train"
+    },
+    {
+      "episode": 107,
+      "file": "episode_0107.npz",
+      "frames": 574,
+      "split": "train"
+    },
+    {
+      "episode": 108,
+      "file": "episode_0108.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 109,
+      "file": "episode_0109.npz",
+      "frames": 568,
+      "split": "train"
+    },
+    {
+      "episode": 110,
+      "file": "episode_0110.npz",
+      "frames": 569,
+      "split": "train"
+    },
+    {
+      "episode": 111,
+      "file": "episode_0111.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 112,
+      "file": "episode_0112.npz",
+      "frames": 576,
+      "split": "train"
+    },
+    {
+      "episode": 113,
+      "file": "episode_0113.npz",
+      "frames": 570,
+      "split": "train"
+    },
+    {
+      "episode": 114,
+      "file": "episode_0114.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 115,
+      "file": "episode_0115.npz",
+      "frames": 598,
+      "split": "train"
+    },
+    {
+      "episode": 116,
+      "file": "episode_0116.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 117,
+      "file": "episode_0117.npz",
+      "frames": 565,
+      "split": "train"
+    },
+    {
+      "episode": 118,
+      "file": "episode_0118.npz",
+      "frames": 579,
+      "split": "train"
+    },
+    {
+      "episode": 119,
+      "file": "episode_0119.npz",
+      "frames": 580,
+      "split": "val"
+    },
+    {
+      "episode": 120,
+      "file": "episode_0120.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 121,
+      "file": "episode_0121.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 122,
+      "file": "episode_0122.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 123,
+      "file": "episode_0123.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 124,
+      "file": "episode_0124.npz",
+      "frames": 560,
+      "split": "train"
+    },
+    {
+      "episode": 125,
+      "file": "episode_0125.npz",
+      "frames": 602,
+      "split": "train"
+    },
+    {
+      "episode": 126,
+      "file": "episode_0126.npz",
+      "frames": 597,
+      "split": "train"
+    },
+    {
+      "episode": 127,
+      "file": "episode_0127.npz",
+      "frames": 561,
+      "split": "train"
+    },
+    {
+      "episode": 128,
+      "file": "episode_0128.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 129,
+      "file": "episode_0129.npz",
+      "frames": 576,
+      "split": "train"
+    },
+    {
+      "episode": 130,
+      "file": "episode_0130.npz",
+      "frames": 600,
+      "split": "train"
+    },
+    {
+      "episode": 131,
+      "file": "episode_0131.npz",
+      "frames": 592,
+      "split": "train"
+    },
+    {
+      "episode": 132,
+      "file": "episode_0132.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 133,
+      "file": "episode_0133.npz",
+      "frames": 582,
+      "split": "val"
+    },
+    {
+      "episode": 134,
+      "file": "episode_0134.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 135,
+      "file": "episode_0135.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 136,
+      "file": "episode_0136.npz",
+      "frames": 565,
+      "split": "train"
+    },
+    {
+      "episode": 137,
+      "file": "episode_0137.npz",
+      "frames": 593,
+      "split": "train"
+    },
+    {
+      "episode": 138,
+      "file": "episode_0138.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 139,
+      "file": "episode_0139.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 140,
+      "file": "episode_0140.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 141,
+      "file": "episode_0141.npz",
+      "frames": 603,
+      "split": "train"
+    },
+    {
+      "episode": 142,
+      "file": "episode_0142.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 143,
+      "file": "episode_0143.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 144,
+      "file": "episode_0144.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 145,
+      "file": "episode_0145.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 146,
+      "file": "episode_0146.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 147,
+      "file": "episode_0147.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 148,
+      "file": "episode_0148.npz",
+      "frames": 590,
+      "split": "train"
+    },
+    {
+      "episode": 149,
+      "file": "episode_0149.npz",
+      "frames": 568,
+      "split": "train"
+    },
+    {
+      "episode": 150,
+      "file": "episode_0150.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 151,
+      "file": "episode_0151.npz",
+      "frames": 596,
+      "split": "train"
+    },
+    {
+      "episode": 152,
+      "file": "episode_0152.npz",
+      "frames": 582,
+      "split": "train"
+    },
+    {
+      "episode": 153,
+      "file": "episode_0153.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 154,
+      "file": "episode_0154.npz",
+      "frames": 595,
+      "split": "train"
+    },
+    {
+      "episode": 155,
+      "file": "episode_0155.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 156,
+      "file": "episode_0156.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 157,
+      "file": "episode_0157.npz",
+      "frames": 564,
+      "split": "train"
+    },
+    {
+      "episode": 158,
+      "file": "episode_0158.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 159,
+      "file": "episode_0159.npz",
+      "frames": 600,
+      "split": "train"
+    },
+    {
+      "episode": 160,
+      "file": "episode_0160.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 161,
+      "file": "episode_0161.npz",
+      "frames": 572,
+      "split": "train"
+    },
+    {
+      "episode": 162,
+      "file": "episode_0162.npz",
+      "frames": 576,
+      "split": "val"
+    },
+    {
+      "episode": 163,
+      "file": "episode_0163.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 164,
+      "file": "episode_0164.npz",
+      "frames": 602,
+      "split": "train"
+    },
+    {
+      "episode": 165,
+      "file": "episode_0165.npz",
+      "frames": 600,
+      "split": "train"
+    },
+    {
+      "episode": 166,
+      "file": "episode_0166.npz",
+      "frames": 573,
+      "split": "val"
+    },
+    {
+      "episode": 167,
+      "file": "episode_0167.npz",
+      "frames": 603,
+      "split": "val"
+    },
+    {
+      "episode": 168,
+      "file": "episode_0168.npz",
+      "frames": 588,
+      "split": "train"
+    },
+    {
+      "episode": 169,
+      "file": "episode_0169.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 170,
+      "file": "episode_0170.npz",
+      "frames": 582,
+      "split": "train"
+    },
+    {
+      "episode": 171,
+      "file": "episode_0171.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 172,
+      "file": "episode_0172.npz",
+      "frames": 608,
+      "split": "train"
+    },
+    {
+      "episode": 173,
+      "file": "episode_0173.npz",
+      "frames": 587,
+      "split": "train"
+    },
+    {
+      "episode": 174,
+      "file": "episode_0174.npz",
+      "frames": 583,
+      "split": "train"
+    },
+    {
+      "episode": 175,
+      "file": "episode_0175.npz",
+      "frames": 571,
+      "split": "train"
+    },
+    {
+      "episode": 176,
+      "file": "episode_0176.npz",
+      "frames": 572,
+      "split": "train"
+    },
+    {
+      "episode": 177,
+      "file": "episode_0177.npz",
+      "frames": 585,
+      "split": "train"
+    },
+    {
+      "episode": 178,
+      "file": "episode_0178.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 179,
+      "file": "episode_0179.npz",
+      "frames": 571,
+      "split": "train"
+    },
+    {
+      "episode": 180,
+      "file": "episode_0180.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 181,
+      "file": "episode_0181.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 182,
+      "file": "episode_0182.npz",
+      "frames": 602,
+      "split": "train"
+    },
+    {
+      "episode": 183,
+      "file": "episode_0183.npz",
+      "frames": 602,
+      "split": "train"
+    },
+    {
+      "episode": 184,
+      "file": "episode_0184.npz",
+      "frames": 564,
+      "split": "train"
+    },
+    {
+      "episode": 185,
+      "file": "episode_0185.npz",
+      "frames": 602,
+      "split": "train"
+    },
+    {
+      "episode": 186,
+      "file": "episode_0186.npz",
+      "frames": 561,
+      "split": "train"
+    },
+    {
+      "episode": 187,
+      "file": "episode_0187.npz",
+      "frames": 604,
+      "split": "train"
+    },
+    {
+      "episode": 188,
+      "file": "episode_0188.npz",
+      "frames": 588,
+      "split": "train"
+    },
+    {
+      "episode": 189,
+      "file": "episode_0189.npz",
+      "frames": 583,
+      "split": "train"
+    },
+    {
+      "episode": 190,
+      "file": "episode_0190.npz",
+      "frames": 588,
+      "split": "train"
+    },
+    {
+      "episode": 191,
+      "file": "episode_0191.npz",
+      "frames": 588,
+      "split": "train"
+    },
+    {
+      "episode": 192,
+      "file": "episode_0192.npz",
+      "frames": 595,
+      "split": "train"
+    },
+    {
+      "episode": 193,
+      "file": "episode_0193.npz",
+      "frames": 554,
+      "split": "train"
+    },
+    {
+      "episode": 194,
+      "file": "episode_0194.npz",
+      "frames": 588,
+      "split": "train"
+    },
+    {
+      "episode": 195,
+      "file": "episode_0195.npz",
+      "frames": 558,
+      "split": "train"
+    },
+    {
+      "episode": 196,
+      "file": "episode_0196.npz",
+      "frames": 582,
+      "split": "train"
+    },
+    {
+      "episode": 197,
+      "file": "episode_0197.npz",
+      "frames": 598,
+      "split": "train"
+    },
+    {
+      "episode": 198,
+      "file": "episode_0198.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 199,
+      "file": "episode_0199.npz",
+      "frames": 560,
+      "split": "val"
+    },
+    {
+      "episode": 200,
+      "file": "episode_0200.npz",
+      "frames": 604,
+      "split": "train"
+    },
+    {
+      "episode": 201,
+      "file": "episode_0201.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 202,
+      "file": "episode_0202.npz",
+      "frames": 602,
+      "split": "train"
+    },
+    {
+      "episode": 203,
+      "file": "episode_0203.npz",
+      "frames": 592,
+      "split": "train"
+    },
+    {
+      "episode": 204,
+      "file": "episode_0204.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 205,
+      "file": "episode_0205.npz",
+      "frames": 552,
+      "split": "train"
+    },
+    {
+      "episode": 206,
+      "file": "episode_0206.npz",
+      "frames": 560,
+      "split": "train"
+    },
+    {
+      "episode": 207,
+      "file": "episode_0207.npz",
+      "frames": 599,
+      "split": "train"
+    },
+    {
+      "episode": 208,
+      "file": "episode_0208.npz",
+      "frames": 557,
+      "split": "val"
+    },
+    {
+      "episode": 209,
+      "file": "episode_0209.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 210,
+      "file": "episode_0210.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 211,
+      "file": "episode_0211.npz",
+      "frames": 597,
+      "split": "train"
+    },
+    {
+      "episode": 212,
+      "file": "episode_0212.npz",
+      "frames": 585,
+      "split": "train"
+    },
+    {
+      "episode": 213,
+      "file": "episode_0213.npz",
+      "frames": 561,
+      "split": "train"
+    },
+    {
+      "episode": 214,
+      "file": "episode_0214.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 215,
+      "file": "episode_0215.npz",
+      "frames": 590,
+      "split": "train"
+    },
+    {
+      "episode": 216,
+      "file": "episode_0216.npz",
+      "frames": 571,
+      "split": "train"
+    },
+    {
+      "episode": 217,
+      "file": "episode_0217.npz",
+      "frames": 575,
+      "split": "train"
+    },
+    {
+      "episode": 218,
+      "file": "episode_0218.npz",
+      "frames": 591,
+      "split": "train"
+    },
+    {
+      "episode": 219,
+      "file": "episode_0219.npz",
+      "frames": 593,
+      "split": "val"
+    },
+    {
+      "episode": 220,
+      "file": "episode_0220.npz",
+      "frames": 597,
+      "split": "train"
+    },
+    {
+      "episode": 221,
+      "file": "episode_0221.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 222,
+      "file": "episode_0222.npz",
+      "frames": 594,
+      "split": "train"
+    },
+    {
+      "episode": 223,
+      "file": "episode_0223.npz",
+      "frames": 580,
+      "split": "val"
+    },
+    {
+      "episode": 224,
+      "file": "episode_0224.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 225,
+      "file": "episode_0225.npz",
+      "frames": 583,
+      "split": "val"
+    },
+    {
+      "episode": 226,
+      "file": "episode_0226.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 227,
+      "file": "episode_0227.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 228,
+      "file": "episode_0228.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 229,
+      "file": "episode_0229.npz",
+      "frames": 558,
+      "split": "train"
+    },
+    {
+      "episode": 230,
+      "file": "episode_0230.npz",
+      "frames": 564,
+      "split": "train"
+    },
+    {
+      "episode": 231,
+      "file": "episode_0231.npz",
+      "frames": 573,
+      "split": "train"
+    },
+    {
+      "episode": 232,
+      "file": "episode_0232.npz",
+      "frames": 595,
+      "split": "val"
+    },
+    {
+      "episode": 233,
+      "file": "episode_0233.npz",
+      "frames": 594,
+      "split": "train"
+    },
+    {
+      "episode": 234,
+      "file": "episode_0234.npz",
+      "frames": 553,
+      "split": "train"
+    },
+    {
+      "episode": 235,
+      "file": "episode_0235.npz",
+      "frames": 595,
+      "split": "val"
+    },
+    {
+      "episode": 236,
+      "file": "episode_0236.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 237,
+      "file": "episode_0237.npz",
+      "frames": 596,
+      "split": "train"
+    },
+    {
+      "episode": 238,
+      "file": "episode_0238.npz",
+      "frames": 560,
+      "split": "train"
+    },
+    {
+      "episode": 239,
+      "file": "episode_0239.npz",
+      "frames": 5095,
+      "split": "train"
+    },
+    {
+      "episode": 240,
+      "file": "episode_0240.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 241,
+      "file": "episode_0241.npz",
+      "frames": 582,
+      "split": "train"
+    },
+    {
+      "episode": 242,
+      "file": "episode_0242.npz",
+      "frames": 592,
+      "split": "train"
+    },
+    {
+      "episode": 243,
+      "file": "episode_0243.npz",
+      "frames": 579,
+      "split": "train"
+    },
+    {
+      "episode": 244,
+      "file": "episode_0244.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 245,
+      "file": "episode_0245.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 246,
+      "file": "episode_0246.npz",
+      "frames": 577,
+      "split": "val"
+    },
+    {
+      "episode": 247,
+      "file": "episode_0247.npz",
+      "frames": 559,
+      "split": "train"
+    },
+    {
+      "episode": 248,
+      "file": "episode_0248.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 249,
+      "file": "episode_0249.npz",
+      "frames": 565,
+      "split": "train"
+    },
+    {
+      "episode": 250,
+      "file": "episode_0250.npz",
+      "frames": 560,
+      "split": "train"
+    },
+    {
+      "episode": 251,
+      "file": "episode_0251.npz",
+      "frames": 568,
+      "split": "train"
+    },
+    {
+      "episode": 252,
+      "file": "episode_0252.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 253,
+      "file": "episode_0253.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 254,
+      "file": "episode_0254.npz",
+      "frames": 559,
+      "split": "train"
+    },
+    {
+      "episode": 255,
+      "file": "episode_0255.npz",
+      "frames": 571,
+      "split": "train"
+    },
+    {
+      "episode": 256,
+      "file": "episode_0256.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 257,
+      "file": "episode_0257.npz",
+      "frames": 578,
+      "split": "train"
+    },
+    {
+      "episode": 258,
+      "file": "episode_0258.npz",
+      "frames": 593,
+      "split": "train"
+    },
+    {
+      "episode": 259,
+      "file": "episode_0259.npz",
+      "frames": 592,
+      "split": "train"
+    },
+    {
+      "episode": 260,
+      "file": "episode_0260.npz",
+      "frames": 554,
+      "split": "train"
+    },
+    {
+      "episode": 261,
+      "file": "episode_0261.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 262,
+      "file": "episode_0262.npz",
+      "frames": 561,
+      "split": "val"
+    },
+    {
+      "episode": 263,
+      "file": "episode_0263.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 264,
+      "file": "episode_0264.npz",
+      "frames": 604,
+      "split": "train"
+    },
+    {
+      "episode": 265,
+      "file": "episode_0265.npz",
+      "frames": 573,
+      "split": "train"
+    },
+    {
+      "episode": 266,
+      "file": "episode_0266.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 267,
+      "file": "episode_0267.npz",
+      "frames": 585,
+      "split": "train"
+    },
+    {
+      "episode": 268,
+      "file": "episode_0268.npz",
+      "frames": 594,
+      "split": "train"
+    },
+    {
+      "episode": 269,
+      "file": "episode_0269.npz",
+      "frames": 576,
+      "split": "val"
+    },
+    {
+      "episode": 270,
+      "file": "episode_0270.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 271,
+      "file": "episode_0271.npz",
+      "frames": 586,
+      "split": "train"
+    },
+    {
+      "episode": 272,
+      "file": "episode_0272.npz",
+      "frames": 593,
+      "split": "train"
+    },
+    {
+      "episode": 273,
+      "file": "episode_0273.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 274,
+      "file": "episode_0274.npz",
+      "frames": 584,
+      "split": "train"
+    },
+    {
+      "episode": 275,
+      "file": "episode_0275.npz",
+      "frames": 582,
+      "split": "train"
+    },
+    {
+      "episode": 276,
+      "file": "episode_0276.npz",
+      "frames": 565,
+      "split": "train"
+    },
+    {
+      "episode": 277,
+      "file": "episode_0277.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 278,
+      "file": "episode_0278.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 279,
+      "file": "episode_0279.npz",
+      "frames": 580,
+      "split": "train"
+    },
+    {
+      "episode": 280,
+      "file": "episode_0280.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 281,
+      "file": "episode_0281.npz",
+      "frames": 554,
+      "split": "train"
+    },
+    {
+      "episode": 282,
+      "file": "episode_0282.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 283,
+      "file": "episode_0283.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 284,
+      "file": "episode_0284.npz",
+      "frames": 573,
+      "split": "val"
+    },
+    {
+      "episode": 285,
+      "file": "episode_0285.npz",
+      "frames": 569,
+      "split": "train"
+    },
+    {
+      "episode": 286,
+      "file": "episode_0286.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 287,
+      "file": "episode_0287.npz",
+      "frames": 581,
+      "split": "train"
+    },
+    {
+      "episode": 288,
+      "file": "episode_0288.npz",
+      "frames": 589,
+      "split": "train"
+    },
+    {
+      "episode": 289,
+      "file": "episode_0289.npz",
+      "frames": 566,
+      "split": "train"
+    },
+    {
+      "episode": 290,
+      "file": "episode_0290.npz",
+      "frames": 587,
+      "split": "train"
+    },
+    {
+      "episode": 291,
+      "file": "episode_0291.npz",
+      "frames": 567,
+      "split": "train"
+    },
+    {
+      "episode": 292,
+      "file": "episode_0292.npz",
+      "frames": 573,
+      "split": "train"
+    },
+    {
+      "episode": 293,
+      "file": "episode_0293.npz",
+      "frames": 564,
+      "split": "train"
+    },
+    {
+      "episode": 294,
+      "file": "episode_0294.npz",
+      "frames": 567,
+      "split": "train"
+    },
+    {
+      "episode": 295,
+      "file": "episode_0295.npz",
+      "frames": 571,
+      "split": "train"
+    },
+    {
+      "episode": 296,
+      "file": "episode_0296.npz",
+      "frames": 579,
+      "split": "train"
+    },
+    {
+      "episode": 297,
+      "file": "episode_0297.npz",
+      "frames": 569,
+      "split": "train"
+    },
+    {
+      "episode": 298,
+      "file": "episode_0298.npz",
+      "frames": 599,
+      "split": "train"
+    },
+    {
+      "episode": 299,
+      "file": "episode_0299.npz",
+      "frames": 558,
+      "split": "val"
+    },
+    {
+      "episode": 300,
+      "file": "episode_0300.npz",
+      "frames": 563,
+      "split": "train"
+    },
+    {
+      "episode": 301,
+      "file": "episode_0301.npz",
+      "frames": 574,
+      "split": "train"
+    },
+    {
+      "episode": 302,
+      "file": "episode_0302.npz",
+      "frames": 562,
+      "split": "train"
+    },
+    {
+      "episode": 303,
+      "file": "episode_0303.npz",
+      "frames": 577,
+      "split": "train"
+    },
+    {
+      "episode": 304,
+      "file": "episode_0304.npz",
+      "frames": 591,
+      "split": "train"
+    },
+    {
+      "episode": 305,
+      "file": "episode_0305.npz",
+      "frames": 606,
+      "split": "train"
+    },
+    {
+      "episode": 306,
+      "file": "episode_0306.npz",
+      "frames": 557,
+      "split": "train"
+    },
+    {
+      "episode": 307,
+      "file": "episode_0307.npz",
+      "frames": 558,
+      "split": "train"
+    },
+    {
+      "episode": 308,
+      "file": "episode_0308.npz",
+      "frames": 567,
+      "split": "val"
+    },
+    {
+      "episode": 309,
+      "file": "episode_0309.npz",
+      "frames": 570,
+      "split": "train"
+    },
+    {
+      "episode": 310,
+      "file": "episode_0310.npz",
+      "frames": 560,
+      "split": "val"
+    },
+    {
+      "episode": 311,
+      "file": "episode_0311.npz",
+      "frames": 601,
+      "split": "train"
+    },
+    {
+      "episode": 312,
+      "file": "episode_0312.npz",
+      "frames": 596,
+      "split": "train"
+    },
+    {
+      "episode": 313,
+      "file": "episode_0313.npz",
+      "frames": 741,
+      "split": "train"
+    },
+    {
+      "episode": 314,
+      "file": "episode_0314.npz",
+      "frames": 734,
+      "split": "train"
+    },
+    {
+      "episode": 315,
+      "file": "episode_0315.npz",
+      "frames": 733,
+      "split": "train"
+    },
+    {
+      "episode": 316,
+      "file": "episode_0316.npz",
+      "frames": 744,
+      "split": "val"
+    },
+    {
+      "episode": 317,
+      "file": "episode_0317.npz",
+      "frames": 730,
+      "split": "train"
+    },
+    {
+      "episode": 318,
+      "file": "episode_0318.npz",
+      "frames": 732,
+      "split": "train"
+    },
+    {
+      "episode": 319,
+      "file": "episode_0319.npz",
+      "frames": 741,
+      "split": "train"
+    },
+    {
+      "episode": 320,
+      "file": "episode_0320.npz",
+      "frames": 715,
+      "split": "train"
+    },
+    {
+      "episode": 321,
+      "file": "episode_0321.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 322,
+      "file": "episode_0322.npz",
+      "frames": 733,
+      "split": "train"
+    },
+    {
+      "episode": 323,
+      "file": "episode_0323.npz",
+      "frames": 727,
+      "split": "train"
+    },
+    {
+      "episode": 324,
+      "file": "episode_0324.npz",
+      "frames": 715,
+      "split": "train"
+    },
+    {
+      "episode": 325,
+      "file": "episode_0325.npz",
+      "frames": 722,
+      "split": "train"
+    },
+    {
+      "episode": 326,
+      "file": "episode_0326.npz",
+      "frames": 735,
+      "split": "val"
+    },
+    {
+      "episode": 327,
+      "file": "episode_0327.npz",
+      "frames": 708,
+      "split": "train"
+    },
+    {
+      "episode": 328,
+      "file": "episode_0328.npz",
+      "frames": 730,
+      "split": "train"
+    },
+    {
+      "episode": 329,
+      "file": "episode_0329.npz",
+      "frames": 724,
+      "split": "train"
+    },
+    {
+      "episode": 330,
+      "file": "episode_0330.npz",
+      "frames": 738,
+      "split": "train"
+    },
+    {
+      "episode": 331,
+      "file": "episode_0331.npz",
+      "frames": 735,
+      "split": "train"
+    },
+    {
+      "episode": 332,
+      "file": "episode_0332.npz",
+      "frames": 739,
+      "split": "train"
+    },
+    {
+      "episode": 333,
+      "file": "episode_0333.npz",
+      "frames": 721,
+      "split": "train"
+    },
+    {
+      "episode": 334,
+      "file": "episode_0334.npz",
+      "frames": 733,
+      "split": "train"
+    },
+    {
+      "episode": 335,
+      "file": "episode_0335.npz",
+      "frames": 732,
+      "split": "train"
+    },
+    {
+      "episode": 336,
+      "file": "episode_0336.npz",
+      "frames": 733,
+      "split": "train"
+    },
+    {
+      "episode": 337,
+      "file": "episode_0337.npz",
+      "frames": 739,
+      "split": "val"
+    },
+    {
+      "episode": 338,
+      "file": "episode_0338.npz",
+      "frames": 728,
+      "split": "train"
+    },
+    {
+      "episode": 339,
+      "file": "episode_0339.npz",
+      "frames": 709,
+      "split": "train"
+    },
+    {
+      "episode": 340,
+      "file": "episode_0340.npz",
+      "frames": 707,
+      "split": "train"
+    },
+    {
+      "episode": 341,
+      "file": "episode_0341.npz",
+      "frames": 728,
+      "split": "train"
+    },
+    {
+      "episode": 342,
+      "file": "episode_0342.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 343,
+      "file": "episode_0343.npz",
+      "frames": 747,
+      "split": "val"
+    },
+    {
+      "episode": 344,
+      "file": "episode_0344.npz",
+      "frames": 726,
+      "split": "train"
+    },
+    {
+      "episode": 345,
+      "file": "episode_0345.npz",
+      "frames": 735,
+      "split": "train"
+    },
+    {
+      "episode": 346,
+      "file": "episode_0346.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 347,
+      "file": "episode_0347.npz",
+      "frames": 713,
+      "split": "train"
+    },
+    {
+      "episode": 348,
+      "file": "episode_0348.npz",
+      "frames": 716,
+      "split": "val"
+    },
+    {
+      "episode": 349,
+      "file": "episode_0349.npz",
+      "frames": 742,
+      "split": "train"
+    },
+    {
+      "episode": 350,
+      "file": "episode_0350.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 351,
+      "file": "episode_0351.npz",
+      "frames": 739,
+      "split": "train"
+    },
+    {
+      "episode": 352,
+      "file": "episode_0352.npz",
+      "frames": 704,
+      "split": "train"
+    },
+    {
+      "episode": 353,
+      "file": "episode_0353.npz",
+      "frames": 712,
+      "split": "train"
+    },
+    {
+      "episode": 354,
+      "file": "episode_0354.npz",
+      "frames": 729,
+      "split": "train"
+    },
+    {
+      "episode": 355,
+      "file": "episode_0355.npz",
+      "frames": 731,
+      "split": "train"
+    },
+    {
+      "episode": 356,
+      "file": "episode_0356.npz",
+      "frames": 720,
+      "split": "train"
+    },
+    {
+      "episode": 357,
+      "file": "episode_0357.npz",
+      "frames": 732,
+      "split": "train"
+    },
+    {
+      "episode": 358,
+      "file": "episode_0358.npz",
+      "frames": 736,
+      "split": "val"
+    },
+    {
+      "episode": 359,
+      "file": "episode_0359.npz",
+      "frames": 711,
+      "split": "train"
+    },
+    {
+      "episode": 360,
+      "file": "episode_0360.npz",
+      "frames": 743,
+      "split": "train"
+    },
+    {
+      "episode": 361,
+      "file": "episode_0361.npz",
+      "frames": 706,
+      "split": "train"
+    },
+    {
+      "episode": 362,
+      "file": "episode_0362.npz",
+      "frames": 724,
+      "split": "val"
+    },
+    {
+      "episode": 363,
+      "file": "episode_0363.npz",
+      "frames": 747,
+      "split": "train"
+    },
+    {
+      "episode": 364,
+      "file": "episode_0364.npz",
+      "frames": 750,
+      "split": "train"
+    },
+    {
+      "episode": 365,
+      "file": "episode_0365.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 366,
+      "file": "episode_0366.npz",
+      "frames": 737,
+      "split": "train"
+    },
+    {
+      "episode": 367,
+      "file": "episode_0367.npz",
+      "frames": 750,
+      "split": "train"
+    },
+    {
+      "episode": 368,
+      "file": "episode_0368.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 369,
+      "file": "episode_0369.npz",
+      "frames": 723,
+      "split": "train"
+    },
+    {
+      "episode": 370,
+      "file": "episode_0370.npz",
+      "frames": 732,
+      "split": "train"
+    },
+    {
+      "episode": 371,
+      "file": "episode_0371.npz",
+      "frames": 736,
+      "split": "train"
+    },
+    {
+      "episode": 372,
+      "file": "episode_0372.npz",
+      "frames": 731,
+      "split": "val"
+    },
+    {
+      "episode": 373,
+      "file": "episode_0373.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 374,
+      "file": "episode_0374.npz",
+      "frames": 747,
+      "split": "train"
+    },
+    {
+      "episode": 375,
+      "file": "episode_0375.npz",
+      "frames": 716,
+      "split": "val"
+    },
+    {
+      "episode": 376,
+      "file": "episode_0376.npz",
+      "frames": 742,
+      "split": "train"
+    },
+    {
+      "episode": 377,
+      "file": "episode_0377.npz",
+      "frames": 710,
+      "split": "train"
+    },
+    {
+      "episode": 378,
+      "file": "episode_0378.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 379,
+      "file": "episode_0379.npz",
+      "frames": 705,
+      "split": "train"
+    },
+    {
+      "episode": 380,
+      "file": "episode_0380.npz",
+      "frames": 731,
+      "split": "train"
+    },
+    {
+      "episode": 381,
+      "file": "episode_0381.npz",
+      "frames": 713,
+      "split": "val"
+    },
+    {
+      "episode": 382,
+      "file": "episode_0382.npz",
+      "frames": 738,
+      "split": "train"
+    },
+    {
+      "episode": 383,
+      "file": "episode_0383.npz",
+      "frames": 753,
+      "split": "train"
+    },
+    {
+      "episode": 384,
+      "file": "episode_0384.npz",
+      "frames": 722,
+      "split": "train"
+    },
+    {
+      "episode": 385,
+      "file": "episode_0385.npz",
+      "frames": 743,
+      "split": "train"
+    },
+    {
+      "episode": 386,
+      "file": "episode_0386.npz",
+      "frames": 739,
+      "split": "train"
+    },
+    {
+      "episode": 387,
+      "file": "episode_0387.npz",
+      "frames": 741,
+      "split": "train"
+    },
+    {
+      "episode": 388,
+      "file": "episode_0388.npz",
+      "frames": 742,
+      "split": "train"
+    },
+    {
+      "episode": 389,
+      "file": "episode_0389.npz",
+      "frames": 720,
+      "split": "train"
+    },
+    {
+      "episode": 390,
+      "file": "episode_0390.npz",
+      "frames": 726,
+      "split": "train"
+    },
+    {
+      "episode": 391,
+      "file": "episode_0391.npz",
+      "frames": 733,
+      "split": "train"
+    },
+    {
+      "episode": 392,
+      "file": "episode_0392.npz",
+      "frames": 703,
+      "split": "train"
+    },
+    {
+      "episode": 393,
+      "file": "episode_0393.npz",
+      "frames": 735,
+      "split": "train"
+    },
+    {
+      "episode": 394,
+      "file": "episode_0394.npz",
+      "frames": 708,
+      "split": "train"
+    },
+    {
+      "episode": 395,
+      "file": "episode_0395.npz",
+      "frames": 752,
+      "split": "train"
+    },
+    {
+      "episode": 396,
+      "file": "episode_0396.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 397,
+      "file": "episode_0397.npz",
+      "frames": 720,
+      "split": "train"
+    },
+    {
+      "episode": 398,
+      "file": "episode_0398.npz",
+      "frames": 734,
+      "split": "train"
+    },
+    {
+      "episode": 399,
+      "file": "episode_0399.npz",
+      "frames": 714,
+      "split": "train"
+    },
+    {
+      "episode": 400,
+      "file": "episode_0400.npz",
+      "frames": 751,
+      "split": "train"
+    },
+    {
+      "episode": 401,
+      "file": "episode_0401.npz",
+      "frames": 760,
+      "split": "train"
+    },
+    {
+      "episode": 402,
+      "file": "episode_0402.npz",
+      "frames": 757,
+      "split": "train"
+    },
+    {
+      "episode": 403,
+      "file": "episode_0403.npz",
+      "frames": 741,
+      "split": "train"
+    },
+    {
+      "episode": 404,
+      "file": "episode_0404.npz",
+      "frames": 763,
+      "split": "train"
+    },
+    {
+      "episode": 405,
+      "file": "episode_0405.npz",
+      "frames": 740,
+      "split": "train"
+    },
+    {
+      "episode": 406,
+      "file": "episode_0406.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 407,
+      "file": "episode_0407.npz",
+      "frames": 765,
+      "split": "train"
+    },
+    {
+      "episode": 408,
+      "file": "episode_0408.npz",
+      "frames": 727,
+      "split": "val"
+    },
+    {
+      "episode": 409,
+      "file": "episode_0409.npz",
+      "frames": 716,
+      "split": "train"
+    },
+    {
+      "episode": 410,
+      "file": "episode_0410.npz",
+      "frames": 753,
+      "split": "train"
+    },
+    {
+      "episode": 411,
+      "file": "episode_0411.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 412,
+      "file": "episode_0412.npz",
+      "frames": 764,
+      "split": "train"
+    },
+    {
+      "episode": 413,
+      "file": "episode_0413.npz",
+      "frames": 748,
+      "split": "train"
+    },
+    {
+      "episode": 414,
+      "file": "episode_0414.npz",
+      "frames": 747,
+      "split": "train"
+    },
+    {
+      "episode": 415,
+      "file": "episode_0415.npz",
+      "frames": 742,
+      "split": "train"
+    },
+    {
+      "episode": 416,
+      "file": "episode_0416.npz",
+      "frames": 760,
+      "split": "train"
+    },
+    {
+      "episode": 417,
+      "file": "episode_0417.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 418,
+      "file": "episode_0418.npz",
+      "frames": 727,
+      "split": "val"
+    },
+    {
+      "episode": 419,
+      "file": "episode_0419.npz",
+      "frames": 757,
+      "split": "train"
+    },
+    {
+      "episode": 420,
+      "file": "episode_0420.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 421,
+      "file": "episode_0421.npz",
+      "frames": 754,
+      "split": "train"
+    },
+    {
+      "episode": 422,
+      "file": "episode_0422.npz",
+      "frames": 718,
+      "split": "train"
+    },
+    {
+      "episode": 423,
+      "file": "episode_0423.npz",
+      "frames": 725,
+      "split": "train"
+    },
+    {
+      "episode": 424,
+      "file": "episode_0424.npz",
+      "frames": 714,
+      "split": "train"
+    },
+    {
+      "episode": 425,
+      "file": "episode_0425.npz",
+      "frames": 735,
+      "split": "train"
+    },
+    {
+      "episode": 426,
+      "file": "episode_0426.npz",
+      "frames": 737,
+      "split": "train"
+    },
+    {
+      "episode": 427,
+      "file": "episode_0427.npz",
+      "frames": 741,
+      "split": "train"
+    },
+    {
+      "episode": 428,
+      "file": "episode_0428.npz",
+      "frames": 765,
+      "split": "train"
+    },
+    {
+      "episode": 429,
+      "file": "episode_0429.npz",
+      "frames": 740,
+      "split": "val"
+    },
+    {
+      "episode": 430,
+      "file": "episode_0430.npz",
+      "frames": 757,
+      "split": "train"
+    },
+    {
+      "episode": 431,
+      "file": "episode_0431.npz",
+      "frames": 755,
+      "split": "train"
+    },
+    {
+      "episode": 432,
+      "file": "episode_0432.npz",
+      "frames": 763,
+      "split": "train"
+    },
+    {
+      "episode": 433,
+      "file": "episode_0433.npz",
+      "frames": 749,
+      "split": "train"
+    },
+    {
+      "episode": 434,
+      "file": "episode_0434.npz",
+      "frames": 715,
+      "split": "train"
+    },
+    {
+      "episode": 435,
+      "file": "episode_0435.npz",
+      "frames": 733,
+      "split": "train"
+    },
+    {
+      "episode": 436,
+      "file": "episode_0436.npz",
+      "frames": 719,
+      "split": "train"
+    },
+    {
+      "episode": 437,
+      "file": "episode_0437.npz",
+      "frames": 742,
+      "split": "train"
+    },
+    {
+      "episode": 438,
+      "file": "episode_0438.npz",
+      "frames": 732,
+      "split": "train"
+    },
+    {
+      "episode": 439,
+      "file": "episode_0439.npz",
+      "frames": 723,
+      "split": "train"
+    },
+    {
+      "episode": 440,
+      "file": "episode_0440.npz",
+      "frames": 728,
+      "split": "train"
+    },
+    {
+      "episode": 441,
+      "file": "episode_0441.npz",
+      "frames": 739,
+      "split": "train"
+    },
+    {
+      "episode": 442,
+      "file": "episode_0442.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 443,
+      "file": "episode_0443.npz",
+      "frames": 719,
+      "split": "val"
+    },
+    {
+      "episode": 444,
+      "file": "episode_0444.npz",
+      "frames": 752,
+      "split": "train"
+    },
+    {
+      "episode": 445,
+      "file": "episode_0445.npz",
+      "frames": 759,
+      "split": "train"
+    },
+    {
+      "episode": 446,
+      "file": "episode_0446.npz",
+      "frames": 766,
+      "split": "train"
+    },
+    {
+      "episode": 447,
+      "file": "episode_0447.npz",
+      "frames": 743,
+      "split": "train"
+    },
+    {
+      "episode": 448,
+      "file": "episode_0448.npz",
+      "frames": 768,
+      "split": "train"
+    },
+    {
+      "episode": 449,
+      "file": "episode_0449.npz",
+      "frames": 720,
+      "split": "train"
+    },
+    {
+      "episode": 450,
+      "file": "episode_0450.npz",
+      "frames": 758,
+      "split": "train"
+    },
+    {
+      "episode": 451,
+      "file": "episode_0451.npz",
+      "frames": 724,
+      "split": "train"
+    },
+    {
+      "episode": 452,
+      "file": "episode_0452.npz",
+      "frames": 719,
+      "split": "train"
+    },
+    {
+      "episode": 453,
+      "file": "episode_0453.npz",
+      "frames": 739,
+      "split": "train"
+    },
+    {
+      "episode": 454,
+      "file": "episode_0454.npz",
+      "frames": 746,
+      "split": "train"
+    },
+    {
+      "episode": 455,
+      "file": "episode_0455.npz",
+      "frames": 719,
+      "split": "train"
+    },
+    {
+      "episode": 456,
+      "file": "episode_0456.npz",
+      "frames": 735,
+      "split": "train"
+    },
+    {
+      "episode": 457,
+      "file": "episode_0457.npz",
+      "frames": 719,
+      "split": "train"
+    },
+    {
+      "episode": 458,
+      "file": "episode_0458.npz",
+      "frames": 722,
+      "split": "train"
+    },
+    {
+      "episode": 459,
+      "file": "episode_0459.npz",
+      "frames": 756,
+      "split": "train"
+    },
+    {
+      "episode": 460,
+      "file": "episode_0460.npz",
+      "frames": 743,
+      "split": "train"
+    },
+    {
+      "episode": 461,
+      "file": "episode_0461.npz",
+      "frames": 721,
+      "split": "train"
+    },
+    {
+      "episode": 462,
+      "file": "episode_0462.npz",
+      "frames": 731,
+      "split": "train"
+    },
+    {
+      "episode": 463,
+      "file": "episode_0463.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 464,
+      "file": "episode_0464.npz",
+      "frames": 721,
+      "split": "train"
+    },
+    {
+      "episode": 465,
+      "file": "episode_0465.npz",
+      "frames": 722,
+      "split": "val"
+    },
+    {
+      "episode": 466,
+      "file": "episode_0466.npz",
+      "frames": 720,
+      "split": "train"
+    },
+    {
+      "episode": 467,
+      "file": "episode_0467.npz",
+      "frames": 715,
+      "split": "train"
+    },
+    {
+      "episode": 468,
+      "file": "episode_0468.npz",
+      "frames": 758,
+      "split": "train"
+    },
+    {
+      "episode": 469,
+      "file": "episode_0469.npz",
+      "frames": 734,
+      "split": "train"
+    },
+    {
+      "episode": 470,
+      "file": "episode_0470.npz",
+      "frames": 733,
+      "split": "val"
+    },
+    {
+      "episode": 471,
+      "file": "episode_0471.npz",
+      "frames": 746,
+      "split": "val"
+    },
+    {
+      "episode": 472,
+      "file": "episode_0472.npz",
+      "frames": 736,
+      "split": "train"
+    },
+    {
+      "episode": 473,
+      "file": "episode_0473.npz",
+      "frames": 740,
+      "split": "train"
+    },
+    {
+      "episode": 474,
+      "file": "episode_0474.npz",
+      "frames": 717,
+      "split": "train"
+    },
+    {
+      "episode": 475,
+      "file": "episode_0475.npz",
+      "frames": 742,
+      "split": "train"
+    },
+    {
+      "episode": 476,
+      "file": "episode_0476.npz",
+      "frames": 740,
+      "split": "train"
+    },
+    {
+      "episode": 477,
+      "file": "episode_0477.npz",
+      "frames": 754,
+      "split": "train"
+    },
+    {
+      "episode": 478,
+      "file": "episode_0478.npz",
+      "frames": 768,
+      "split": "train"
+    },
+    {
+      "episode": 479,
+      "file": "episode_0479.npz",
+      "frames": 715,
+      "split": "train"
+    },
+    {
+      "episode": 480,
+      "file": "episode_0480.npz",
+      "frames": 745,
+      "split": "train"
+    },
+    {
+      "episode": 481,
+      "file": "episode_0481.npz",
+      "frames": 753,
+      "split": "train"
+    },
+    {
+      "episode": 482,
+      "file": "episode_0482.npz",
+      "frames": 720,
+      "split": "train"
+    },
+    {
+      "episode": 483,
+      "file": "episode_0483.npz",
+      "frames": 729,
+      "split": "train"
+    },
+    {
+      "episode": 484,
+      "file": "episode_0484.npz",
+      "frames": 731,
+      "split": "val"
+    },
+    {
+      "episode": 485,
+      "file": "episode_0485.npz",
+      "frames": 714,
+      "split": "train"
+    },
+    {
+      "episode": 486,
+      "file": "episode_0486.npz",
+      "frames": 741,
+      "split": "train"
+    }
+  ],
+  "total_frames": 313165
+}

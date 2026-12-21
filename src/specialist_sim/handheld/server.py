@@ -6,10 +6,10 @@ Messages are JSON, poses ``[x, y, z, w, x, y, z]``:
 
 * page to server: ``input`` each XR frame (time ``t``, head and tracked controllers
   in ``local-floor`` space, trigger, buttons) and ``command`` (``recenter``,
-  as a session starts).
-* server to page: ``scene`` once a page connects (every drawn geom, its pose, the
-  focus), ``frame`` at each ``show`` (moving geom poses as base64
-  float32, the anchor and the status).
+  as a session starts). A command that carries ``value`` arrives as ``name:value``.
+* server to page: ``scene`` when a page connects, and again when the room is
+  rebuilt (every drawn geom, its pose, the focus), ``frame`` at each ``show``
+  (moving geom poses as base64 float32, the anchor and the status).
 """
 
 import base64
@@ -31,7 +31,8 @@ from websockets.sync.server import ServerConnection, serve
 
 from specialist_sim import rotation
 from specialist_sim.arrays import Float32Array, Float64Array, UInt32Array
-from specialist_sim.camera.render import parts
+from specialist_sim.camera.render import Part, parts
+from specialist_sim.gripper import HANDS
 from specialist_sim.handheld.xr import Controller, Inputs
 
 # What a Touch controller's buttons command, by their index in a WebXR
@@ -59,6 +60,26 @@ def _packed(array: Float32Array | UInt32Array) -> str:
   return base64.b64encode(np.ascontiguousarray(array).tobytes()).decode()
 
 
+def page_parts(model: mujoco.MjModel, hands: tuple[str, ...] | None = None) -> list[Part]:
+  """The geoms the headset page builds.
+
+  Screws and nuts are left out: a gripper's fasteners are most of its
+  triangles and do not show at arm's length. ``hands`` limits which grippers
+  are built; ``None`` keeps every one.
+  """
+  shown = []
+  for part in parts(model):
+    name = model.geom(part.geom).name
+    if "screw" in name or "hex_nut" in name:
+      continue
+    if hands is not None and any(
+      name.startswith(f"{hand}_gripper_") for hand in HANDS if hand not in hands
+    ):
+      continue
+    shown.append(part)
+  return shown
+
+
 class Page:
   """The page and its socket, served from a thread of their own. ``model`` is
   what the page draws, ``geom_xpos`` ``(ngeom, 3)`` and ``geom_xmat`` ``(ngeom,
@@ -73,8 +94,29 @@ class Page:
     port: int,
     cert: Path | None,
     key: Path | None,
+    hands: tuple[str, ...] | None = None,
   ):
-    self._drawn = parts(model)
+    self._hands = hands
+    self._focus = focus
+    self._lock = threading.Lock()
+    self._scene_version = 0
+    self._stage(model, geom_xpos, geom_xmat)
+    self._inputs: Inputs | None = None
+    self._commands: list[str] = []
+    self._frame = ""
+    self._version = 0
+    secure = None
+    if cert is not None:
+      secure = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+      secure.load_cert_chain(cert, key)
+    server = serve(self._talk, "0.0.0.0", port, process_request=_page, ssl=secure)
+    threading.Thread(target=server.serve_forever, name="page", daemon=True).start()
+
+  def _stage(
+    self, model: mujoco.MjModel, geom_xpos: Float64Array, geom_xmat: Float64Array
+  ) -> None:
+    """Pack ``model`` into the scene message. The page rebuilds when it arrives."""
+    self._drawn = page_parts(model, self._hands)
     self._moving = [
       row for row, part in enumerate(self._drawn) if model.body_weldid[part.body] != 0
     ]
@@ -97,20 +139,17 @@ class Page:
         "geoms": geoms,
         "moving": self._moving,
         "poses": _packed(self._poses(geom_xpos, geom_xmat, range(len(self._drawn)))),
-        "focus": focus.tolist(),
+        "focus": self._focus.tolist(),
       }
     )
-    self._lock = threading.Lock()
-    self._inputs: Inputs | None = None
-    self._commands: list[str] = []
-    self._frame = ""
-    self._version = 0
-    secure = None
-    if cert is not None:
-      secure = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
-      secure.load_cert_chain(cert, key)
-    server = serve(self._talk, "0.0.0.0", port, process_request=_page, ssl=secure)
-    threading.Thread(target=server.serve_forever, name="page", daemon=True).start()
+
+  def restage(
+    self, model: mujoco.MjModel, geom_xpos: Float64Array, geom_xmat: Float64Array
+  ) -> None:
+    """Send the room again. A welded bin's new size never rides a frame."""
+    self._stage(model, geom_xpos, geom_xmat)
+    with self._lock:
+      self._scene_version += 1
 
   def _poses(
     self, geom_xpos: Float64Array, geom_xmat: Float64Array, rows: range | list[int]
@@ -158,7 +197,11 @@ class Page:
     kind = message["type"]
     with self._lock:
       if kind == "command":
-        self._commands.append(str(message["name"]))
+        name = str(message["name"])
+        value = message.get("value")
+        if isinstance(value, float) and value.is_integer():
+          value = int(value)
+        self._commands.append(name if value is None else f"{name}:{value}")
       elif kind == "input":
         hands = {}
         for hand, state in message["hands"].items():
@@ -183,7 +226,10 @@ class Page:
         )
 
   def _talk(self, connection: ServerConnection) -> None:
-    connection.send(self._scene)
+    with self._lock:
+      scene = self._scene
+      scene_shown = self._scene_version
+    connection.send(scene)
     shown = -1
     held: dict[str, list[bool]] = {}
     try:
@@ -196,6 +242,11 @@ class Page:
         with self._lock:
           frame = self._frame
           version = self._version
+          scene = self._scene
+          scene_version = self._scene_version
+        if scene_version != scene_shown:
+          scene_shown = scene_version
+          connection.send(scene)
         if version != shown and frame:
           shown = version
           connection.send(frame)

@@ -1,0 +1,4124 @@
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 610074367  idle  6 of 10 sorted · on tray 4 · lost 0 · missorted 0  154.0s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 79.8s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1575414593  kept 20261218_155648_796_seed1575414593  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  83.0s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 82.0s, recording until the command stops
+  right cycle: back above the tray
+seed 355853202  kept 20261218_155704_097_seed355853202  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  85.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 82.4s, recording until the command stops
+  right cycle: back above the tray
+seed 115345080  kept 20261218_155718_109_seed115345080  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  85.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 97.2s, recording until the command stops
+  right cycle: back above the tray
+seed 170393857  kept 20261218_155734_350_seed170393857  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  100.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 994599538  idle  8 of 10 sorted · on tray 2 · lost 0 · missorted 0  122.7s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 96.6s, recording until the command stops
+  right cycle: back above the tray
+seed 1391811922  kept 20261218_155811_581_seed1391811922  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  99.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 107.3s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1905952755  kept 20261218_155832_311_seed1905952755  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  110.5s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 83.7s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 73822736  kept 20261218_155847_151_seed73822736  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  87.3s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 597570963  idle  9 of 10 sorted · on tray 1 · lost 0 · missorted 0  104.3s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 1503561466  idle  9 of 10 sorted · on tray 1 · lost 0 · missorted 0  126.0s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  success at 100.9s, recording until the command stops
+seed 1589361269  kept 20261218_155939_916_seed1589361269  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  103.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 83.0s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 725359561  kept 20261218_155956_040_seed725359561  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 83.1s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 112118857  kept 20261218_160010_351_seed112118857  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.5s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 84.1s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 965117804  kept 20261218_160024_375_seed965117804  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  87.5s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 61162935  idle  9 of 10 sorted · on tray 1 · lost 0 · missorted 0  109.0s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 1204840011  idle  9 of 10 sorted · on tray 1 · lost 0 · missorted 0  106.0s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  success at 85.0s, recording until the command stops
+seed 897277125  kept 20261218_160115_471_seed897277125  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  87.3s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 218932788  idle  8 of 10 sorted · on tray 2 · lost 0 · missorted 0  126.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 80.2s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 242256276  kept 20261218_160149_781_seed242256276  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  83.4s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 83.4s, recording until the command stops
+  right cycle: back above the tray
+seed 1373111605  kept 20261218_160203_671_seed1373111605  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.5s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 83.6s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1661144516  kept 20261218_160217_840_seed1661144516  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  87.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 82.4s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1630248100  kept 20261218_160233_273_seed1630248100  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  85.8s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 91.1s, recording until the command stops
+  right cycle: back above the tray
+seed 1028152015  kept 20261218_160251_568_seed1028152015  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  94.4s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 82.0s, recording until the command stops
+  right cycle: back above the tray
+seed 1718410109  kept 20261218_160305_940_seed1718410109  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  84.8s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 920148696  idle  7 of 10 sorted · on tray 3 · lost 0 · missorted 0  142.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 90.6s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1628015580  kept 20261218_160348_835_seed1628015580  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  93.8s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 728149374  idle  8 of 10 sorted · on tray 2 · lost 0 · missorted 0  124.5s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 83.8s, recording until the command stops
+  right cycle: back above the tray
+seed 1667460286  kept 20261218_160424_240_seed1667460286  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 83.6s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 830862228  kept 20261218_160438_568_seed830862228  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.9s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 83.0s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 278755321  kept 20261218_160453_250_seed278755321  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.5s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 84.7s, recording until the command stops
+  right cycle: back above the tray
+seed 1342610661  kept 20261218_160507_425_seed1342610661  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  87.3s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 83.3s, recording until the command stops
+  right cycle: back above the tray
+seed 440279017  kept 20261218_160521_860_seed440279017  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  no movement for 5s
+seed 2041730659  idle  9 of 10 sorted · on tray 1 · lost 0 · missorted 0  107.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 88.0s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1529534803  kept 20261218_160558_266_seed1529534803  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  91.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 90.3s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1341925303  kept 20261218_160613_279_seed1341925303  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  93.6s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  success at 83.1s, recording until the command stops
+  right cycle: back above the tray
+seed 460447864  kept 20261218_160627_027_seed460447864  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 82.7s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+seed 1945473700  kept 20261218_160642_337_seed1945473700  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  86.2s
+  left hold: home
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  right cycle: back off the bin
+  right cycle: back above the tray
+  right cycle: above the top brick
+  right cycle: down onto the brick
+  right cycle: close gripper
+  right cycle: lift
+  right cycle: above the bin
+  right cycle: down to the bin
+  right cycle: open gripper
+  success at 82.4s, recording until the command stops
+  right cycle: back off the bin
+  right cycle: back above the tray
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/student/specialist_sim_fork/pathing/play.py", line 1182, in <module>
+    main()
+    ~~~~^^
+  File "/home/student/specialist_sim_fork/pathing/play.py", line 1169, in main
+    run_seeds(
+    ~~~~~~~~~^
+      args.plan,
+      ^^^^^^^^^^
+    ...<6 lines>...
+      speed=args.speed,
+      ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/student/specialist_sim_fork/pathing/play.py", line 668, in run_seeds
+    _episode(
+    ~~~~~~~~^
+      env,
+      ^^^^
+    ...<9 lines>...
+      speed,
+      ^^^^^^
+    )
+    ^
+  File "/home/student/specialist_sim_fork/pathing/play.py", line 701, in _episode
+    _observation, info = env.reset([seed])
+                         ~~~~~~~~~^^^^^^^^
+  File "/home/student/specialist_sim_fork/src/specialist_sim/env.py", line 362, in reset
+    hands, objects = self.task.draw(rng, self.cfg.driven)
+                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/student/specialist_sim_fork/src/specialist_sim/tasks/sort_pile/task.py", line 633, in draw
+    return _starts(driven), _pile(rng)
+                            ~~~~~^^^^^
+  File "/home/student/specialist_sim_fork/src/specialist_sim/tasks/sort_pile/task.py", line 514, in _pile
+    raise RuntimeError("no stable spot for a spawned brick")
+RuntimeError: no stable spot for a spawned brick
+seed 1910297821  kept 20261218_160658_024_seed1910297821  10 of 10 sorted · on tray 0 · lost 0 · missorted 0  85.6s

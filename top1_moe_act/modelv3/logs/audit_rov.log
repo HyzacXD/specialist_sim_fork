@@ -1,0 +1,6 @@
+episode 4: quaternion flips sign at frames [185, 188, 205, 206, 207]
+episode 5: quaternion flips sign at frames [177, 180, 199, 201, 206]
+episode 8: quaternion flips sign at frames [188, 191, 204, 208, 209]
+dataset lerobotdata/sortpile_rightov  episodes 233 frames 619385  expert {'pickup': 406462, 'sort_to_left_bin': 106397, 'sort_to_right_bin': 106526}  len mean 2658 range 2472-3525
+audited 10 episodes, 3 failed; episode0 route: pickup@0 > sort_to_left_bin@113 > pickup@209 > sort_to_right_bin@375 > pickup@472 > sort_to_right_bin@642 > pickup@731 > sort_to_right_bin@872 > pickup@957 > sort_to_right_bin@1114 > pickup@1211 > sort_to_right_bin@1368 > pickup@1463 > sort_to_left_bin@1632 > pickup@1718 > sort_to_right_bin@1884 > pickup@1980 > sort_to_left_bin@2133 > pickup@2222 > sort_to_left_bin@2399 > pickup@2473
+wrote top1_moe_act/modelv3/audit.json

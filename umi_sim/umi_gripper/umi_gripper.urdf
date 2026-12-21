@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<!-- The UMI gripper of umi_gripper.xml as c.py carries it. The root, base, is the
+     task's hand frame (x along the fingers, z up); umi_base is the Menagerie base
+     body; the finger joints slide each jaw inwards, 0 wide open to 0.0417 shut. -->
+<robot name="umi_gripper">
+  <link name="base"/>
+
+  <joint name="umi" type="fixed">
+    <parent link="base"/>
+    <child link="umi_base"/>
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+  </joint>
+
+  <link name="umi_base">
+    <visual>
+      <geometry><mesh filename="assets/base_link.stl"/></geometry>
+    </visual>
+    <visual>
+      <origin xyz="0.01965 -0.07875 -0.0187" rpy="-1.5707963267948966 0 3.141592653589793"/>
+      <geometry><mesh filename="assets/gopro.stl"/></geometry>
+    </visual>
+  </link>
+
+  <joint name="gopro_frame" type="fixed">
+    <parent link="umi_base"/>
+    <child link="gopro"/>
+    <origin xyz="0 -0.092 0.04" rpy="0 0 0"/>
+  </joint>
+
+  <link name="gopro"/>
+
+  <joint name="left_finger" type="prismatic">
+    <parent link="umi_base"/>
+    <child link="left_finger"/>
+    <origin xyz="0 0 0" rpy="1.5707963267948966 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit effort="10" velocity="1" lower="0" upper="0.05"/>
+  </joint>
+
+  <link name="left_finger">
+    <visual>
+      <geometry><mesh filename="assets/left_finger_holder.stl"/></geometry>
+    </visual>
+    <visual>
+      <origin xyz="-0.041722 0.0779 -0.0159" rpy="-1.5707963267948966 0 3.141592653589793"/>
+      <geometry><mesh filename="assets/left_finger.stl"/></geometry>
+    </visual>
+  </link>
+
+  <joint name="right_finger" type="prismatic">
+    <parent link="umi_base"/>
+    <child link="right_finger"/>
+    <origin xyz="0 0 0" rpy="1.5707963267948966 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit effort="10" velocity="1" lower="0" upper="0.05"/>
+  </joint>
+
+  <link name="right_finger">
+    <visual>
+      <geometry><mesh filename="assets/right_finger_holder.stl"/></geometry>
+    </visual>
+    <visual>
+      <origin xyz="0.041722 0.0779 0.0099" rpy="1.5707963267948966 0 0"/>
+      <geometry><mesh filename="assets/right_finger.stl"/></geometry>
+    </visual>
+  </link>
+</robot>

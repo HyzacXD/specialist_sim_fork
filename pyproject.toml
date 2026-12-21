@@ -23,6 +23,7 @@ sim-record = "specialist_sim.scripts.record:main"
 sim-replay = "specialist_sim.scripts.replay:main"
 sim-render = "specialist_sim.scripts.render_video:main"
 sim-state = "specialist_sim.scripts.state:main"
+sim-state-overview = "specialist_sim.scripts.state_overview:main"
 
 [dependency-groups]
 dev = ["pytest>=8.0", "ruff==0.15.0", "mypy>=1.13", "pre-commit>=3.8"]
@@ -40,13 +41,24 @@ packages = ["src/specialist_sim"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = [".", "src"]
 
 [tool.ruff]
-src = ["src", "tests"]
+src = ["src", "tests", "pathing", "grasp_residual", "top1_moe_act"]
 indent-width = 2
 
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F", "I", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Imports follow the path bridge that finds MuJoCo.
+"src/specialist_sim/scripts/eval.py" = ["E402"]
+"src/specialist_sim/scripts/finetune.py" = ["E402"]
+"grasp_residual/train.py" = ["E402"]
+"grasp_residual/watch.py" = ["E402"]
+"tests/test_grasp_residual.py" = ["E402"]
+"top1_moe_act/eval.py" = ["E402"]
+"top1_moe_act/audit.py" = ["E402"]
 
 [tool.ruff.lint.flake8-bugbear]
 extend-immutable-calls = ["specialist_sim.env.Cfg"]
@@ -61,9 +73,30 @@ explicit_package_bases = true
 exclude = ["src/specialist_sim/camera/kernels.py", "src/specialist_sim/camera/render.py"]
 
 [[tool.mypy.overrides]]
-module = ["mujoco", "mujoco.*", "warp", "warp.*"]
+module = [
+  "mujoco",
+  "mujoco.*",
+  "warp",
+  "warp.*",
+  "lerobot",
+  "lerobot.*",
+  "huggingface_hub",
+  "huggingface_hub.*",
+  "torch",
+  "torch.*",
+]
 ignore_missing_imports = true
 
 [[tool.mypy.overrides]]
 module = ["specialist_sim.camera.kernels", "specialist_sim.camera.render"]
 follow_imports = "skip"
+
+[[tool.mypy.overrides]]
+module = ["grasp_residual", "grasp_residual.*"]
+follow_imports = "skip"
+ignore_errors = true
+
+[[tool.mypy.overrides]]
+module = ["top1_moe_act", "top1_moe_act.*"]
+follow_imports = "skip"
+ignore_errors = true

@@ -1,0 +1,21 @@
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+     "cuda:1"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   CUDA peer access:
+     Not supported
+   Kernel cache:
+     /home/student/.cache/warp/1.17.0
+sort_pile on floating  hands right  cameras right, overview  n_action_steps 1  no ensemble  switch after 5  flush True  GRU router
+Module specialist_sim.camera.kernels 6ff31b2 load on device 'cuda:0' took 0.65 ms  (cached)
+seed    0  success 0  progress 0.00  time 0.8s  experts 0  flips 0  flushes 0  oracle agreement 1.00
+seed    1  success 0  progress 0.00  time 12.6s  experts 0  flips 0  flushes 0  oracle agreement 1.00
+seed    2  success 0  progress 0.00  time 1.0s  experts 0  flips 0  flushes 0  oracle agreement 1.00
+seed    3  success 0  progress 0.00  time 1.6s  experts 0  flips 0  flushes 0  oracle agreement 1.00
+seed    4  success 0  progress 0.00  time 0.9s  experts 0  flips 0  flushes 0  oracle agreement 1.00
+oracle agreement 0.999
+router timelines in top1_moe_act/modelv3/traces/r1_020000_n1_s0
+success 0.000  progress 0.000  unstable 0.000  time_to_success nans  tracking 14.8 mm
+wrote top1_moe_act/modelv3/runs/r1_020000_n1_s0-4.json

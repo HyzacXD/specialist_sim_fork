@@ -1,0 +1,40 @@
+{
+  "state_dim": 16,
+  "action_dim": 16,
+  "camera_keys": [
+    "observation.images.left",
+    "observation.images.right"
+  ],
+  "image_size": [
+    364,
+    364
+  ],
+  "backbone": "facebook/dinov2-with-registers-small",
+  "backbone_pretrained": true,
+  "unfreeze_last_blocks": 0,
+  "chunk_size": 100,
+  "n_action_steps": 20,
+  "d_model": 512,
+  "n_heads": 8,
+  "dim_feedforward": 2048,
+  "dropout": 0.1,
+  "n_encoder_layers": 4,
+  "n_decoder_layers": 4,
+  "n_vae_encoder_layers": 4,
+  "num_router_tokens": 3,
+  "num_experts": 3,
+  "router_hidden": 256,
+  "router_state_dropout": 0,
+  "use_vae": true,
+  "latent_dim": 32,
+  "kl_weight": 10.0,
+  "route_weight": 0.5,
+  "lr": 0.0001,
+  "backbone_lr": 1e-05,
+  "weight_decay": 0.0001,
+  "expert_names": [
+    "pickup",
+    "sort_uncrossed",
+    "sort_crossed"
+  ]
+}

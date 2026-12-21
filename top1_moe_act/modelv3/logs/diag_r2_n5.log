@@ -1,0 +1,13 @@
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+     "cuda:1"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   CUDA peer access:
+     Not supported
+   Kernel cache:
+     /home/student/.cache/warp/1.17.0
+Module specialist_sim.camera.kernels 6ff31b2 load on device 'cuda:0' took 0.65 ms  (cached)
+[Outcome(seed=0, success=False, progress=0.0, time=70.0, unstable=False, tracking_error=7.126950470250715e-05, labels={})]
+frames in top1_moe_act/modelv3/diag

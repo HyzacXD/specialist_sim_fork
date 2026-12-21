@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pathing</title>
+  <link rel="stylesheet" href="/editor.css">
+  <script type="importmap">
+  { "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  } }
+  </script>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Pathing</h1>
+      <p>Stages in an object's own frame. Drag them in the room, and drag a run on the timeline to when it starts. Play seed runs that seed in this view and names the body each hand locked. The score is how many objects are sorted, out of how many the task started with.</p>
+    </div>
+    <p id="banner" hidden></p>
+  </header>
+  <div class="layout">
+    <aside>
+      <div class="row">
+        <button type="button" id="new">New</button>
+      </div>
+      <ul id="plans"></ul>
+    </aside>
+    <main id="editor" hidden>
+      <section class="settings">
+        <label>Name <input id="name" autocomplete="off"></label>
+        <label>Task <select id="task"></select></label>
+        <label>Default hand
+          <select id="hand">
+            <option>right</option>
+            <option>left</option>
+          </select>
+        </label>
+        <label>Speed m/s <input id="speed" type="number" step="0.01"></label>
+        <label>Turn rad/s <input id="turn" type="number" step="0.1"></label>
+        <label>Arrive m <input id="arrive" type="number" step="0.001"></label>
+        <label>Arrive yaw <input id="arrive_yaw" type="number" step="0.01"></label>
+        <label>Hold s <input id="hold" type="number" step="0.05"></label>
+        <label>Grip s <input id="grip_time" type="number" step="0.05"></label>
+        <label>Seconds <input id="seconds" type="number" step="1"></label>
+        <label>Motion
+          <select id="motion">
+            <option value="linear">linear</option>
+            <option value="ease">ease</option>
+          </select>
+        </label>
+        <label class="wide">Vary (±, one a line: name then the amount)
+          <textarea id="vary" rows="2" placeholder="slip 0.02&#10;twist 8"></textarea>
+        </label>
+        <div class="wide" id="task-fields"></div>
+        <p class="wide hint" id="expert-status"></p>
+      </section>
+        <p class="hint">z is the fingertip height above the target origin, in meters. x and y are in the target's heading. (^0.02) is plus or minus 2 cm around that number, drawn once for the seed. (^slip) reuses the vary named slip, so a reach and the close can miss by the same amount, and a later stage written as 0 is the correction. The gold dot is where this seed actually goes. Drag a marker to move the center. The timeline is when each run starts. Drag a run sideways. The bar after it is how long the stages take, and the time at the end of the bar is when they finish. The same time on both hands starts them together. Empty means that hand starts when it is free. When a run ends does not hold the other one. Expert marks the phase a hand is in from that stage on: pickup until it holds its brick, sort while it carries it to a bin. Ctrl+S saves, Ctrl+Z and Ctrl+Shift+Z undo and redo.</p>
+      <div id="timeline"></div>
+      <div id="runs"></div>
+      <div class="row">
+        <button type="button" id="add-run">Add run</button>
+        <button type="button" id="save">Save</button>
+        <label>Seed <input id="seed" type="number" value="0" step="1"></label>
+        <button type="button" id="random-seed" title="A random seed">Random</button>
+        <label>Out <input id="out" value="recordings/pathing"></label>
+        <button type="button" id="play">Play seed</button>
+        <button type="button" id="scene">Names in this seed</button>
+        <button type="button" id="delete" class="danger">Delete</button>
+      </div>
+      <pre id="report"></pre>
+    </main>
+    <section id="viewport">
+      <div id="view"></div>
+      <div id="playback">
+        <p id="score">Open a plan to see the score.</p>
+        <p id="caption"></p>
+        <p id="expert-now"></p>
+        <div class="row">
+          <input id="scrub" type="range" min="0" max="0" value="0" step="1" disabled>
+          <button type="button" id="replay" disabled>Replay</button>
+        </div>
+      </div>
+      <div id="view-hud">
+        <p id="view-status">Open a plan to see this seed.</p>
+        <p class="hint">Drag moves a marker on the table. A target marker moves in that body's frame. An absolute marker is the fingertip in world meters. Home sits at the start and does not drag. Shift-drag changes height. Arrows nudge 5 mm, Page Up and Page Down change height. Shift makes a nudge 1 mm. Left-drag the room to orbit, right-drag to pan, Ctrl + scroll or pinch to zoom, double-click to center there. Scrolling alone scrolls the page.</p>
+        <div class="row view-tools">
+          <button type="button" id="zoom-in" title="Zoom in">+</button>
+          <button type="button" id="zoom-out" title="Zoom out">−</button>
+          <button type="button" id="reset-view" title="Back to the starting view">Reset view</button>
+          <label class="check"><input id="labels" type="checkbox" checked> labels</label>
+        </div>
+        <div class="row">
+          <button type="button" id="refresh-room">Refresh room</button>
+          <label>Yaw offset °
+            <input id="view-yaw" type="range" min="-180" max="180" step="1" value="0">
+          </label>
+          <span id="view-yaw-read">0</span>
+        </div>
+        <div id="bodies"></div>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="/editor.js"></script>
+</body>
+</html>

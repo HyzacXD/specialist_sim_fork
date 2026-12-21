@@ -2,7 +2,11 @@
 headset's browser shows the scene.
 
   uv run --extra handheld sim-record sort-lego --out ~/recordings/NAME
+  uv run --extra handheld sim-record sort --out ~/recordings/NAME
+  uv run --extra handheld sim-record sort_to_random --out ~/recordings/NAME
+  uv run --extra handheld sim-record sort_pile --out ~/recordings/NAME
   uv run --extra handheld sim-record pick-place --out ~/recordings/NAME
+  uv run --extra handheld sim-record box-tray --out ~/recordings/NAME
 
 Each task's fields are its flags, ``sim-record sort-lego --mode pile``.
 
@@ -38,12 +42,20 @@ from specialist_sim.gripper import HANDS
 from specialist_sim.handheld import server, xr
 from specialist_sim.handheld.server import Page
 from specialist_sim.handheld.xr import Inputs
+from specialist_sim.tasks.box_tray import BoxTray
 from specialist_sim.tasks.pick_place import PickPlace
+from specialist_sim.tasks.sort import Sort
 from specialist_sim.tasks.sort_lego import SortLego
+from specialist_sim.tasks.sort_pile import SortPile
+from specialist_sim.tasks.sort_to_random import SortToRandom
 
 Recorded = (
-  Annotated[SortLego, tyro.conf.subcommand("sort-lego")]
+  Annotated[Sort, tyro.conf.subcommand("sort")]
+  | Annotated[SortToRandom, tyro.conf.subcommand("sort_to_random")]
+  | Annotated[SortPile, tyro.conf.subcommand("sort_pile")]
+  | Annotated[SortLego, tyro.conf.subcommand("sort-lego")]
   | Annotated[PickPlace, tyro.conf.subcommand("pick-place")]
+  | Annotated[BoxTray, tyro.conf.subcommand("box-tray")]
 )
 
 NOTICE = 2.0
@@ -95,6 +107,7 @@ def record(
   taken: list[Rows] | None = None
   name = ""
   meta = env.describe()
+  scene_gen = env.generation
   kept, total = 0, 0.0
   period = ROWWISE.row_dt
   notice = ("", GREY, 0.0)
@@ -102,6 +115,15 @@ def record(
   def notify(headline: str, color: str) -> None:
     nonlocal notice
     notice = (headline, color, time.perf_counter() + NOTICE)
+
+  def sync() -> None:
+    """Keep the saved fields and the page on the seed the room is showing."""
+    nonlocal meta, scene_gen
+    if env.generation == scene_gen:
+      return
+    meta = env.describe()
+    page.restage(env.model, env.sim.geom_xpos[0], env.sim.geom_xmat[0])
+    scene_gen = env.generation
 
   def save(rows: list[Rows], headline: str, color: str) -> None:
     """Save ``rows`` as episode ``name`` unless empty or without progress."""
@@ -145,6 +167,7 @@ def record(
           placed = xr.to_room(anchor, xr.carried(inputs, older, hand, now))
           sent[index] = xr.target(placed, inputs.hands[hand].trigger)
     _, info = env.step(sent[None, None])
+    sync()
     if taken is not None:
       if not taken:
         name = datetime.now().strftime("%Y%m%d_%H%M%S_%f")[:-3]

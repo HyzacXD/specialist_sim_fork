@@ -1,0 +1,155 @@
+[moe w0/3] skip claimed twohandedsortv7_010000_fixed_0_19
+[moe w0/3] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/010000
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/student/.cache/warp/1.17.0
+Module specialist_sim.camera.kernels 6ff31b2 load on device 'cuda:0' took 1.66 ms  (cached)
+[moe w0/3] twohandedsortv7_010000_random20 seed 5344 success 1 progress 1.00 sim 19.4s wall 37.2s
+[moe w0/3] twohandedsortv7_010000_random20 seed 11077 success 1 progress 1.00 sim 17.6s wall 34.9s
+[moe w0/3] twohandedsortv7_010000_random20 seed 15066 success 0 progress 0.50 sim 45.0s wall 80.5s
+[moe w0/3] twohandedsortv7_010000_random20 seed 26906 success 1 progress 1.00 sim 17.3s wall 32.0s
+[moe w0/3] twohandedsortv7_010000_random20 seed 27258 success 0 progress 0.00 sim 45.0s wall 82.2s
+[moe w0/3] twohandedsortv7_010000_random20 seed 37777 success 0 progress 0.00 sim 4.4s wall 9.4s
+[moe w0/3] twohandedsortv7_010000_random20 seed 39266 success 1 progress 1.00 sim 18.1s wall 33.9s
+[moe w0/3] twohandedsortv7_010000_random20 seed 42594 success 1 progress 1.00 sim 22.2s wall 42.8s
+[moe w0/3] twohandedsortv7_010000_random20 seed 45762 success 0 progress 0.00 sim 45.0s wall 91.5s
+[moe w0/3] twohandedsortv7_010000_random20 seed 48857 success 0 progress 0.00 sim 45.0s wall 88.7s
+[moe w0/3] twohandedsortv7_010000_random20 seed 52669 success 0 progress 0.50 sim 45.0s wall 91.0s
+[moe w0/3] twohandedsortv7_010000_random20 seed 59246 success 0 progress 0.00 sim 37.3s wall 71.0s
+[moe w0/3] twohandedsortv7_010000_random20 seed 66264 success 1 progress 1.00 sim 17.8s wall 36.4s
+[moe w0/3] twohandedsortv7_010000_random20 seed 80317 success 1 progress 1.00 sim 19.8s wall 39.7s
+[moe w0/3] twohandedsortv7_010000_random20 seed 85887 success 0 progress 0.00 sim 45.0s wall 82.6s
+[moe w0/3] twohandedsortv7_010000_random20 seed 85927 success 1 progress 1.00 sim 18.6s wall 33.2s
+[moe w0/3] twohandedsortv7_010000_random20 seed 91198 success 0 progress 0.50 sim 45.0s wall 79.3s
+[moe w0/3] twohandedsortv7_010000_random20 seed 92729 success 1 progress 1.00 sim 20.7s wall 35.8s
+[moe w0/3] twohandedsortv7_010000_random20 seed 93070 success 1 progress 1.00 sim 19.6s wall 35.0s
+[moe w0/3] twohandedsortv7_010000_random20 seed 94870 success 1 progress 1.00 sim 19.4s wall 34.8s
+[moe w0/3] DONE twohandedsortv7_010000_random20
+[moe w0/3] skip claimed twohandedsortv7_020000_fixed_0_19
+[moe w0/3] skip claimed twohandedsortv7_020000_random20
+[moe w0/3] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/030000
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.1s wall 25.9s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 1 success 1 progress 1.00 sim 16.1s wall 29.1s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 2 success 0 progress 0.50 sim 45.0s wall 76.6s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 3 success 1 progress 1.00 sim 15.4s wall 27.4s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 4 success 1 progress 1.00 sim 16.0s wall 28.2s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 5 success 0 progress 0.50 sim 45.0s wall 77.4s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 6 success 1 progress 1.00 sim 17.1s wall 31.7s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 7 success 1 progress 1.00 sim 16.3s wall 30.3s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 8 success 1 progress 1.00 sim 16.5s wall 30.6s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 9 success 1 progress 1.00 sim 15.0s wall 27.7s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 10 success 0 progress 0.00 sim 45.0s wall 86.5s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 11 success 1 progress 1.00 sim 15.5s wall 28.9s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 12 success 1 progress 1.00 sim 14.5s wall 26.8s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 13 success 0 progress 0.50 sim 45.0s wall 77.2s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 14 success 1 progress 1.00 sim 14.9s wall 25.2s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 15 success 1 progress 1.00 sim 15.5s wall 27.3s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 77.8s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 17 success 1 progress 1.00 sim 16.3s wall 28.2s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 18 success 1 progress 1.00 sim 16.1s wall 27.9s
+[moe w0/3] twohandedsortv7_030000_fixed_0_19 seed 19 success 0 progress 0.50 sim 45.0s wall 76.2s
+[moe w0/3] DONE twohandedsortv7_030000_fixed_0_19
+[moe w0/3] skip claimed twohandedsortv7_030000_random20
+[moe w0/3] skip claimed twohandedsortv7_040000_fixed_0_19
+[moe w0/3] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/040000
+[moe w0/3] twohandedsortv7_040000_random20 seed 5344 success 1 progress 1.00 sim 16.5s wall 28.9s
+[moe w0/3] twohandedsortv7_040000_random20 seed 11077 success 1 progress 1.00 sim 16.2s wall 28.6s
+[moe w0/3] twohandedsortv7_040000_random20 seed 15066 success 1 progress 1.00 sim 18.2s wall 32.2s
+[moe w0/3] twohandedsortv7_040000_random20 seed 26906 success 1 progress 1.00 sim 18.6s wall 32.4s
+[moe w0/3] twohandedsortv7_040000_random20 seed 27258 success 1 progress 1.00 sim 15.6s wall 27.5s
+[moe w0/3] twohandedsortv7_040000_random20 seed 37777 success 0 progress 0.00 sim 45.0s wall 78.9s
+[moe w0/3] twohandedsortv7_040000_random20 seed 39266 success 1 progress 1.00 sim 15.5s wall 26.1s
+[moe w0/3] twohandedsortv7_040000_random20 seed 42594 success 1 progress 1.00 sim 16.8s wall 28.9s
+[moe w0/3] twohandedsortv7_040000_random20 seed 45762 success 1 progress 1.00 sim 17.8s wall 30.6s
+[moe w0/3] twohandedsortv7_040000_random20 seed 48857 success 1 progress 1.00 sim 16.1s wall 28.6s
+[moe w0/3] twohandedsortv7_040000_random20 seed 52669 success 1 progress 1.00 sim 15.6s wall 27.9s
+[moe w0/3] twohandedsortv7_040000_random20 seed 59246 success 1 progress 1.00 sim 15.8s wall 26.8s
+[moe w0/3] twohandedsortv7_040000_random20 seed 66264 success 1 progress 1.00 sim 18.7s wall 32.6s
+[moe w0/3] twohandedsortv7_040000_random20 seed 80317 success 0 progress 0.00 sim 45.0s wall 78.2s
+[moe w0/3] twohandedsortv7_040000_random20 seed 85887 success 1 progress 1.00 sim 15.9s wall 27.7s
+[moe w0/3] twohandedsortv7_040000_random20 seed 85927 success 1 progress 1.00 sim 15.8s wall 27.8s
+[moe w0/3] twohandedsortv7_040000_random20 seed 91198 success 1 progress 1.00 sim 15.8s wall 28.2s
+[moe w0/3] twohandedsortv7_040000_random20 seed 92729 success 1 progress 1.00 sim 19.3s wall 33.6s
+[moe w0/3] twohandedsortv7_040000_random20 seed 93070 success 1 progress 1.00 sim 17.9s wall 30.4s
+[moe w0/3] twohandedsortv7_040000_random20 seed 94870 success 1 progress 1.00 sim 18.4s wall 32.3s
+[moe w0/3] DONE twohandedsortv7_040000_random20
+[moe w0/3] skip claimed twohandedsortv7_050000_fixed_0_19
+[moe w0/3] skip claimed twohandedsortv7_050000_random20
+[moe w0/3] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/060000
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 0 success 0 progress 0.50 sim 45.0s wall 76.5s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 1 success 1 progress 1.00 sim 16.4s wall 28.1s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 2 success 1 progress 1.00 sim 15.9s wall 25.4s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 3 success 1 progress 1.00 sim 15.5s wall 26.8s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 4 success 1 progress 1.00 sim 16.9s wall 29.2s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 5 success 1 progress 1.00 sim 16.6s wall 29.8s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 6 success 1 progress 1.00 sim 15.3s wall 28.0s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 7 success 1 progress 1.00 sim 16.2s wall 28.8s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 8 success 0 progress 0.00 sim 10.7s wall 20.1s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 9 success 1 progress 1.00 sim 15.9s wall 28.6s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 10 success 1 progress 1.00 sim 16.5s wall 28.9s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 11 success 1 progress 1.00 sim 16.6s wall 29.8s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 12 success 1 progress 1.00 sim 15.4s wall 28.0s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 13 success 1 progress 1.00 sim 16.7s wall 29.4s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 14 success 1 progress 1.00 sim 15.9s wall 28.3s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 15 success 1 progress 1.00 sim 16.1s wall 27.9s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 16 success 1 progress 1.00 sim 15.1s wall 26.5s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 17 success 0 progress 0.50 sim 45.0s wall 74.8s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 18 success 0 progress 0.50 sim 45.0s wall 79.1s
+[moe w0/3] twohandedsortv7_final_060000_fixed_0_19 seed 19 success 1 progress 1.00 sim 16.1s wall 28.6s
+[moe w0/3] DONE twohandedsortv7_final_060000_fixed_0_19
+[moe w0/3] skip claimed twohandedsortv7_final_060000_random20
+[moe w0/3] skip claimed twohandedsortv7_final_070000_fixed_0_19
+[moe w0/3] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/070000
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 5344 success 0 progress 0.50 sim 45.0s wall 76.0s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 11077 success 1 progress 1.00 sim 14.7s wall 26.6s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 15066 success 1 progress 1.00 sim 16.0s wall 28.8s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 26906 success 1 progress 1.00 sim 16.7s wall 29.1s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 27258 success 0 progress 0.00 sim 45.0s wall 74.6s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 37777 success 0 progress 0.00 sim 45.0s wall 77.7s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 39266 success 0 progress 0.50 sim 45.0s wall 75.1s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 42594 success 1 progress 1.00 sim 16.8s wall 28.2s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 45762 success 1 progress 1.00 sim 16.7s wall 28.6s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 48857 success 1 progress 1.00 sim 15.0s wall 26.8s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 52669 success 1 progress 1.00 sim 15.2s wall 26.6s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 59246 success 1 progress 1.00 sim 15.3s wall 27.6s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 66264 success 1 progress 1.00 sim 17.0s wall 30.4s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 80317 success 0 progress 0.50 sim 45.0s wall 76.2s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 85887 success 1 progress 1.00 sim 15.8s wall 27.6s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 85927 success 0 progress 0.50 sim 45.0s wall 78.1s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 91198 success 1 progress 1.00 sim 14.8s wall 26.6s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 92729 success 1 progress 1.00 sim 17.0s wall 29.1s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 93070 success 1 progress 1.00 sim 17.2s wall 29.8s
+[moe w0/3] twohandedsortv7_final_070000_random20 seed 94870 success 1 progress 1.00 sim 16.4s wall 27.7s
+[moe w0/3] DONE twohandedsortv7_final_070000_random20
+[moe w0/3] skip claimed twohandedsortv7_final_080000_fixed_0_19
+[moe w0/3] skip claimed twohandedsortv7_final_080000_random20
+[moe w0/3] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/090000
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 0 success 0 progress 0.00 sim 18.1s wall 32.6s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 1 success 1 progress 1.00 sim 15.4s wall 25.4s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 2 success 1 progress 1.00 sim 17.6s wall 41.9s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 3 success 1 progress 1.00 sim 15.4s wall 37.1s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 4 success 1 progress 1.00 sim 15.4s wall 36.4s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 5 success 0 progress 0.50 sim 45.0s wall 102.8s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 6 success 0 progress 0.50 sim 45.0s wall 106.2s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.0s wall 35.4s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 8 success 1 progress 1.00 sim 15.7s wall 29.1s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 9 success 1 progress 1.00 sim 15.1s wall 22.1s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 10 success 0 progress 0.50 sim 45.0s wall 63.6s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 11 success 1 progress 1.00 sim 15.6s wall 23.6s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 12 success 0 progress 0.50 sim 45.0s wall 63.8s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 13 success 1 progress 1.00 sim 15.7s wall 23.0s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 14 success 0 progress 0.50 sim 45.0s wall 63.6s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 15 success 0 progress 0.00 sim 45.0s wall 65.9s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 16 success 0 progress 0.50 sim 45.0s wall 64.9s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 17 success 1 progress 1.00 sim 15.6s wall 23.3s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 18 success 1 progress 1.00 sim 18.0s wall 26.8s
+[moe w0/3] twohandedsortv7_final_090000_fixed_0_19 seed 19 success 0 progress 0.50 sim 45.0s wall 64.3s
+[moe w0/3] DONE twohandedsortv7_final_090000_fixed_0_19
+[moe w0/3] skip claimed twohandedsortv7_final_090000_random20
+[moe w0/3] skip claimed twohandedsortv7_final_100000_fixed_0_19
+[moe w0/3] skip claimed twohandedsortv7_final_100000_random20
+[moe w0/3] all claimed/available tasks finished

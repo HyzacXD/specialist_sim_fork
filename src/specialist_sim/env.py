@@ -6,7 +6,7 @@ import os
 from collections.abc import Mapping, Sequence
 from dataclasses import asdict, dataclass, field
 from importlib import import_module
-from typing import Any, ClassVar
+from typing import Any, ClassVar, cast
 
 import mujoco
 import numpy as np
@@ -209,6 +209,10 @@ class Task:
     """The room, unlit, that the hands are attached into."""
     return mujoco.MjSpec()
 
+  def branch(self, rng: np.random.Generator) -> Task:
+    """The task a seed lays. The default is this one, so the room stays."""
+    return self
+
   def draw(
     self, rng: np.random.Generator, driven: tuple[str, ...]
   ) -> tuple[Float64Array, Float64Array]:
@@ -232,48 +236,16 @@ class Env[T: Task]:
     self.task = task
     self.cfg = cfg
     self.num_envs = num_envs
+    # How many times a seed has recompiled the room. A recorder restages on it.
+    self.generation = 0
     clock = cfg.clock
-    spec = task.spec()
-    task.lighting.stand(spec)
-    lenses = {hand: cfg.lenses.get(hand, Lens()) for hand in HANDS}
-    for hand in HANDS:
-      gripper.attach(
-        spec, cfg.embodiment.attach(spec, hand), hand, lenses[hand], cfg.finger
-      )
     # The batch copies the model, so a later write to it never reaches the physics.
-    model = spec.compile()
-    self.model = model
-    self.hands = tuple(gripper.bind(model, hand) for hand in HANDS)
-    self._driven = [HANDS.index(hand) for hand in cfg.driven]
-    self._servos = np.array([hand.servo for hand in self.hands])
-    roots = model.body_rootid[[hand.base for hand in self.hands]]
-    free = model.jnt_type[model.body_jntadr] == mujoco.mjtJoint.mjJNT_FREE
-    self._object_bodies = np.flatnonzero(free & ~np.isin(model.body_rootid, roots))
-    at = model.jnt_qposadr[model.body_jntadr[self._object_bodies]]
-    self._object_q = at[:, None] + np.arange(7)
-    of = np.full(model.nbody, -1)
-    of[self._object_bodies] = np.arange(len(self._object_bodies))
-    geom_root = model.body_rootid[model.geom_bodyid]
-    # The object each geom belongs to, -1 for none.
-    self._object_of = of[geom_root]
-    self._hand_geom = np.isin(geom_root, roots)
-    self._pad = np.zeros(model.ngeom, np.bool_)
-    self._pad[[pad for hand in self.hands for pad in hand.pads]] = True
-    # Whether a contact between two geoms counts in Objects.failed.
-    self._ends = np.zeros((model.ngeom, model.ngeom), np.bool_)
-    for body, fails in task.fails.items():
-      ends = [model.geom(g).name.startswith(fails) for g in range(model.ngeom)]
-      self._ends[np.ix_(model.geom_bodyid == model.body(body).id, ends)] = True
-    _physics(model)
-    self.embodiment = cfg.embodiment(model)
-    seen = [self.hands[HANDS.index(hand)] for hand in cfg.image_hands]
-    views = [(hand.lens_site, lenses[hand.name], hand.housing) for hand in seen]
-    self._renderer = (
-      Renderer(model, views, cfg.image_size, cfg.supersample) if seen else None
-    )
+    model = self._compile()
+    self._bind(model)
+    seen = len(cfg.image_hands)
     self._shutter = Shutter(
       num_envs,
-      len(seen),
+      seen,
       PHYSICS_DT,
       clock.per_row,
       clock.per_step,
@@ -303,7 +275,66 @@ class Env[T: Task]:
     self._success = np.zeros(num_envs, np.bool_)
     self._done = np.zeros(num_envs, np.bool_)
     self._marks = {name: np.zeros(num_envs, np.bool_) for name in task.latched}
+
+  def _compile(self) -> mujoco.MjModel:
+    """The room as it stands, hands attached, physics set."""
+    spec = self.task.spec()
+    self.task.lighting.stand(spec)
+    self._lenses = {hand: self.cfg.lenses.get(hand, Lens()) for hand in HANDS}
+    for hand in HANDS:
+      gripper.attach(
+        spec,
+        self.cfg.embodiment.attach(spec, hand),
+        hand,
+        self._lenses[hand],
+        self.cfg.finger,
+      )
+    model = spec.compile()
+    _physics(model)
+    return model
+
+  def _bind(self, model: mujoco.MjModel) -> None:
+    """Point every index, the renderer and the scratch data at ``model``."""
+    self.model = model
+    self.hands = tuple(gripper.bind(model, hand) for hand in HANDS)
+    self._driven = [HANDS.index(hand) for hand in self.cfg.driven]
+    self._servos = np.array([hand.servo for hand in self.hands])
+    roots = model.body_rootid[[hand.base for hand in self.hands]]
+    free = model.jnt_type[model.body_jntadr] == mujoco.mjtJoint.mjJNT_FREE
+    self._object_bodies = np.flatnonzero(free & ~np.isin(model.body_rootid, roots))
+    at = model.jnt_qposadr[model.body_jntadr[self._object_bodies]]
+    self._object_q = at[:, None] + np.arange(7)
+    of = np.full(model.nbody, -1)
+    of[self._object_bodies] = np.arange(len(self._object_bodies))
+    geom_root = model.body_rootid[model.geom_bodyid]
+    # The object each geom belongs to, -1 for none.
+    self._object_of = of[geom_root]
+    self._hand_geom = np.isin(geom_root, roots)
+    self._pad = np.zeros(model.ngeom, np.bool_)
+    self._pad[[pad for hand in self.hands for pad in hand.pads]] = True
+    # Whether a contact between two geoms counts in Objects.failed.
+    self._ends = np.zeros((model.ngeom, model.ngeom), np.bool_)
+    for body, fails in self.task.fails.items():
+      ends = [model.geom(g).name.startswith(fails) for g in range(model.ngeom)]
+      self._ends[np.ix_(model.geom_bodyid == model.body(body).id, ends)] = True
+    self.embodiment = self.cfg.embodiment(model)
+    seen = [self.hands[HANDS.index(hand)] for hand in self.cfg.image_hands]
+    views = [(hand.lens_site, self._lenses[hand.name], hand.housing) for hand in seen]
+    self._renderer = (
+      Renderer(model, views, self.cfg.image_size, self.cfg.supersample) if seen else None
+    )
     self._scratch = mujoco.MjData(model)
+    self._layout = _layout(model)
+
+  def _adopt(self, task: T) -> None:
+    """Run the batch on ``task``. The data layout has to match the one it started with."""
+    self.task = task
+    model = self._compile()
+    if _layout(model) != self._layout:
+      raise RuntimeError("a seed changed the model's layout")
+    self._bind(model)
+    self.sim.set_models(model)
+    self.generation += 1
 
   def reset(
     self,
@@ -316,11 +347,17 @@ class Env[T: Task]:
     objects pass over each seed whose objects would start in a hand."""
     chosen = list(range(self.num_envs)) if env_ids is None else list(env_ids)
     n = len(chosen)
+    commanded = np.empty((n, len(HANDS), 8))
     self.sim.reset(chosen, stage=mujoco.mjtStage.mjSTAGE_NONE)
     phases = np.zeros((n, len(self.cfg.image_hands)))
     for k, (env, first) in enumerate(zip(chosen, seed, strict=True)):
       laid = first
       rng = np.random.default_rng(laid)
+      branched = self.task.branch(rng)
+      if branched is not self.task:
+        if self.num_envs != 1:
+          raise RuntimeError("a task that changes with the seed needs one env")
+        self._adopt(cast("T", branched))
       if start is None:
         hands, objects = self.task.draw(rng, self.cfg.driven)
       else:
@@ -339,6 +376,7 @@ class Env[T: Task]:
             rng = np.random.default_rng(laid)
             objects = self.task.draw(rng, self.cfg.driven)[1]
       self._lay(env, hands, objects)
+      commanded[k] = hands
       self._laid[env] = objects
       self._seed[env] = laid
       if start is not None and start.phases is not None:
@@ -349,9 +387,10 @@ class Env[T: Task]:
     self.sim.forward(chosen, stage=VEL)
     if self.task.settle:
       self._settle(chosen, round(self.task.settle / self.cfg.clock.row_dt))
-    states = gripper.states(self.hands, self.sim.qpos, self.sim.xpos, self.sim.xquat)[
-      chosen
-    ]
+    states = _same_side(
+      gripper.states(self.hands, self.sim.qpos, self.sim.xpos, self.sim.xquat)[chosen],
+      commanded,
+    )
     self._last[chosen] = states
     self._state_rows[chosen] = states[:, None]
     self._setpoint_rows[chosen] = states[:, None]
@@ -385,8 +424,9 @@ class Env[T: Task]:
       self._command(setpoint[:, row], twist[:, row])
       self._advance((self._row + row) * clock.per_row)
       self._qpos_rows[:, row] = self.sim.qpos
-      self._state_rows[:, row] = gripper.states(
-        self.hands, self.sim.qpos, self.sim.xpos, self.sim.xquat
+      self._state_rows[:, row] = _same_side(
+        gripper.states(self.hands, self.sim.qpos, self.sim.xpos, self.sim.xquat),
+        setpoint[:, row],
       )
     self._setpoint_rows = setpoint
     self._last = setpoint[:, -1].copy()
@@ -573,6 +613,19 @@ def make(meta: dict[str, Any], **cfg: Any) -> Env[Task]:
   return Env(task, Cfg(**{**decoded, **cfg}))
 
 
+def _same_side(pose: Float64Array, reference: Float64Array) -> Float64Array:
+  """``pose`` with its quaternion on the same side as ``reference``.
+
+  Reading a gripper back out of its rotation matrix can return either of the
+  two quaternions for that rotation. The dataset records the one the hand was
+  sent, and the opposite is a different state to a policy.
+  """
+  dot = np.sum(pose[..., 3:7] * reference[..., 3:7], axis=-1)
+  pose = np.array(pose, np.float64, copy=True)
+  pose[..., 3:7] *= np.where(dot < 0.0, -1.0, 1.0)[..., None]
+  return pose
+
+
 def interpolate(
   last: Float64Array, action: Float64Array, clock: Clock
 ) -> tuple[Float64Array, Float64Array]:
@@ -621,6 +674,25 @@ def _named(kind: type) -> str:
 def _resolve(name: str) -> Any:
   module, _, attribute = name.partition(":")
   return getattr(import_module(module), attribute)
+
+
+def _layout(model: mujoco.MjModel) -> tuple[int, ...]:
+  """The sizes a batch keeps from the model it was built on."""
+  return (
+    model.nq,
+    model.nv,
+    model.nu,
+    model.na,
+    model.nbody,
+    model.njnt,
+    model.ngeom,
+    model.nsite,
+    model.ncam,
+    model.nlight,
+    model.nmesh,
+    model.nconmax,
+    model.njmax,
+  )
 
 
 def _physics(model: mujoco.MjModel) -> None:

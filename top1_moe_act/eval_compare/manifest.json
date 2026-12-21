@@ -1,0 +1,186 @@
+{
+  "protocol": {
+    "task": "sort_to_random",
+    "embodiment": "floating",
+    "hands": "both",
+    "time_limit_s": 45.0,
+    "fps": 30.0,
+    "temporal_ensemble_coeff": 0.01,
+    "moe_switch_after": 5,
+    "moe_flush_on_switch": true,
+    "image_size": 360,
+    "supersample": 2,
+    "camera_latency": 0.0,
+    "device": "cuda:0 (launch with CUDA_VISIBLE_DEVICES=0)"
+  },
+  "seed_sets": {
+    "fixed_0_19": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "random20": [
+      5344,
+      11077,
+      15066,
+      26906,
+      27258,
+      37777,
+      39266,
+      42594,
+      45762,
+      48857,
+      52669,
+      59246,
+      66264,
+      80317,
+      85887,
+      85927,
+      91198,
+      92729,
+      93070,
+      94870
+    ]
+  },
+  "random_seed_rng_seed": 20261217,
+  "checkpoints": [
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 10000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/010000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7",
+      "step": 10000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/010000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 20000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/020000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7",
+      "step": 20000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/020000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 30000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/030000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7",
+      "step": 30000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/030000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 40000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/040000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7",
+      "step": 40000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/040000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 50000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/050000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7",
+      "step": 50000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7/checkpoints/050000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 60000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/060000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7_final",
+      "step": 60000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/060000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 70000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/070000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7_final",
+      "step": 70000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/070000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 80000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/080000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7_final",
+      "step": 80000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/080000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 90000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/090000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7_final",
+      "step": 90000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/090000"
+    },
+    {
+      "kind": "act",
+      "model": "act_v5",
+      "step": 100000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/100000/pretrained_model"
+    },
+    {
+      "kind": "moe",
+      "model": "twohandedsortv7_final",
+      "step": 100000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final/checkpoints/100000"
+    }
+  ],
+  "created": "2026-12-17T03:02:28.263557+00:00"
+}

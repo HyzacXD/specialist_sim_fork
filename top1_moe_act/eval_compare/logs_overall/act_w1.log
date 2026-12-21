@@ -1,0 +1,130 @@
+[overall-act w1/2] skip claimed act_v2_fixed_0_19
+[overall-act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv2/020000/pretrained_model
+Loading weights from local directory
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/student/.cache/warp/1.17.0
+Module specialist_sim.camera.kernels 6ff31b2 load on device 'cuda:0' took 0.96 ms  (cached)
+[overall-act w1/2] act_v2_random20 seed 5344 success 0 progress 0.00 sim 45.0s wall 5.5s
+[overall-act w1/2] act_v2_random20 seed 11077 success 0 progress 0.00 sim 45.0s wall 4.6s
+[overall-act w1/2] act_v2_random20 seed 15066 success 1 progress 1.00 sim 40.0s wall 4.2s
+[overall-act w1/2] act_v2_random20 seed 26906 success 0 progress 0.00 sim 45.0s wall 4.4s
+[overall-act w1/2] act_v2_random20 seed 27258 success 0 progress 0.00 sim 45.0s wall 4.1s
+[overall-act w1/2] act_v2_random20 seed 37777 success 0 progress 0.00 sim 45.0s wall 4.5s
+[overall-act w1/2] act_v2_random20 seed 39266 success 0 progress 0.00 sim 45.0s wall 4.6s
+[overall-act w1/2] act_v2_random20 seed 42594 success 0 progress 0.00 sim 45.0s wall 4.3s
+[overall-act w1/2] act_v2_random20 seed 45762 success 0 progress 0.00 sim 45.0s wall 4.7s
+[overall-act w1/2] act_v2_random20 seed 48857 success 0 progress 0.00 sim 25.0s wall 3.6s
+[overall-act w1/2] act_v2_random20 seed 52669 success 0 progress 0.00 sim 45.0s wall 4.7s
+[overall-act w1/2] act_v2_random20 seed 59246 success 1 progress 1.00 sim 36.7s wall 3.6s
+[overall-act w1/2] act_v2_random20 seed 66264 success 0 progress 0.00 sim 45.0s wall 4.4s
+[overall-act w1/2] act_v2_random20 seed 80317 success 0 progress 0.00 sim 45.0s wall 4.7s
+[overall-act w1/2] act_v2_random20 seed 85887 success 0 progress 0.00 sim 45.0s wall 4.3s
+[overall-act w1/2] act_v2_random20 seed 85927 success 0 progress 0.00 sim 45.0s wall 4.2s
+[overall-act w1/2] act_v2_random20 seed 91198 success 0 progress 0.50 sim 45.0s wall 4.6s
+[overall-act w1/2] act_v2_random20 seed 92729 success 0 progress 0.00 sim 45.0s wall 4.6s
+[overall-act w1/2] act_v2_random20 seed 93070 success 0 progress 0.00 sim 45.0s wall 4.1s
+[overall-act w1/2] act_v2_random20 seed 94870 success 0 progress 0.00 sim 45.0s wall 4.3s
+[overall-act w1/2] DONE act_v2_random20
+[overall-act w1/2] skip claimed act_v2_contd_fixed_0_19
+[overall-act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv2_contd/checkpoints/last/pretrained_model
+Loading weights from local directory
+[overall-act w1/2] act_v2_contd_random20 seed 5344 success 0 progress 0.00 sim 40.0s wall 4.3s
+[overall-act w1/2] act_v2_contd_random20 seed 11077 success 0 progress 0.00 sim 18.3s wall 2.7s
+[overall-act w1/2] act_v2_contd_random20 seed 15066 success 0 progress 0.50 sim 45.0s wall 4.3s
+[overall-act w1/2] act_v2_contd_random20 seed 26906 success 0 progress 0.50 sim 45.0s wall 4.5s
+[overall-act w1/2] act_v2_contd_random20 seed 27258 success 0 progress 0.00 sim 33.3s wall 3.6s
+[overall-act w1/2] act_v2_contd_random20 seed 37777 success 0 progress 0.00 sim 45.0s wall 4.4s
+[overall-act w1/2] act_v2_contd_random20 seed 39266 success 0 progress 0.00 sim 15.0s wall 2.1s
+[overall-act w1/2] act_v2_contd_random20 seed 42594 success 0 progress 0.00 sim 40.0s wall 4.1s
+[overall-act w1/2] act_v2_contd_random20 seed 45762 success 0 progress 0.50 sim 45.0s wall 4.6s
+[overall-act w1/2] act_v2_contd_random20 seed 48857 success 1 progress 1.00 sim 16.7s wall 2.4s
+[overall-act w1/2] act_v2_contd_random20 seed 52669 success 0 progress 0.00 sim 16.7s wall 2.5s
+[overall-act w1/2] act_v2_contd_random20 seed 59246 success 0 progress 0.00 sim 11.7s wall 1.9s
+[overall-act w1/2] act_v2_contd_random20 seed 66264 success 0 progress 0.50 sim 33.3s wall 3.7s
+[overall-act w1/2] act_v2_contd_random20 seed 80317 success 0 progress 0.50 sim 31.7s wall 3.5s
+[overall-act w1/2] act_v2_contd_random20 seed 85887 success 0 progress 0.50 sim 45.0s wall 4.3s
+[overall-act w1/2] act_v2_contd_random20 seed 85927 success 0 progress 0.50 sim 45.0s wall 4.5s
+[overall-act w1/2] act_v2_contd_random20 seed 91198 success 1 progress 1.00 sim 23.3s wall 3.0s
+[overall-act w1/2] act_v2_contd_random20 seed 92729 success 0 progress 0.50 sim 45.0s wall 4.5s
+[overall-act w1/2] act_v2_contd_random20 seed 93070 success 0 progress 0.00 sim 13.3s wall 2.1s
+[overall-act w1/2] act_v2_contd_random20 seed 94870 success 0 progress 0.50 sim 45.0s wall 4.9s
+[overall-act w1/2] DONE act_v2_contd_random20
+[overall-act w1/2] skip claimed act_v3_fixed_0_19
+[overall-act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv3/checkpoints/last/pretrained_model
+Loading weights from local directory
+WARNING:root:Unexpected key(s) when loading model: ['model.state_dropout_embed.weight']
+[overall-act w1/2] act_v3_random20 seed 5344 success 1 progress 1.00 sim 8.3s wall 2.0s
+[overall-act w1/2] act_v3_random20 seed 11077 success 1 progress 1.00 sim 6.7s wall 1.8s
+[overall-act w1/2] act_v3_random20 seed 15066 success 0 progress 0.50 sim 45.0s wall 5.2s
+[overall-act w1/2] act_v3_random20 seed 26906 success 0 progress 0.50 sim 45.0s wall 5.4s
+[overall-act w1/2] act_v3_random20 seed 27258 success 0 progress 0.50 sim 45.0s wall 5.0s
+[overall-act w1/2] act_v3_random20 seed 37777 success 0 progress 0.50 sim 45.0s wall 5.8s
+[overall-act w1/2] act_v3_random20 seed 39266 success 0 progress 0.00 sim 5.0s wall 1.6s
+[overall-act w1/2] act_v3_random20 seed 42594 success 1 progress 1.00 sim 6.7s wall 1.8s
+[overall-act w1/2] act_v3_random20 seed 45762 success 0 progress 0.50 sim 28.3s wall 3.9s
+[overall-act w1/2] act_v3_random20 seed 48857 success 0 progress 0.00 sim 45.0s wall 6.0s
+[overall-act w1/2] act_v3_random20 seed 52669 success 0 progress 0.00 sim 6.7s wall 1.9s
+[overall-act w1/2] act_v3_random20 seed 59246 success 0 progress 0.00 sim 5.0s wall 1.9s
+[overall-act w1/2] act_v3_random20 seed 66264 success 1 progress 1.00 sim 8.3s wall 1.8s
+[overall-act w1/2] act_v3_random20 seed 80317 success 0 progress 0.00 sim 6.7s wall 1.7s
+[overall-act w1/2] act_v3_random20 seed 85887 success 0 progress 0.00 sim 5.0s wall 1.5s
+[overall-act w1/2] act_v3_random20 seed 85927 success 0 progress 0.00 sim 5.0s wall 1.7s
+[overall-act w1/2] act_v3_random20 seed 91198 success 0 progress 0.00 sim 45.0s wall 7.1s
+[overall-act w1/2] act_v3_random20 seed 92729 success 0 progress 0.50 sim 45.0s wall 6.1s
+[overall-act w1/2] act_v3_random20 seed 93070 success 1 progress 1.00 sim 8.3s wall 2.2s
+[overall-act w1/2] act_v3_random20 seed 94870 success 0 progress 0.50 sim 8.3s wall 1.9s
+[overall-act w1/2] DONE act_v3_random20
+[overall-act w1/2] skip claimed act_v4_fixed_0_19
+[overall-act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv4/checkpoints/last/pretrained_model
+Loading weights from local directory
+[overall-act w1/2] act_v4_random20 seed 5344 success 1 progress 1.00 sim 15.1s wall 14.2s
+[overall-act w1/2] act_v4_random20 seed 11077 success 0 progress 0.00 sim 7.1s wall 7.3s
+[overall-act w1/2] act_v4_random20 seed 15066 success 1 progress 1.00 sim 15.5s wall 14.9s
+[overall-act w1/2] act_v4_random20 seed 26906 success 1 progress 1.00 sim 15.2s wall 14.7s
+[overall-act w1/2] act_v4_random20 seed 27258 success 0 progress 0.50 sim 45.0s wall 39.5s
+[overall-act w1/2] act_v4_random20 seed 37777 success 1 progress 1.00 sim 15.1s wall 14.8s
+[overall-act w1/2] act_v4_random20 seed 39266 success 1 progress 1.00 sim 14.8s wall 14.4s
+[overall-act w1/2] act_v4_random20 seed 42594 success 1 progress 1.00 sim 15.6s wall 15.0s
+[overall-act w1/2] act_v4_random20 seed 45762 success 1 progress 1.00 sim 16.0s wall 14.9s
+[overall-act w1/2] act_v4_random20 seed 48857 success 0 progress 0.00 sim 6.8s wall 7.1s
+[overall-act w1/2] act_v4_random20 seed 52669 success 0 progress 0.00 sim 7.8s wall 8.2s
+[overall-act w1/2] act_v4_random20 seed 59246 success 0 progress 0.00 sim 6.6s wall 6.9s
+[overall-act w1/2] act_v4_random20 seed 66264 success 1 progress 1.00 sim 15.7s wall 14.5s
+[overall-act w1/2] act_v4_random20 seed 80317 success 1 progress 1.00 sim 15.6s wall 14.9s
+[overall-act w1/2] act_v4_random20 seed 85887 success 0 progress 0.00 sim 7.4s wall 8.1s
+[overall-act w1/2] act_v4_random20 seed 85927 success 0 progress 0.00 sim 45.0s wall 42.0s
+[overall-act w1/2] act_v4_random20 seed 91198 success 0 progress 0.00 sim 9.3s wall 9.2s
+[overall-act w1/2] act_v4_random20 seed 92729 success 1 progress 1.00 sim 15.6s wall 14.8s
+[overall-act w1/2] act_v4_random20 seed 93070 success 1 progress 1.00 sim 15.5s wall 15.2s
+[overall-act w1/2] act_v4_random20 seed 94870 success 1 progress 1.00 sim 14.6s wall 14.4s
+[overall-act w1/2] DONE act_v4_random20
+[overall-act w1/2] skip claimed act_v5_200k_fixed_0_19
+[overall-act w1/2] loading /home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/last/pretrained_model
+Loading weights from local directory
+[overall-act w1/2] act_v5_200k_random20 seed 5344 success 1 progress 1.00 sim 15.3s wall 14.9s
+[overall-act w1/2] act_v5_200k_random20 seed 11077 success 1 progress 1.00 sim 14.6s wall 14.6s
+[overall-act w1/2] act_v5_200k_random20 seed 15066 success 1 progress 1.00 sim 15.0s wall 13.8s
+[overall-act w1/2] act_v5_200k_random20 seed 26906 success 1 progress 1.00 sim 14.7s wall 14.0s
+[overall-act w1/2] act_v5_200k_random20 seed 27258 success 1 progress 1.00 sim 14.6s wall 13.6s
+[overall-act w1/2] act_v5_200k_random20 seed 37777 success 1 progress 1.00 sim 15.5s wall 15.3s
+[overall-act w1/2] act_v5_200k_random20 seed 39266 success 1 progress 1.00 sim 14.8s wall 13.8s
+[overall-act w1/2] act_v5_200k_random20 seed 42594 success 1 progress 1.00 sim 15.3s wall 14.8s
+[overall-act w1/2] act_v5_200k_random20 seed 45762 success 1 progress 1.00 sim 15.6s wall 14.9s
+[overall-act w1/2] act_v5_200k_random20 seed 48857 success 1 progress 1.00 sim 14.6s wall 13.4s
+[overall-act w1/2] act_v5_200k_random20 seed 52669 success 1 progress 1.00 sim 14.8s wall 14.0s
+[overall-act w1/2] act_v5_200k_random20 seed 59246 success 1 progress 1.00 sim 14.7s wall 13.8s
+[overall-act w1/2] act_v5_200k_random20 seed 66264 success 1 progress 1.00 sim 15.5s wall 14.5s
+[overall-act w1/2] act_v5_200k_random20 seed 80317 success 1 progress 1.00 sim 15.6s wall 14.9s
+[overall-act w1/2] act_v5_200k_random20 seed 85887 success 1 progress 1.00 sim 14.8s wall 13.9s
+[overall-act w1/2] act_v5_200k_random20 seed 85927 success 1 progress 1.00 sim 15.1s wall 14.2s
+[overall-act w1/2] act_v5_200k_random20 seed 91198 success 1 progress 1.00 sim 14.6s wall 13.7s
+[overall-act w1/2] act_v5_200k_random20 seed 92729 success 1 progress 1.00 sim 15.8s wall 14.9s
+[overall-act w1/2] act_v5_200k_random20 seed 93070 success 1 progress 1.00 sim 15.4s wall 17.6s
+[overall-act w1/2] act_v5_200k_random20 seed 94870 success 1 progress 1.00 sim 14.7s wall 18.3s
+[overall-act w1/2] DONE act_v5_200k_random20
+[overall-act w1/2] all claimed/available tasks finished

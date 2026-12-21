@@ -1,9 +1,45 @@
 __pycache__/
 *.py[cod]
 .venv/
+.venv-lerobot/
+.hf_upload_stage/
 .mypy_cache/
 .ruff_cache/
 .pytest_cache/
 .idea/
+.claude/
+.cursor/
 MUJOCO_LOG.TXT
 local/
+makerspace
+
+# Recorded/exported data: large, regenerable from the rig (see README)
+lerobotdata/
+recordings/
+datasets/
+dataset/
+onehandedsort_lerobot/
+umi_sim/recordings/
+*.mp4
+*.parquet
+*.rrd
+
+# Checkpoint weights: not in git. Two-handed-sort finals are on HF (hyzac/*);
+# modelv3 bests stay local under top1_moe_act/modelv3/best/. See README.
+*.pt
+*.pth
+*.ckpt
+**/checkpoints/
+!grasp_residual/**/*.pt
+!top1_moe_act/router_features/**/*.pt
+
+# Feature dumps and diagnostic frame/trace dumps (regenerable)
+*.npz
+!grasp_residual/**/*.npz
+top1_moe_act/router_features/**/*.npz
+top1_moe_act/modelv3/audit_frames/
+top1_moe_act/modelv3/diag/
+top1_moe_act/modelv3/diag_gap/
+top1_moe_act/modelv3/traces/
+top1_moe_act/modelv3/backup_parquet/
+top1_moe_act/modelv3/quarantine/

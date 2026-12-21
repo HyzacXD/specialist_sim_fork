@@ -12,7 +12,6 @@ from websockets.sync.client import connect
 from fixtures.scene import BLIND
 from specialist_sim import gripper, rotation
 from specialist_sim.arrays import Float64Array
-from specialist_sim.camera.render import parts
 from specialist_sim.env import Env
 from specialist_sim.handheld import server, xr
 from specialist_sim.tasks.sort_lego import SortLego
@@ -111,11 +110,11 @@ def test_the_page_and_the_headset_round_trip() -> None:
     env.model, env.sim.geom_xpos[0], env.sim.geom_xmat[0], FOCUS, port, None, None
   )
   html = urllib.request.urlopen(f"http://localhost:{port}/").read().decode()
-  assert 'id="enter-vr"' in html
+  assert 'id="enter-vr"' in html and 'id="controls"' in html
   with connect(f"ws://localhost:{port}/", max_size=None) as browser:
     staged = json.loads(browser.recv())
     assert (
-      staged["type"] == "scene" and len(staged["geoms"]) == len(parts(env.model)) > 0
+      staged["type"] == "scene" and len(staged["geoms"]) == len(server.page_parts(env.model)) > 0
     )
     for buttons in ([False] * 6, [False, True, False, False, True, False]):
       hand = {"pose": [0.1, 1.0, -0.3, 1, 0, 0, 0], "trigger": 0.25}
@@ -125,6 +124,9 @@ def test_the_page_and_the_headset_round_trip() -> None:
     browser.send(json.dumps({"type": "command", "name": "recenter"}))
     poll = _polled(lambda poll: "recenter" in poll.commands, page)
     assert poll.commands == ["keep", "recenter"]
+    browser.send(json.dumps({"type": "command", "name": "seed", "value": 47}))
+    poll = _polled(lambda poll: "seed:47" in poll.commands, page)
+    assert poll.commands == ["seed:47"]
     assert poll.inputs is not None and poll.inputs.hands["right"].trigger == 0.25
     assert poll.inputs.drawn == 1.2345, "the headset's frame time, in seconds"
     anchor = np.array([0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0])

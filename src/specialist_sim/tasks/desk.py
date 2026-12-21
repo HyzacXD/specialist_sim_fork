@@ -20,14 +20,20 @@ GAP = 5e-4
 FLOOR_HALF_THICK = 0.01
 
 
-def stand(body: mujoco.MjsBody) -> None:
+def stand(
+  body: mujoco.MjsBody,
+  size: tuple[float, float] | None = None,
+  center: tuple[float, float] = (0.0, 0.0),
+) -> None:
   """The top, four legs that collide with nothing, and an undrawn floor that
-  catches whatever leaves the top."""
+  catches whatever leaves the top. ``size`` and ``center`` default to ``SIZE``
+  centered on the origin, which every task but one uses."""
+  span = SIZE if size is None else size
   body.add_geom(
     name="desk_top",
     type=mujoco.mjtGeom.mjGEOM_BOX,
-    pos=[0.0, 0.0, TOP - THICKNESS / 2],
-    size=[SIZE[0] / 2, SIZE[1] / 2, THICKNESS / 2],
+    pos=[center[0], center[1], TOP - THICKNESS / 2],
+    size=[span[0] / 2, span[1] / 2, THICKNESS / 2],
     rgba=[0.93, 0.93, 0.92, 1.0],
     group=DRAWN,
     friction=list(FRICTION),
@@ -44,7 +50,11 @@ def stand(body: mujoco.MjsBody) -> None:
       body.add_geom(
         name=f"desk_leg_{'n' if along < 0 else 'f'}{'l' if left > 0 else 'r'}",
         type=mujoco.mjtGeom.mjGEOM_BOX,
-        pos=[along * (SIZE[0] / 2 - 0.05), left * (SIZE[1] / 2 - 0.05), TOP / 2],
+        pos=[
+          center[0] + along * (span[0] / 2 - 0.05),
+          center[1] + left * (span[1] / 2 - 0.05),
+          TOP / 2,
+        ],
         size=[0.02, 0.02, TOP / 2 - THICKNESS],
         rgba=[0.6, 0.6, 0.6, 1.0],
         group=DRAWN,

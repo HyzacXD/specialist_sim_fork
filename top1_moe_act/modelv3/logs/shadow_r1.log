@@ -1,0 +1,10 @@
+episode 0: 2567 frames done
+episode 1: 2637 frames done
+ALL: n=5204 xyz_err_mm p50=50.9 p90=152.3 | rot_deg p50=0.0 p90=76.9 | open_err p50=0.007
+pickup: n=3358 xyz_err_mm p50=61.4 p90=165.7 | rot_deg p50=31.9 p90=83.6 | open_err p50=0.007
+pickup 0-3f before grasp switch: n=60 xyz_err_mm p50=97.3 p90=168.0 | rot_deg p50=57.7 p90=79.0 | open_err p50=0.006
+pickup 3-10f before grasp switch: n=140 xyz_err_mm p50=117.2 p90=178.6 | rot_deg p50=60.7 p90=81.5 | open_err p50=0.006
+pickup 10-20f before grasp switch: n=200 xyz_err_mm p50=138.9 p90=191.4 | rot_deg p50=65.5 p90=85.4 | open_err p50=0.005
+pickup 20-40f before grasp switch: n=400 xyz_err_mm p50=131.5 p90=189.2 | rot_deg p50=68.8 p90=90.8 | open_err p50=0.008
+pickup 40-100f before grasp switch: n=1200 xyz_err_mm p50=77.9 p90=161.2 | rot_deg p50=47.7 p90=87.2 | open_err p50=0.009
+bin frames: n=1846 xyz_err_mm p50=44.9 p90=76.1 | rot_deg p50=0.0 p90=12.2 | open_err p50=0.008

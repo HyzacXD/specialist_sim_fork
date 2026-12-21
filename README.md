@@ -7,17 +7,106 @@ demonstrations are recorded with a Quest.
 
 ## Setup
 
-You need Python 3.14, MuJoCo 3.17 or later, and a CUDA GPU for the lenses.
-An env without lenses runs on the CPU.
+You need Python 3.14 (uv fetches it if missing), MuJoCo 3.17 or later, and a
+CUDA GPU for the lenses. An env without lenses runs on the CPU.
+
+There are two envs, neither committed (both gitignored):
+
+- `.venv` — the sim itself, pinned exactly by `uv.lock`.
+- `.venv-lerobot` — LeRobot + torch for policy eval/export. LeRobot pins
+  older numpy/av/torch than the sim, so it gets its own env, pinned exactly
+  by `requirements-lerobot.txt` (a frozen `uv pip freeze`). The eval scripts
+  borrow mujoco/warp from `.venv` through a path bridge, so `.venv` must
+  exist first.
+
+Create both, or just one:
 
 ```bash
-uv sync --all-extras
-uv run pytest
+./scripts/setup_envs.sh          # both envs
+./scripts/setup_envs.sh sim      # .venv only
+./scripts/setup_envs.sh lerobot  # .venv-lerobot only (creates .venv if needed)
+uv run pytest                    # sim tests, via .venv
 ```
+
+The manual equivalents are `uv sync --all-extras` for `.venv` and
+`uv venv .venv-lerobot --python .venv/bin/python` plus
+`uv pip install --python .venv-lerobot/bin/python -r requirements-lerobot.txt`
+for `.venv-lerobot`. To rebuild from scratch: `rm -rf .venv .venv-lerobot`
+and re-run the script. You need uv itself
+(`https://docs.astral.sh/uv/getting-started/installation/`).
 
 The `handheld` extra adds the Quest page's socket and `sim-record`'s command
 line. The `dataset` extra adds the take replay, `sim-state` and PyAV, which
 films an episode or a replay.
+
+## Checkpoints
+
+Weights are not in git (`*.pt` and `**/checkpoints/` are gitignored; run
+`config.json`/`log.jsonl`/`run.json` are kept). Where they live:
+
+- Two-handed-sort lineage (every final/reference checkpoint from the
+  `overall.md` sweep: ACT v2–v5 and Top1-MoE-ACT v7–v10) is on Hugging Face
+  under [`hyzac/`](https://huggingface.co/hyzac), public, named
+  `twohandedsort<variant>_<act|moe>_<step>k` — e.g.
+  `hyzac/twohandedsortv5_act_200k`, `hyzac/twohandedsortv7_moe_40k`,
+  `hyzac/twohandedsortv10v1cos_moe_90k`. ACT repos load from the hub
+  directly; MoE repos hold `model.pt` + `config.json`, so
+  `snapshot_download` one and pass the folder to `top1_moe_act.eval`.
+- The modelv3 right-hand sort checkpoints `best/r1_020000` and
+  `best/r4_035000` are local-only under `top1_moe_act/modelv3/best/`
+  (~1 GB each). Their configs are in git; retrain with
+  `top1_moe_act/modelv3/train.py` (see `top1_moe_act/modelv3/WORKLOG.md`),
+  or copy the folders off the training machine.
+- Older ACT checkpoints also exist as `kavin734/twohandedsort*_act`.
+
+## Watch a policy
+
+This is the trained pickup: the right gripper on a UR5, over the red block on
+the sorting desk. The checkpoint is
+`kavin734/redblocksim_act_20261202_104519`. LeRobot lives in its own env,
+because it pins older packages than the sim.
+
+Once, from the repo root (see Setup):
+
+```bash
+./scripts/setup_envs.sh lerobot
+```
+
+Hugging Face has to be logged in as whoever can read the checkpoint
+(`hf auth login`). Then:
+
+```bash
+PYTHONPATH=src .venv-lerobot/bin/python -m specialist_sim.scripts.eval \
+  kavin734/redblocksim_act_20261202_104519 \
+  --task sort --view --episodes 3 --time-limit 30
+```
+
+`--task` is `sort`, `sort-lego`, `sort-lego2`, `sort_to_random`, or
+`pick-place`. `sort-lego` takes `--mode drop|pile` and `--bricks`;
+`sort-lego2` takes `--bricks`. `--floating` drops the arm and flies the
+gripper by itself. Leave it off to keep the UR5.
+
+Open `http://localhost:8013`. The right gripper starts with its fingers down
+and its jaws open, `--gap` above object `--target` (8 cm above the red brick,
+by default), and the arm tracks the policy from there. `--no-hover` starts
+from the task's own hand pose instead. Drag to orbit the desk.
+
+| Button | What it does |
+| --- | --- |
+| Pause / Play | freezes the clock, or lets it run |
+| Reset | same seed, back to the start |
+| Next | the next seed, at the start |
+| Stop | closes the server |
+
+Port 8012 is the Quest recorder. `--port` moves the playback if 8013 is taken.
+
+Without `--view` the same command is headless and prints one line per seed.
+On `sort`, success is both bricks in their bins, so a pickup policy stays at 0
+there. The wrist image is what the policy sees; `--instruction` defaults to
+`pick up the red block`. `sort_to_random` rebuilds the room for each seed, so
+it runs one env at a time.
+
+A local checkpoint directory works in place of the hub id.
 
 ## The lenses
 
@@ -136,16 +225,22 @@ source. A rollout is deterministic: the same seeds give the same outcomes.
 ```bash
 uv run --extra handheld sim-record sort-lego --out ~/recordings/NAME
 uv run --extra handheld sim-record pick-place --out ~/recordings/NAME
+
+or in this case
+
+uv run --extra handheld sim-record box-tray --out recordings/testing --cert recordings/certs/cert.pem --key recordings/certs/key.pem
 ```
 
-Each task is a subcommand and its fields are its flags, `sim-record sort-lego
---mode pile`.
+Each task is a subcommand and its fields are its flags, `sim-record sort-lego --mode pile`.
 
 1. Connect the headset over USB; the run keeps `adb reverse tcp:8012 tcp:8012`
+
    in place. Over Wi-Fi, serve with `--cert` and `--key`.
 2. Open `http://localhost:8012` in the headset's browser. The same address on
+
    this machine shows the scene and the status.
 3. Press **Enter VR** or **Enter AR**. Each gripper rides its controller, held
+
    by its handle.
 
 The left controller starts and the right one ends.
@@ -178,7 +273,7 @@ MUJOCO_GL=egl uv run --extra dataset sim-render ~/recordings/NAME/EPISODE.npz --
 films an episode: an overview of its scene beside each hand's wrist lens.
 
 ```bash
-uv run --extra dataset sim-state ~/recordings/NAME/*.npz --output-dir ~/dataset_sim
+uv run --extra dataset sim-state ~/recordings/NAME/*.npz --output-dir ~/dataset_sim --hands both
 ```
 
 writes each episode as the state layer specialist's `scripts/state.py` writes
@@ -190,6 +285,39 @@ takes its rank in left, right order as its slot. Each lens fires at 29.97 Hz:
 `sim-state` traces each frame at the row nearest its shutter, its `capture_row`.
 Each pixel averages `--supersample` by `--supersample` rays, 8 by default, and
 each image is black outside the rig's disc.
+
+```bash
+uv run --extra dataset python -m specialist_sim.scripts.rrd_export \
+  ~/dataset_sim/state_s8_r100/*.rrd --out ~/dataset_export
+```
+
+writes each `.rrd` as `<name>.<camera>.mp4` for every camera in it, and
+`<name>.parquet`, one row a frame of `--hand`. A row holds `timestamp`,
+`frame_index`, `capture_row`, and every gripper in the recording, each
+`x y z qw qx qy qz opening`. One gripper keeps those names. Both are
+`left_*` then `right_*`, so the hands are not folded into one action.
+`action_*` is that same state at the next frame; the last frame holds still.
+`--hand` is `right` by default and only chooses which camera's frames the
+rows follow. A gripper film is `left` or `right`. The desktop camera from
+`sim-state-overview` is `overview`. `sim-state` stores only the hands
+`--hands` names, `right` by default, so a file from that run has the one
+right-wrist film.
+
+```bash
+./scripts/setup_envs.sh lerobot  # once; freezes into .venv-lerobot from requirements-lerobot.txt
+PYTHONPATH=src .venv-lerobot/bin/python -m specialist_sim.scripts.lerobot_export \
+  ~/dataset_export --out ~/dataset_lerobot --task "pick up the cube"
+```
+
+packs those episodes into one LeRobot dataset. `observation.state` and `action`
+are one gripper's eight numbers, or both grippers' sixteen (`left` then
+`right`), quaternion `wxyz`. Each film is `observation.images.<camera>`. A
+lone `<name>.mp4` from an older export is `observation.images.right`. LeRobot pins an older numpy and av than this repo, so that install
+stays in `.venv-lerobot`. `--task` is the sentence stored on every frame.
+`--push` uploads the finished dataset to the hub. `--repo-id` is then
+`namespace/name`, and `--private` makes the repository private. With no paths,
+in a terminal, the script lists the export folders it finds. The folder you
+pick is packed whole, every episode in it.
 
 ## The LEGO sorting task
 

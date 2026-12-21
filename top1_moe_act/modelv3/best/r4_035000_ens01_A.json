@@ -1,0 +1,74 @@
+{
+  "revision": "cabb51c8bd0d",
+  "env": {
+    "task": "specialist_sim.tasks.sort_pile.task:SortPile",
+    "fields": {
+      "colors": [
+        "red",
+        "blue",
+        "red",
+        "red",
+        "blue",
+        "red",
+        "blue",
+        "blue",
+        "red",
+        "red"
+      ],
+      "pinned": []
+    },
+    "cfg": {
+      "clock": {
+        "per_row": 40,
+        "per_action": 1,
+        "per_step": 1
+      },
+      "embodiment": "specialist_sim.embodiment:Floating",
+      "lenses": {},
+      "image_size": 360,
+      "supersample": 2,
+      "finger": [
+        116.0,
+        1.27
+      ],
+      "camera_latency": 0.0,
+      "driven": [
+        "right"
+      ],
+      "image_hands": [
+        "right"
+      ],
+      "autoreset": false
+    }
+  },
+  "n_episodes": 20,
+  "time_limit": 180.0,
+  "success_rate": 0.0,
+  "progress": 0.03,
+  "unstable_rate": 0.0,
+  "time_to_success": NaN,
+  "tracking_error": 0.00013114056832570922,
+  "oracle_agreement": 0.9900882078552102,
+  "experts": {
+    "0": "1>0>2>0",
+    "1": "1>0>1>0>2>0>2>0>2>0",
+    "2": "1>0>1>0",
+    "3": "1>0",
+    "4": "1>0",
+    "5": "1>0",
+    "6": "1>0>2>0",
+    "7": "1>0>1>0",
+    "8": "1>0>2>0",
+    "9": "1>0>2>0",
+    "10": "1>0>2>0>2>0>2>0",
+    "11": "1>0>2>0",
+    "12": "1>0>1>0>1>0",
+    "13": "1>0>1>0",
+    "14": "1>0>2>0>2>0",
+    "15": "1>0>1>0>1>0",
+    "16": "1>0>2>0",
+    "17": "1>0>2>0",
+    "18": "1>0>2>0",
+    "19": "1>0"
+  }
+}

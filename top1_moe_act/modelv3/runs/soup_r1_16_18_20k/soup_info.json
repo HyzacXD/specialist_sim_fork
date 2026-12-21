@@ -1,0 +1,7 @@
+{
+  "sources": [
+    "top1_moe_act/modelv3/runs/r1_rov_w128_bal/checkpoints/016000",
+    "top1_moe_act/modelv3/runs/r1_rov_w128_bal/checkpoints/018000",
+    "top1_moe_act/modelv3/runs/r1_rov_w128_bal/checkpoints/020000"
+  ]
+}

@@ -1,0 +1,5 @@
+=== R4 B-set ens0.1 Sun 20 Dec 2026 04:21:43 AM +08 ===
+success 0.000  progress 0.005  unstable 0.000  time_to_success nans  tracking 0.1 mm
+=== R4 A-set protocol ens0.01 Sun 20 Dec 2026 05:23:50 AM +08 ===
+success 0.000  progress 0.015  unstable 0.000  time_to_success nans  tracking 0.1 mm
+FINAL_EVALS_DONE

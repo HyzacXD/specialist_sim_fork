@@ -14,7 +14,12 @@
   #status { top: 16px; left: 16px; max-width: min(420px, calc(100vw - 66px)); }
   #state { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
   #detail, #xr-note { color: var(--dim); margin-top: 4px; }
+  #detail { white-space: pre-line; }
   #xr { bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; max-width: calc(100vw - 66px); }
+  #controls { bottom: 16px; right: 16px; display: flex; gap: 8px; align-items: center; }
+  #controls button { padding: 10px 16px; }
+  #controls label { display: flex; align-items: center; gap: 6px; color: var(--dim); font-weight: 600; }
+  #controls input { width: 5rem; font: inherit; font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--text); background: #35363a; border: 0; border-radius: 8px; padding: 10px 12px; }
   #xr-note:empty { display: none; }
   #enter { display: flex; gap: 8px; }
   button { font: inherit; font-size: 16px; font-weight: 600; color: var(--text); background: var(--go); border: 0; border-radius: 8px; padding: 12px 22px; cursor: pointer; }
@@ -30,6 +35,7 @@
 <body>
 <div id="view"></div>
 <div id="status" class="card"><div id="state">Connecting…</div><div id="detail"></div></div>
+<div id="controls" class="card" hidden></div>
 <div id="xr" class="card">
   <div id="enter"><button id="enter-vr" disabled>Enter VR</button><button id="enter-ar" disabled>Enter AR</button></div>
   <div id="xr-note"></div>
@@ -201,7 +207,7 @@ function build(message) {
   fill.position.set(focus.x - 1.0, focus.y + 0.8, focus.z + 0.8);
   fill.target.position.copy(focus);
   orbit.target.copy(focus);
-  camera.position.set(focus.x - 0.75, focus.y, focus.z + 0.55);
+  camera.position.set(focus.x - 0.15, focus.y - 1.25, focus.z + 0.9);
   buildShell(message.focus);
 }
 
@@ -237,6 +243,47 @@ function show(status) {
   context.fillText(status.buttons, board.width - 28, 140);
   context.textAlign = "left";
   context.fillRect(0, 168, board.width * status.progress, 24);
+  const bar = $("controls");
+  const controls = status.controls || [];
+  const key = controls.map((control) => control.name + ":" + control.label + ":" + (control.input || "")).join("|");
+  // Desktop controls and Enter VR share the page. A headset keeps the entry
+  // buttons; a desktop with no WebXR hides them once the control bar is up.
+  $("xr").hidden = controls.length > 0 && !navigator.xr;
+  if (!controls.length) bar.hidden = true;
+  else if (bar.dataset.key !== key) {
+    bar.hidden = false;
+    bar.dataset.key = key;
+    bar.replaceChildren();
+    for (const control of controls) {
+      if (control.input === "number") {
+        const input = document.createElement("input");
+        input.type = "number";
+        input.min = "0";
+        input.step = "1";
+        input.dataset.name = control.name;
+        input.value = control.value;
+        input.addEventListener("wheel", (event) => event.preventDefault());
+        input.addEventListener("change", () => {
+          if (input.value === "") return;
+          send({ type: "command", name: control.name, value: Number(input.value) });
+        });
+        const field = document.createElement("label");
+        field.append(control.label, input);
+        bar.appendChild(field);
+      } else {
+        const button = document.createElement("button");
+        button.textContent = control.label;
+        button.addEventListener("click", () => send({ type: "command", name: control.name }));
+        bar.appendChild(button);
+      }
+    }
+  } else {
+    for (const control of controls) {
+      if (control.input !== "number") continue;
+      const input = bar.querySelector(`input[data-name="${control.name}"]`);
+      if (input && document.activeElement !== input) input.value = control.value;
+    }
+  }
   panel.material.map.needsUpdate = true;
   if (status.ended !== ended && immersive()) {
     for (const source of renderer.xr.getSession().inputSources) source.gamepad?.hapticActuators?.[0]?.pulse(0.7, 120);

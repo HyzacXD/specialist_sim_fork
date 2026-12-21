@@ -1,0 +1,280 @@
+{
+  "protocol": {
+    "task": "sort_to_random",
+    "embodiment": "floating",
+    "hands": "both",
+    "time_limit_s": 45.0,
+    "fps": 30.0,
+    "temporal_ensemble_coeff": 0.01,
+    "moe_switch_after": 5,
+    "moe_flush_on_switch": true,
+    "supersample": 2,
+    "camera_latency": 0.0,
+    "device": "cuda:0 (launch with CUDA_VISIBLE_DEVICES=0)",
+    "note": "render size follows each checkpoint's first camera (360 for all included models); act v2/v2_contd/v3 run native 50-action chunks per user instruction (their best-known stepping), every other model runs temporal ensemble 0.01"
+  },
+  "seed_sets": {
+    "fixed_0_19": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "random20": [
+      5344,
+      11077,
+      15066,
+      26906,
+      27258,
+      37777,
+      39266,
+      42594,
+      45762,
+      48857,
+      52669,
+      59246,
+      66264,
+      80317,
+      85887,
+      85927,
+      91198,
+      92729,
+      93070,
+      94870
+    ]
+  },
+  "models": [
+    {
+      "id": "act_v2",
+      "label": "ACT twohandedsortv2",
+      "kind": "act",
+      "step": 20000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv2/020000/pretrained_model",
+      "dataset": "twohandedsortv2",
+      "note": "",
+      "native_steps": 50
+    },
+    {
+      "id": "act_v2_contd",
+      "label": "ACT twohandedsortv2_contd",
+      "kind": "act",
+      "step": 20000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv2_contd/checkpoints/last/pretrained_model",
+      "dataset": "twohandedsortv2",
+      "note": "continued from v2; identical weights to hub kavin734/twohandedsortv2_act",
+      "native_steps": 50
+    },
+    {
+      "id": "moe_v7_unfrozen",
+      "label": "MoE v7_final_unfrozen (phase 2)",
+      "kind": "moe",
+      "step": 200000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final_unfrozen/checkpoints/last",
+      "dataset": "twohandedsortv7",
+      "note": "from v7_final@100k, unfreeze-last-blocks 2, router-state-dropout 0",
+      "curve_only": false
+    },
+    {
+      "id": "act_v3",
+      "label": "ACT twohandedsortv3",
+      "kind": "act",
+      "step": 20000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv3/checkpoints/last/pretrained_model",
+      "dataset": "twohandedsortv3",
+      "note": "identical weights to hub kavin734/twohandedsortfine_act",
+      "native_steps": 50
+    },
+    {
+      "id": "moe_v8",
+      "label": "MoE twohandedsortv8_final",
+      "kind": "moe",
+      "step": 200000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv8_final/checkpoints/last",
+      "dataset": "twohandedsortv8",
+      "note": "from v7_final@100k on v8 data, router-state-dropout 0.5 + state-noise 0.1",
+      "curve_only": false
+    },
+    {
+      "id": "act_v4",
+      "label": "ACT twohandedsortv4",
+      "kind": "act",
+      "step": 30000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv4/checkpoints/last/pretrained_model",
+      "dataset": "twohandedsortv4",
+      "note": "cameras stored as camera1/camera2 (left/right)"
+    },
+    {
+      "id": "moe_v9",
+      "label": "MoE twohandedsortv9_final",
+      "kind": "moe",
+      "step": 180000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv9_final/checkpoints/last",
+      "dataset": "twohandedsortv9",
+      "note": "from v8_final@140k on v9 data",
+      "curve_only": false
+    },
+    {
+      "id": "act_v5_200k",
+      "label": "ACT twohandedsortv5 (final)",
+      "kind": "act",
+      "step": 200000,
+      "path": "/home/student/portable-train/outputs/train/act/twohandedsortv5/checkpoints/last/pretrained_model",
+      "dataset": "twohandedsortv5",
+      "note": "identical weights to hub kavin734/twohandedsortv5_act"
+    },
+    {
+      "id": "moe_v9_long",
+      "label": "MoE twohandedsortv9_final_long",
+      "kind": "moe",
+      "step": 240000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv9_final_long/checkpoints/last",
+      "dataset": "twohandedsortv9",
+      "note": "from v9_final@180k, longer continuation",
+      "curve_only": false
+    },
+    {
+      "id": "moe_v10_v1cos_90k",
+      "label": "MoE twohandedsortv10_v1cos @90k",
+      "kind": "moe",
+      "step": 90000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/090000",
+      "dataset": "twohandedsortv10",
+      "note": "selected 90k checkpoint per user (best performer); final 100k ignored; cosine LR, router-state-dropout 0",
+      "curve_only": false
+    },
+    {
+      "id": "moe_v10_v1cos_10k",
+      "label": "MoE twohandedsortv10_v1cos @10k",
+      "kind": "moe",
+      "step": 10000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/010000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_20k",
+      "label": "MoE twohandedsortv10_v1cos @20k",
+      "kind": "moe",
+      "step": 20000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/020000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_30k",
+      "label": "MoE twohandedsortv10_v1cos @30k",
+      "kind": "moe",
+      "step": 30000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/030000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_40k",
+      "label": "MoE twohandedsortv10_v1cos @40k",
+      "kind": "moe",
+      "step": 40000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/040000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_50k",
+      "label": "MoE twohandedsortv10_v1cos @50k",
+      "kind": "moe",
+      "step": 50000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/050000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_60k",
+      "label": "MoE twohandedsortv10_v1cos @60k",
+      "kind": "moe",
+      "step": 60000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/060000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_70k",
+      "label": "MoE twohandedsortv10_v1cos @70k",
+      "kind": "moe",
+      "step": 70000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/070000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_80k",
+      "label": "MoE twohandedsortv10_v1cos @80k",
+      "kind": "moe",
+      "step": 80000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/080000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint",
+      "curve_only": true
+    },
+    {
+      "id": "moe_v10_v1cos_100k",
+      "label": "MoE twohandedsortv10_v1cos @100k",
+      "kind": "moe",
+      "step": 100000,
+      "path": "/home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv10_v1cos/checkpoints/100000",
+      "dataset": "twohandedsortv10",
+      "note": "v10_v1cos curve checkpoint (final)",
+      "curve_only": true
+    }
+  ],
+  "references_from_sweep_py": [
+    {
+      "id": "act_v5_100k",
+      "label": "ACT twohandedsortv5 @100k (reference)",
+      "kind": "act",
+      "step": 100000
+    },
+    {
+      "id": "moe_v7_40k",
+      "label": "MoE twohandedsortv7 @40k (reference)",
+      "kind": "moe",
+      "step": 40000
+    },
+    {
+      "id": "moe_v7_50k",
+      "label": "MoE twohandedsortv7 @50k (v7 final)",
+      "kind": "moe",
+      "step": 50000
+    },
+    {
+      "id": "moe_v7final_100k",
+      "label": "MoE twohandedsortv7_final @100k (final)",
+      "kind": "moe",
+      "step": 100000
+    }
+  ],
+  "excluded": "twohandedsortv2_overview (overview-camera variant, per request); twohandedsort_smolvla (per request); twohandedsortv6 MoE (skipped per request); twohandedsortv10_v1cos final 100k (selected 90k checkpoint evaluated per user instruction)",
+  "created": "2026-12-21T02:54:56.418168+00:00"
+}

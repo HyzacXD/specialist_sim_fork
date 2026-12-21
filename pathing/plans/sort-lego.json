@@ -1,0 +1,287 @@
+{
+  "task": "sort-lego",
+  "fields": {
+    "mode": "drop",
+    "bricks": 2
+  },
+  "hand": "right",
+  "speed": 0.25,
+  "turn": 2.5,
+  "arrive": 0.004,
+  "arrive_yaw": 0.2,
+  "hold": 0.35,
+  "grip_time": 0.25,
+  "seconds": 80.0,
+  "runs": [
+    {
+      "name": "red",
+      "repeat": true,
+      "stages": [
+        {
+          "name": "above the red brick",
+          "kind": "object",
+          "color": "red",
+          "target": "brick",
+          "select": "nearest",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.16,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": [
+            {
+              "name": "red_bin",
+              "radius": 0.12
+            },
+            {
+              "name": "blue_bin",
+              "radius": 0.12
+            }
+          ]
+        },
+        {
+          "name": "down onto the red brick",
+          "kind": "object",
+          "color": "red",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "close",
+          "kind": "object",
+          "color": "red",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "lift",
+          "kind": "object",
+          "color": "red",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.16,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "above red_bin",
+          "kind": "anchor",
+          "color": null,
+          "target": "red_bin",
+          "select": "nearest",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.2,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "down to red_bin",
+          "kind": "anchor",
+          "color": null,
+          "target": "red_bin",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.05,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "open",
+          "kind": "anchor",
+          "color": null,
+          "target": "red_bin",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.05,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "back off",
+          "kind": "anchor",
+          "color": null,
+          "target": "red_bin",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.2,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": []
+        }
+      ]
+    },
+    {
+      "name": "blue",
+      "repeat": true,
+      "stages": [
+        {
+          "name": "above the blue brick",
+          "kind": "object",
+          "color": "blue",
+          "target": "brick",
+          "select": "nearest",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.16,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": [
+            {
+              "name": "red_bin",
+              "radius": 0.12
+            },
+            {
+              "name": "blue_bin",
+              "radius": 0.12
+            }
+          ]
+        },
+        {
+          "name": "down onto the blue brick",
+          "kind": "object",
+          "color": "blue",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "close",
+          "kind": "object",
+          "color": "blue",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "lift",
+          "kind": "object",
+          "color": "blue",
+          "target": "brick",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.16,
+          "yaw": "match",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "above blue_bin",
+          "kind": "anchor",
+          "color": null,
+          "target": "blue_bin",
+          "select": "nearest",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.2,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "down to blue_bin",
+          "kind": "anchor",
+          "color": null,
+          "target": "blue_bin",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.05,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "shut",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "open",
+          "kind": "anchor",
+          "color": null,
+          "target": "blue_bin",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.05,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": []
+        },
+        {
+          "name": "back off",
+          "kind": "anchor",
+          "color": null,
+          "target": "blue_bin",
+          "select": "same",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.2,
+          "yaw": "fixed",
+          "yaw_offset": 0.0,
+          "opening": "open",
+          "freeze": true,
+          "clear_of": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sim data collection</title>
+<style>
+  :root { --bg: #202124; --card: rgba(32, 33, 36, 0.85); --line: #3c3d42; --text: #e8eaed; --dim: #9aa0a6; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--text); font: 13px system-ui, sans-serif; }
+  #view { position: fixed; inset: 0; }
+  #view canvas { display: block; }
+  .card { position: fixed; background: var(--card); border: 1px solid var(--line); border-radius: 10px; backdrop-filter: blur(6px); }
+  #rec { top: 14px; left: 14px; width: 260px; padding: 10px 14px; transition: background 0.2s; }
+  #head { display: flex; align-items: center; gap: 8px; font-size: 18px; font-weight: 700; }
+  #dot { width: 11px; height: 11px; border-radius: 50%; background: #5f6368; flex: none; }
+  #dot.on { background: #ff3b30; animation: blink 1s steps(2, start) infinite; }
+  @keyframes blink { to { visibility: hidden; } }
+  #clock { margin-left: auto; font-variant-numeric: tabular-nums; }
+  #detail, #device { color: var(--dim); margin-top: 4px; }
+  #bar { height: 4px; background: #3c3d42; border-radius: 2px; margin-top: 8px; overflow: hidden; }
+  #fill { height: 100%; width: 0; background: #34a853; }
+  #keys { margin-top: 8px; color: var(--dim); line-height: 1.6; }
+  kbd { font: 11px ui-monospace, monospace; background: #3c3d42; border-radius: 4px; padding: 1px 5px; color: var(--text); }
+  #pip { right: 14px; bottom: 14px; pointer-events: none; overflow: hidden; background: none; backdrop-filter: none; border-radius: 4px; border-color: #f29d38; }
+  #pip span { position: absolute; left: 8px; top: 6px; font-size: 11px; color: #fff; text-shadow: 0 1px 2px #000; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="view"></div>
+<div id="rec" class="card">
+  <div id="head"><span id="dot"></span><span id="state">Connecting…</span><span id="clock"></span></div>
+  <div id="detail"></div>
+  <div id="bar"><div id="fill"></div></div>
+  <div id="keys">
+    <kbd>Space</kbd> start / stop &nbsp;<kbd>D</kbd> save &nbsp;<kbd>Esc</kbd> discard &nbsp;<kbd>H</kbd> home &nbsp;<kbd>N</kbd> new layout<br>
+    <kbd>W</kbd> move camera &nbsp;<kbd>E</kbd> turn camera
+  </div>
+  <div id="device"></div>
+</div>
+<div id="pip" class="card"><span>Camera view</span></div>
+<script type="module">
+// The sim in the room frame, z up, around an orbiting camera. The orange block is the
+// scene camera: a three.js camera and a MuJoCo camera both look down their -z with y up,
+// so the block's pose is the recorded camera pose as it stands.
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { TransformControls } from "three/addons/controls/TransformControls.js";
+
+const $ = (id) => document.getElementById(id);
+
+const view = $("view");
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(window.devicePixelRatio);
+view.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x202124);
+scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+const room = new THREE.Group();
+scene.add(room);
+
+const camera = new THREE.PerspectiveCamera(55, 1, 0.01, 30);
+camera.up.set(0, 0, 1);
+const orbit = new OrbitControls(camera, renderer.domElement);
+orbit.enableDamping = true;
+
+const key = new THREE.DirectionalLight(0xffffff, 2.2);
+const fill = new THREE.DirectionalLight(0xffffff, 0.8);
+room.add(key, key.target, fill, fill.target);
+const shell = new THREE.Group();
+room.add(shell);
+
+let meshes = [], moving = [];
+
+function unpacked(text, type) {
+  const bytes = Uint8Array.from(atob(text), (c) => c.charCodeAt(0));
+  return new type(bytes.buffer);
+}
+
+function place(object, pose, at) {
+  object.position.set(pose[at], pose[at + 1], pose[at + 2]);
+  object.quaternion.set(pose[at + 4], pose[at + 5], pose[at + 6], pose[at + 3]);  // wxyz to xyzw
+}
+
+// Each corner's normal averages the faces round its vertex that meet its own face at under
+// CREASE, so a CAD part keeps its sharp edges.
+const CREASE = Math.cos(THREE.MathUtils.degToRad(40));
+function creased(vertices, faces) {
+  const count = faces.length / 3;
+  const area = new Float32Array(3 * count), unit = new Float32Array(3 * count);
+  const around = Array.from({ length: vertices.length / 3 }, () => []);
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
+  for (let face = 0; face < count; face++) {
+    a.fromArray(vertices, 3 * faces[3 * face]);
+    b.fromArray(vertices, 3 * faces[3 * face + 1]);
+    c.fromArray(vertices, 3 * faces[3 * face + 2]);
+    c.sub(b).cross(a.sub(b));
+    c.toArray(area, 3 * face);
+    c.normalize().toArray(unit, 3 * face);
+    for (let corner = 0; corner < 3; corner++) around[faces[3 * face + corner]].push(face);
+  }
+  const position = new Float32Array(9 * count), normal = new Float32Array(9 * count);
+  for (let face = 0; face < count; face++) {
+    for (let corner = 0; corner < 3; corner++) {
+      const vertex = faces[3 * face + corner], at = 9 * face + 3 * corner;
+      position.set(vertices.subarray(3 * vertex, 3 * vertex + 3), at);
+      a.set(0, 0, 0);
+      for (const other of around[vertex]) {
+        const dot = unit[3 * face] * unit[3 * other] + unit[3 * face + 1] * unit[3 * other + 1]
+          + unit[3 * face + 2] * unit[3 * other + 2];
+        if (dot >= CREASE) a.add(b.fromArray(area, 3 * other));
+      }
+      a.normalize().toArray(normal, at);
+    }
+  }
+  const shape = new THREE.BufferGeometry();
+  shape.setAttribute("position", new THREE.BufferAttribute(position, 3));
+  shape.setAttribute("normal", new THREE.BufferAttribute(normal, 3));
+  return shape;
+}
+
+function buildShell(focus) {
+  shell.clear();
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), new THREE.MeshStandardMaterial({ color: 0x8a8178, roughness: 0.9 }));
+  ground.position.set(focus[0], focus[1], 0);
+  const grid = new THREE.GridHelper(6, 12, 0x6d655d, 0x6d655d);
+  grid.rotation.x = Math.PI / 2;
+  grid.position.set(focus[0], focus[1], 0.001);
+  const wallMaterial = new THREE.MeshStandardMaterial({ color: 0xd9d6cf, roughness: 1.0, side: THREE.DoubleSide });
+  const height = 2.7, half = 3;
+  for (const [dx, dy, turn] of [[-half, 0, Math.PI / 2], [half, 0, Math.PI / 2], [0, -half, 0], [0, half, 0]]) {
+    const wall = new THREE.Mesh(new THREE.PlaneGeometry(2 * half, height), wallMaterial);
+    wall.rotation.set(Math.PI / 2, 0, turn, "ZXY");
+    wall.position.set(focus[0] + dx, focus[1] + dy, height / 2);
+    shell.add(wall);
+  }
+  shell.add(ground, grid);
+}
+
+// The camera block: a body and a lens out along its -z, the view it records, and the
+// frustum it sees as far as FRUSTUM.
+const FRUSTUM = 0.25;
+const block = new THREE.Group();
+const housing = new THREE.MeshStandardMaterial({ color: 0xf29d38, roughness: 0.5 });
+block.add(new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.04, 0.04), housing));
+const lens = new THREE.Mesh(new THREE.CylinderGeometry(0.013, 0.015, 0.02, 20), new THREE.MeshStandardMaterial({ color: 0x222222 }));
+lens.rotation.x = Math.PI / 2;
+lens.position.z = -0.03;
+block.add(lens);
+room.add(block);
+let pov = new THREE.PerspectiveCamera(60, 4 / 3, 0.02, 8);
+let reach = new THREE.PerspectiveCamera(60, 4 / 3, 0.02, FRUSTUM);
+block.add(pov, reach);
+const frustum = new THREE.CameraHelper(reach);
+scene.add(frustum);
+
+const gizmo = new TransformControls(camera, renderer.domElement);
+gizmo.setSize(0.7);
+gizmo.attach(block);
+scene.add(gizmo);
+let dragging = false, recording = false, lastSent = 0;
+gizmo.addEventListener("dragging-changed", (event) => {
+  dragging = event.value;
+  orbit.enabled = !dragging;
+  if (!dragging) sendCamera();
+});
+gizmo.addEventListener("objectChange", () => {
+  if (performance.now() - lastSent > 30) sendCamera();
+});
+function sendCamera() {
+  lastSent = performance.now();
+  const p = block.position, q = block.quaternion;
+  send({ type: "camera", pose: [p.x, p.y, p.z, q.w, q.x, q.y, q.z] });
+}
+
+function build(message) {
+  for (const mesh of meshes) room.remove(mesh);
+  const poses = unpacked(message.poses, Float32Array);
+  meshes = message.geoms.map((geom, row) => {
+    const shape = geom.kind === "box"
+      ? new THREE.BoxGeometry(2 * geom.size[0], 2 * geom.size[1], 2 * geom.size[2])
+      : creased(unpacked(geom.vertices, Float32Array), unpacked(geom.faces, Uint32Array));
+    const [r, g, b] = geom.color;
+    const mesh = new THREE.Mesh(shape, new THREE.MeshStandardMaterial({ color: new THREE.Color(r, g, b), roughness: 0.75 }));
+    place(mesh, poses, 7 * row);
+    room.add(mesh);
+    return mesh;
+  });
+  moving = message.moving;
+  for (const lens of [pov, reach]) { lens.fov = message.fovy; lens.aspect = message.aspect; lens.updateProjectionMatrix(); }
+  frustum.update();
+  place(block, message.camera, 0);
+  const focus = new THREE.Vector3(...message.focus);
+  key.position.set(focus.x - 0.4, focus.y + 0.3, focus.z + 1.6);
+  key.target.position.copy(focus);
+  fill.position.set(focus.x - 1.0, focus.y + 0.8, focus.z + 0.8);
+  fill.target.position.copy(focus);
+  orbit.target.copy(focus);
+  camera.position.set(focus.x - 1.2, focus.y - 0.9, focus.z + 0.8);
+  buildShell(message.focus);
+  resize();
+}
+
+let shown = "";
+function show(status) {
+  const text = JSON.stringify(status);
+  if (text === shown) return;
+  shown = text;
+  $("state").textContent = status.headline;
+  $("rec").style.background = status.color;
+  $("dot").classList.toggle("on", status.recording);
+  $("clock").textContent = status.recording || status.seconds > 0 ? `${status.seconds.toFixed(1)} / ${status.longest} s` : "";
+  $("detail").textContent = status.detail;
+  $("fill").style.width = `${100 * status.progress}%`;
+  $("device").textContent = status.device;
+  if (status.recording !== recording) {
+    recording = status.recording;
+    if (recording) gizmo.detach(); else gizmo.attach(block);
+    housing.color.set(recording ? 0xff3b30 : 0xf29d38);
+  }
+}
+
+// The socket reconnects every second, so a restarted server picks up the open tab.
+let socket;
+const send = (message) => { if (socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify(message)); };
+function connect() {
+  socket = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/`);
+  socket.onopen = () => { $("state").textContent = "Loading the scene…"; };
+  socket.onclose = () => {
+    show({ headline: "Disconnected", color: "rgba(30, 30, 30, 0.8)", recording: false, seconds: 0, detail: "Waiting for the server…", progress: 0, device: "" });
+    setTimeout(connect, 1000);
+  };
+  socket.onmessage = (event) => {
+    const message = JSON.parse(event.data);
+    if (message.type === "scene") {
+      build(message);
+    } else if (message.type === "frame") {
+      const poses = unpacked(message.poses, Float32Array);
+      moving.forEach((row, at) => place(meshes[row], poses, 7 * at));
+      if (!dragging) place(block, message.camera, 0);
+      show(message.status);
+    }
+  };
+}
+connect();
+
+const KEYS = { " ": "toggle", d: "save", D: "save", Backspace: "drop", Escape: "drop", h: "home", H: "home", n: "layout", N: "layout" };
+window.addEventListener("keydown", (event) => {
+  if (event.repeat) return;
+  if (event.key in KEYS) {
+    event.preventDefault();
+    send({ type: "command", name: KEYS[event.key] });
+  } else if (event.key === "w" || event.key === "W") {
+    gizmo.setMode("translate");
+  } else if (event.key === "e" || event.key === "E") {
+    gizmo.setMode("rotate");
+  }
+});
+
+// The camera view sits in the bottom right corner at the recorded frame's aspect.
+let inset = { width: 0, height: 0 };
+function resize() {
+  const { clientWidth: width, clientHeight: height } = view;
+  if (!width || !height) return;
+  renderer.setSize(width, height);
+  camera.aspect = width / height;
+  camera.updateProjectionMatrix();
+  const across = Math.round(Math.min(360, width * 0.3));
+  inset = { width: across, height: Math.round(across / pov.aspect) };
+  Object.assign($("pip").style, { width: `${inset.width}px`, height: `${inset.height}px` });
+}
+new ResizeObserver(resize).observe(view);
+
+renderer.setAnimationLoop(() => {
+  orbit.update();
+  const { clientWidth: width, clientHeight: height } = view;
+  renderer.setScissorTest(false);
+  renderer.setViewport(0, 0, width, height);
+  renderer.render(scene, camera);
+  if (!inset.width) return;
+  // 14 px in from the corner, the card's margin; the viewport counts from the bottom left.
+  const left = width - inset.width - 15, bottom = 15;
+  const hidden = [block, frustum, gizmo];
+  const was = hidden.map((object) => object.visible);
+  for (const object of hidden) object.visible = false;
+  renderer.setScissorTest(true);
+  renderer.setScissor(left, bottom, inset.width, inset.height);
+  renderer.setViewport(left, bottom, inset.width, inset.height);
+  renderer.render(scene, pov);
+  hidden.forEach((object, at) => { object.visible = was[at]; });
+});
+</script>
+</body>
+</html>

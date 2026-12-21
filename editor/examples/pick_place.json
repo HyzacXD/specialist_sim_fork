@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "module": "pick_place_editor",
+  "class_name": "PickPlaceEditor",
+  "doc": "Carry a cube onto a tape target on the desk's middle.",
+  "dwell": 0.5,
+  "focus": [0.0, 0.0, 0.0],
+  "lighting": null,
+  "hands": {"home_across": 0.16, "home_over_desk": 0.18, "jitter": 0.02, "tilt": 0.1745},
+  "fixtures": [
+    {"name": "tape", "shape": "box", "pos": [0.0, 0.0, 0.0002], "yaw": 0.0,
+     "size": [0.013, 0.013, 0.0002], "rgba": [0.15, 0.32, 0.70, 1.0], "collide": false}
+  ],
+  "objects": [
+    {"name": "cube", "shape": "box", "size": [0.015, 0.015, 0.015],
+     "rgba": [0.75, 0.12, 0.10, 1.0], "mass": 0.012, "friction": null,
+     "spawn": {"center": [0.0, 0.0], "extent": [0.32, 0.24], "yaw": true, "clear": 0.01}}
+  ],
+  "goals": [{"object": "cube", "target": "tape", "margin": 0.010, "released": true}],
+  "fail": {"fallen": true, "touch": {}}
+}

@@ -1,0 +1,100 @@
+[overall-moe w1/2] skip claimed moe_v7_unfrozen_fixed_0_19
+[overall-moe w1/2] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv7_final_unfrozen/checkpoints/last
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/student/.cache/warp/1.17.0
+Module specialist_sim.camera.kernels 6ff31b2 load on device 'cuda:0' took 1.04 ms  (cached)
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 5344 success 1 progress 1.00 sim 19.0s wall 19.1s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 11077 success 1 progress 1.00 sim 16.2s wall 15.4s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 15066 success 1 progress 1.00 sim 16.6s wall 16.2s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 26906 success 1 progress 1.00 sim 16.6s wall 16.0s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 27258 success 1 progress 1.00 sim 15.6s wall 15.4s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 37777 success 1 progress 1.00 sim 15.9s wall 15.4s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 39266 success 1 progress 1.00 sim 16.1s wall 15.0s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 42594 success 0 progress 0.00 sim 12.6s wall 12.3s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 45762 success 1 progress 1.00 sim 16.6s wall 15.9s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 48857 success 1 progress 1.00 sim 16.1s wall 15.3s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 52669 success 1 progress 1.00 sim 15.0s wall 13.9s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 59246 success 1 progress 1.00 sim 15.9s wall 14.8s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 66264 success 0 progress 0.00 sim 45.0s wall 44.0s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 80317 success 0 progress 0.00 sim 45.0s wall 62.9s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 85887 success 1 progress 1.00 sim 24.3s wall 34.9s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 85927 success 1 progress 1.00 sim 14.9s wall 23.6s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 91198 success 1 progress 1.00 sim 16.0s wall 22.6s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 92729 success 1 progress 1.00 sim 16.8s wall 23.4s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 93070 success 0 progress 0.00 sim 19.0s wall 26.8s
+[overall-moe w1/2] moe_v7_unfrozen_random20 seed 94870 success 0 progress 0.00 sim 36.7s wall 53.2s
+[overall-moe w1/2] DONE moe_v7_unfrozen_random20
+[overall-moe w1/2] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv8_final/checkpoints/last
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 0 success 1 progress 1.00 sim 16.1s wall 22.3s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 1 success 1 progress 1.00 sim 14.6s wall 21.6s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 2 success 0 progress 0.50 sim 45.0s wall 60.4s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 3 success 1 progress 1.00 sim 15.4s wall 22.3s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 4 success 1 progress 1.00 sim 16.3s wall 22.6s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 5 success 1 progress 1.00 sim 17.3s wall 24.6s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 6 success 1 progress 1.00 sim 17.0s wall 23.2s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 7 success 1 progress 1.00 sim 17.4s wall 24.4s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 8 success 0 progress 0.00 sim 7.4s wall 11.2s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 9 success 0 progress 0.00 sim 45.0s wall 61.8s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 10 success 1 progress 1.00 sim 15.4s wall 21.9s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 11 success 0 progress 0.00 sim 45.0s wall 72.5s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 12 success 1 progress 1.00 sim 17.7s wall 26.1s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 13 success 1 progress 1.00 sim 15.5s wall 22.6s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 14 success 1 progress 1.00 sim 15.2s wall 22.4s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 15 success 1 progress 1.00 sim 20.9s wall 30.6s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 16 success 1 progress 1.00 sim 15.2s wall 22.7s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 17 success 1 progress 1.00 sim 17.5s wall 25.8s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 18 success 1 progress 1.00 sim 17.9s wall 26.5s
+[overall-moe w1/2] moe_v8_fixed_0_19 seed 19 success 1 progress 1.00 sim 15.7s wall 23.3s
+[overall-moe w1/2] DONE moe_v8_fixed_0_19
+[overall-moe w1/2] skip claimed moe_v8_random20
+[overall-moe w1/2] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv9_final/checkpoints/last
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 0 success 1 progress 1.00 sim 14.8s wall 22.0s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 1 success 1 progress 1.00 sim 19.9s wall 28.8s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 2 success 1 progress 1.00 sim 24.3s wall 34.1s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 3 success 1 progress 1.00 sim 17.3s wall 25.9s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 4 success 1 progress 1.00 sim 18.4s wall 26.9s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 5 success 0 progress 0.00 sim 7.0s wall 11.1s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 6 success 1 progress 1.00 sim 18.6s wall 27.7s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 7 success 0 progress 0.00 sim 45.0s wall 53.1s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 8 success 0 progress 0.00 sim 45.0s wall 43.9s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.7s wall 21.4s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 10 success 0 progress 0.50 sim 45.0s wall 64.0s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 11 success 0 progress 0.00 sim 45.0s wall 66.2s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 12 success 1 progress 1.00 sim 15.9s wall 23.6s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 13 success 0 progress 0.00 sim 10.4s wall 16.0s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 14 success 1 progress 1.00 sim 27.2s wall 39.5s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 15 success 1 progress 1.00 sim 18.0s wall 26.0s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 16 success 1 progress 1.00 sim 14.8s wall 22.8s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 17 success 0 progress 0.50 sim 45.0s wall 64.6s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 18 success 1 progress 1.00 sim 27.7s wall 40.5s
+[overall-moe w1/2] moe_v9_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.6s wall 22.2s
+[overall-moe w1/2] DONE moe_v9_fixed_0_19
+[overall-moe w1/2] skip claimed moe_v9_random20
+[overall-moe w1/2] loading /home/student/specialist_sim_fork/top1_moe_act/runs/twohandedsortv9_final_long/checkpoints/last
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 1 success 1 progress 1.00 sim 18.1s wall 26.9s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 2 success 0 progress 0.50 sim 45.0s wall 62.5s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 3 success 1 progress 1.00 sim 16.3s wall 24.5s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 4 success 1 progress 1.00 sim 16.7s wall 24.5s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 5 success 0 progress 0.50 sim 45.0s wall 65.4s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 6 success 0 progress 0.50 sim 18.9s wall 27.6s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 7 success 1 progress 1.00 sim 15.4s wall 22.3s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 8 success 1 progress 1.00 sim 27.0s wall 29.9s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 9 success 1 progress 1.00 sim 14.4s wall 21.9s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 10 success 1 progress 1.00 sim 17.2s wall 25.2s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 11 success 1 progress 1.00 sim 16.1s wall 25.0s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 12 success 1 progress 1.00 sim 15.5s wall 22.9s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 13 success 1 progress 1.00 sim 16.9s wall 24.3s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 14 success 1 progress 1.00 sim 15.1s wall 22.5s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 15 success 1 progress 1.00 sim 19.0s wall 27.7s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 16 success 0 progress 0.00 sim 45.0s wall 64.3s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 17 success 0 progress 0.00 sim 12.5s wall 20.6s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 18 success 1 progress 1.00 sim 15.3s wall 22.8s
+[overall-moe w1/2] moe_v9_long_fixed_0_19 seed 19 success 1 progress 1.00 sim 14.4s wall 21.6s
+[overall-moe w1/2] DONE moe_v9_long_fixed_0_19
+[overall-moe w1/2] skip claimed moe_v9_long_random20
+[overall-moe w1/2] all claimed/available tasks finished

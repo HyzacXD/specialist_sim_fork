@@ -1,0 +1,54 @@
+digraph MoE_v2_detailed {
+  rankdir=TB;
+  bgcolor="white";
+  splines=ortho;
+  nodesep=0.55;
+  ranksep=0.65;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, margin="0.12,0.08"];
+
+  title [label="MoE v2  (temporal GRU router)  -  detailed", shape=plaintext, fontsize=20, fontname="Helvetica-Bold", style=""];
+  subtitle [label="top1_moe_act/modelv2/  -  twohandedsortv10_v2 checkpoint", shape=plaintext, fontsize=11, fontcolor="#555555", style=""];
+
+  in_cam [label="2 wrist cameras\nleft + right, 364 x 364 each", fillcolor="#dbeafe", color="#2563eb"];
+  in_state [label="observation.state  (16-dim)\n2 hands x (xyz, quat, gripper opening)", fillcolor="#dbeafe", color="#2563eb"];
+  in_gt [label="TRAIN ONLY: action chunk (100 x 16)\n+ expert_id label (0 / 1 / 2)", fillcolor="#f1f5f9", color="#64748b", style="rounded,filled,dashed"];
+
+  backbone [label="DINOv2 ViT-S/14 with registers (shared, frozen)\ndrop CLS + 4 registers -> 26x26 patches per camera\n1x1 conv 384->512  +  2D sine pos  +  camera embedding\n= 1352 visual tokens x 512", fillcolor="#dcfce7", color="#16a34a"];
+
+  cvae [label="CVAE encoder (train only, 4 layers)\n[cls, state, actions] -> mu / logvar -> z (32-dim)\nz = 0 at eval", fillcolor="#f1f5f9", color="#64748b", style="rounded,filled,dashed"];
+
+  shared [label="Shared TransformerEncoder (4 layers, d=512, 8 heads, FFN 2048, pre-LN)\nsequence: [3 router tokens, z, state, cam0 patches, cam1 patches]  = 1357 tokens", fillcolor="#ede9fe", color="#7c3aed"];
+
+  split [label="Split encoder output\nh_router  = first 3 tokens (3 x 512)        enc_memory = remaining 1354 tokens", fillcolor="#ede9fe", color="#7c3aed"];
+
+  summary [label="Router summary per frame (2048-dim)\nflatten(h_router) 1536  +  pre-encoder state token 512", fillcolor="#ffedd5", color="#ea580c"];
+
+  router [label="v2 ROUTER: temporal GRU (history matters)\nLinear 2048->256 -> 2-layer GRU (hidden 256, state carried across frames)\n-> Linear 256->128 + GELU -> Linear 128->3 logits\nfp32 recurrent math", fillcolor="#ffedd5", color="#ea580c", penwidth=2.5];
+
+  train_note [label="Training differs: contiguous windows (32 frames x 2 per step),\nfirst 8 frames per window excluded from router loss (burn-in).\nAt eval the runner feeds 1 frame per env per call and keeps the GRU state.", shape=plaintext, fontsize=10, fontcolor="#9a3412", style=""];
+
+  dispatch [label="Hard Top-1 dispatch\ntrain: ground-truth expert_id (teacher forcing)\neval: argmax of router logits", shape=diamond, fillcolor="#fee2e2", color="#dc2626", style="filled"];
+
+  experts [label="3 ExpertDecoders in parallel (only ONE runs per sample)\n0 pickup  |  1 sort_uncrossed  |  2 sort_crossed\n4-layer TransformerDecoder each, own learned queries (100 x 512)\ncross-attends to enc_memory", fillcolor="#ccfbf1", color="#0d9488"];
+
+  head [label="Shared action head: Linear 512 -> 16", fillcolor="#ccfbf1", color="#0d9488"];
+
+  out [label="Action chunk (100 x 16)  ->  execute first 20 steps, then replan\non expert switch: flush queued actions  (runner debounce applies)", fillcolor="#fef9c3", color="#ca8a04"];
+
+  title -> subtitle [style=invis];
+  subtitle -> in_cam [style=invis];
+  in_cam -> backbone;
+  in_state -> shared;
+  backbone -> shared;
+  in_gt -> cvae [style=dashed, color="#64748b"];
+  cvae -> shared [style=dashed, color="#64748b", label=" z token "];
+  shared -> split;
+  split -> summary [label=" h_router "];
+  in_state -> summary [style=dotted, color="#ea580c", label=" state token (pre-encoder skip) "];
+  summary -> router;
+  router -> dispatch;
+  router -> train_note [style=invis];
+  dispatch -> experts [label=" route_idx "];
+  split -> experts [label=" enc_memory (cross-attention) ", color="#7c3aed"];
+  experts -> head -> out;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task editor</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="toolbar">
+    <strong class="brand">Task editor</strong>
+    <button id="btnNew">New</button>
+    <select id="openSel" title="Open a spec from the repo"><option value="">Open...</option></select>
+    <button id="btnImport">Import</button>
+    <button id="btnExport">Export</button>
+    <button id="btnSave" class="primary">Save to repo</button>
+    <span class="sep"></span>
+    <button id="btnUndo" title="Ctrl+Z">Undo</button>
+    <button id="btnRedo" title="Ctrl+Y">Redo</button>
+    <label class="chk"><input type="checkbox" id="snap" checked> snap 1 cm</label>
+    <span class="sep"></span>
+    <button id="btnCheck">Check</button>
+    <span id="status" class="muted"></span>
+    <input type="file" id="fileIn" accept=".json,application/json" hidden>
+  </header>
+  <aside id="left">
+    <section id="tree"></section>
+    <section id="settings"></section>
+  </aside>
+  <main id="viewport">
+    <div id="vpTools"><button id="vTop">Top</button><button id="vIso">Iso</button></div>
+    <div id="vpHint" class="muted">left-drag orbit, right-drag pan, wheel zoom, click to select</div>
+  </main>
+  <aside id="right"><div id="inspector"></div></aside>
+  <footer id="drawer">
+    <nav id="tabs">
+      <button data-tab="code" class="active">Generated Python</button>
+      <button data-tab="check">Check</button>
+      <button data-tab="errors">Errors <span id="errBadge" class="badge" hidden>0</span></button>
+      <span class="grow"></span>
+      <button id="drawerToggle" title="Collapse">_</button>
+    </nav>
+    <div id="panes">
+      <pre id="pane-code" class="pane active"><code></code></pre>
+      <div id="pane-check" class="pane"><div class="muted">Press Check to run the task in the simulator.</div></div>
+      <div id="pane-errors" class="pane"></div>
+    </div>
+  </footer>
+</div>
+<dialog id="dlg"><div id="dlgBody"></div><div class="dlgBtns"><button id="dlgCopy">Copy</button><button id="dlgClose">Close</button></div></dialog>
+<div id="toasts"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

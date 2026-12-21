@@ -1,0 +1,81 @@
+route-balance counts [973210, 251337, 254062]
+route-balance weights (0.34471932676350825, 1.334798680653918, 1.3204819925825737) (pickup, left bin, right bin)
+grasp-window switches: 4970 over 497 eps
+sortpile_rightov_v2  497 train / 56 val episodes  1327690 frames  cameras observation.images.right, observation.images.overview  image (364, 364)  1357 encoder tokens
+99.50M weights, 77.44M trainable  device cuda  bf16 True
+train   35100  total 0.1435  l1 0.1370  kl 0.0001  route_ce 0.0119  route_acc 0.9957
+train   35200  total 0.1611  l1 0.1547  kl 0.0000  route_ce 0.0125  route_acc 0.9957
+train   35300  total 0.1613  l1 0.1554  kl 0.0000  route_ce 0.0117  route_acc 0.9960
+train   35400  total 0.1591  l1 0.1548  kl 0.0000  route_ce 0.0084  route_acc 0.9969
+train   35500  total 0.1532  l1 0.1481  kl 0.0000  route_ce 0.0099  route_acc 0.9954
+train   35600  total 0.1440  l1 0.1394  kl 0.0000  route_ce 0.0088  route_acc 0.9963
+train   35700  total 0.1550  l1 0.1515  kl 0.0000  route_ce 0.0068  route_acc 0.9975
+train   35800  total 0.1490  l1 0.1463  kl 0.0000  route_ce 0.0052  route_acc 0.9978
+train   35900  total 0.1548  l1 0.1514  kl 0.0000  route_ce 0.0064  route_acc 0.9973
+train   36000  total 0.1496  l1 0.1458  kl 0.0000  route_ce 0.0073  route_acc 0.9967
+val   36000  total 0.2625  l1 0.1769  route_ce 0.1712  route_acc 0.9800  l1_pickup 0.193  l1_sort_to_left_bin 0.355  l1_sort_to_right_bin 0.140  route_acc_pickup 0.980  route_acc_sort_to_left_bin 0.998  route_acc_sort_to_right_bin 0.966
+route gate  not yet: pickup 98.0%, sort_to_right_bin 96.6%
+saved top1_moe_act/modelv3/runs/r4gw_graspwin/checkpoints/036000
+train   36100  total 0.1538  l1 0.1511  kl 0.0000  route_ce 0.0053  route_acc 0.9981
+train   36200  total 0.1451  l1 0.1409  kl 0.0000  route_ce 0.0082  route_acc 0.9967
+train   36300  total 0.1524  l1 0.1482  kl 0.0000  route_ce 0.0081  route_acc 0.9971
+train   36400  total 0.1466  l1 0.1420  kl 0.0000  route_ce 0.0089  route_acc 0.9964
+train   36500  total 0.1517  l1 0.1481  kl 0.0000  route_ce 0.0070  route_acc 0.9971
+train   36600  total 0.1581  l1 0.1556  kl 0.0000  route_ce 0.0047  route_acc 0.9979
+train   36700  total 0.1501  l1 0.1462  kl 0.0000  route_ce 0.0077  route_acc 0.9957
+train   36800  total 0.1548  l1 0.1515  kl 0.0000  route_ce 0.0064  route_acc 0.9975
+train   36900  total 0.1435  l1 0.1405  kl 0.0000  route_ce 0.0058  route_acc 0.9975
+train   37000  total 0.1470  l1 0.1443  kl 0.0000  route_ce 0.0053  route_acc 0.9980
+val   37000  total 0.2553  l1 0.1705  route_ce 0.1695  route_acc 0.9798  l1_pickup 0.187  l1_sort_to_left_bin 0.356  l1_sort_to_right_bin 0.133  route_acc_pickup 0.979  route_acc_sort_to_left_bin 0.998  route_acc_sort_to_right_bin 0.968
+route gate  not yet: pickup 97.9%, sort_to_right_bin 96.8%
+train   37100  total 0.1453  l1 0.1424  kl 0.0000  route_ce 0.0055  route_acc 0.9982
+train   37200  total 0.1401  l1 0.1378  kl 0.0000  route_ce 0.0043  route_acc 0.9986
+train   37300  total 0.1402  l1 0.1371  kl 0.0000  route_ce 0.0059  route_acc 0.9970
+train   37400  total 0.1379  l1 0.1345  kl 0.0000  route_ce 0.0061  route_acc 0.9975
+train   37500  total 0.1409  l1 0.1382  kl 0.0000  route_ce 0.0052  route_acc 0.9982
+train   37600  total 0.1540  l1 0.1513  kl 0.0000  route_ce 0.0052  route_acc 0.9977
+train   37700  total 0.1450  l1 0.1420  kl 0.0000  route_ce 0.0059  route_acc 0.9978
+train   37800  total 0.1391  l1 0.1364  kl 0.0000  route_ce 0.0052  route_acc 0.9982
+train   37900  total 0.1463  l1 0.1431  kl 0.0000  route_ce 0.0061  route_acc 0.9974
+train   38000  total 0.1416  l1 0.1391  kl 0.0000  route_ce 0.0049  route_acc 0.9983
+val   38000  total 0.2537  l1 0.1678  route_ce 0.1719  route_acc 0.9803  l1_pickup 0.184  l1_sort_to_left_bin 0.353  l1_sort_to_right_bin 0.128  route_acc_pickup 0.981  route_acc_sort_to_left_bin 0.998  route_acc_sort_to_right_bin 0.965
+route gate  not yet: sort_to_right_bin 96.5%
+saved top1_moe_act/modelv3/runs/r4gw_graspwin/checkpoints/038000
+train   38100  total 0.1410  l1 0.1377  kl 0.0000  route_ce 0.0064  route_acc 0.9973
+train   38200  total 0.1678  l1 0.1631  kl 0.0000  route_ce 0.0093  route_acc 0.9964
+train   38300  total 0.1361  l1 0.1336  kl 0.0000  route_ce 0.0049  route_acc 0.9978
+train   38400  total 0.1304  l1 0.1282  kl 0.0000  route_ce 0.0042  route_acc 0.9985
+train   38500  total 0.1395  l1 0.1371  kl 0.0000  route_ce 0.0046  route_acc 0.9979
+train   38600  total 0.1392  l1 0.1373  kl 0.0000  route_ce 0.0036  route_acc 0.9985
+train   38700  total 0.1412  l1 0.1393  kl 0.0000  route_ce 0.0037  route_acc 0.9987
+train   38800  total 0.1563  l1 0.1537  kl 0.0000  route_ce 0.0052  route_acc 0.9978
+train   38900  total 0.1313  l1 0.1293  kl 0.0000  route_ce 0.0038  route_acc 0.9981
+train   39000  total 0.1340  l1 0.1319  kl 0.0000  route_ce 0.0040  route_acc 0.9984
+val   39000  total 0.2511  l1 0.1656  route_ce 0.1710  route_acc 0.9800  l1_pickup 0.181  l1_sort_to_left_bin 0.355  l1_sort_to_right_bin 0.128  route_acc_pickup 0.979  route_acc_sort_to_left_bin 0.998  route_acc_sort_to_right_bin 0.968
+route gate  not yet: pickup 97.9%, sort_to_right_bin 96.8%
+train   39100  total 0.1440  l1 0.1418  kl 0.0000  route_ce 0.0044  route_acc 0.9982
+train   39200  total 0.1357  l1 0.1338  kl 0.0000  route_ce 0.0037  route_acc 0.9984
+train   39300  total 0.1360  l1 0.1337  kl 0.0000  route_ce 0.0045  route_acc 0.9981
+train   39400  total 0.1514  l1 0.1497  kl 0.0000  route_ce 0.0033  route_acc 0.9983
+train   39500  total 0.1286  l1 0.1268  kl 0.0000  route_ce 0.0036  route_acc 0.9985
+train   39600  total 0.1474  l1 0.1456  kl 0.0000  route_ce 0.0036  route_acc 0.9987
+train   39700  total 0.1315  l1 0.1297  kl 0.0000  route_ce 0.0036  route_acc 0.9987
+train   39800  total 0.1494  l1 0.1477  kl 0.0000  route_ce 0.0034  route_acc 0.9989
+train   39900  total 0.1306  l1 0.1284  kl 0.0000  route_ce 0.0043  route_acc 0.9980
+train   40000  total 0.1392  l1 0.1377  kl 0.0000  route_ce 0.0030  route_acc 0.9988
+val   40000  total 0.2509  l1 0.1648  route_ce 0.1723  route_acc 0.9805  l1_pickup 0.181  l1_sort_to_left_bin 0.352  l1_sort_to_right_bin 0.128  route_acc_pickup 0.980  route_acc_sort_to_left_bin 0.998  route_acc_sort_to_right_bin 0.968
+route gate  not yet: sort_to_right_bin 96.8%
+saved top1_moe_act/modelv3/runs/r4gw_graspwin/checkpoints/040000
+train   40100  total 0.1432  l1 0.1409  kl 0.0000  route_ce 0.0046  route_acc 0.9982
+train   40200  total 0.1391  l1 0.1374  kl 0.0000  route_ce 0.0032  route_acc 0.9986
+train   40300  total 0.1295  l1 0.1275  kl 0.0000  route_ce 0.0038  route_acc 0.9987
+train   40400  total 0.1378  l1 0.1361  kl 0.0000  route_ce 0.0032  route_acc 0.9989
+train   40500  total 0.1594  l1 0.1576  kl 0.0000  route_ce 0.0034  route_acc 0.9983
+train   40600  total 0.1385  l1 0.1370  kl 0.0000  route_ce 0.0030  route_acc 0.9988
+train   40700  total 0.1312  l1 0.1291  kl 0.0000  route_ce 0.0040  route_acc 0.9983
+train   40800  total 0.1452  l1 0.1436  kl 0.0000  route_ce 0.0030  route_acc 0.9991
+train   40900  total 0.1440  l1 0.1424  kl 0.0000  route_ce 0.0030  route_acc 0.9987
+train   41000  total 0.1343  l1 0.1320  kl 0.0000  route_ce 0.0044  route_acc 0.9986
+val   41000  total 0.2510  l1 0.1647  route_ce 0.1725  route_acc 0.9805  l1_pickup 0.181  l1_sort_to_left_bin 0.355  l1_sort_to_right_bin 0.128  route_acc_pickup 0.980  route_acc_sort_to_left_bin 0.998  route_acc_sort_to_right_bin 0.968
+route gate  not yet: sort_to_right_bin 96.8%
+saved top1_moe_act/modelv3/runs/r4gw_graspwin/checkpoints/041000

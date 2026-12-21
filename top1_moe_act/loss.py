@@ -1,0 +1,80 @@
+"""``L1 + kl_weight * KL + route_weight * CE``, and what training logs.
+
+The L1 is the mean over the action steps that are not padding past an
+episode's end. The KL is ACT's, summed over the latent and averaged over the
+batch. The cross-entropy supervises the router against ``observation.expert_id``.
+"""
+
+import torch
+from torch import Tensor
+from torch.nn import functional as F
+
+from top1_moe_act.config import Top1MoEACTConfig
+from top1_moe_act.model import ACTION_PAD, Output
+
+
+def l1(predicted: Tensor, target: Tensor, pad: Tensor | None) -> Tensor:
+  """Mean absolute error over the steps ``pad`` does not mark."""
+  error = (predicted.float() - target.float()).abs()
+  if pad is None:
+    return error.mean()
+  keep = (~pad).unsqueeze(-1).to(error.dtype)
+  return (error * keep).sum() / (keep.sum() * error.shape[-1]).clamp_min(1.0)
+
+
+def kl(mu: Tensor, log_var: Tensor) -> Tensor:
+  return (-0.5 * (1 + log_var - mu.pow(2) - log_var.exp())).sum(-1).mean()
+
+
+def route_metrics(logits: Tensor, expert: Tensor, names: tuple[str, ...]) -> dict[str, float]:
+  """Overall and per-class route accuracy, and how many samples of each class."""
+  guess = logits.argmax(dim=-1)
+  metrics = {"metrics/route_acc": float((guess == expert).float().mean())}
+  for index, name in enumerate(names):
+    mask = expert == index
+    count = int(mask.sum())
+    metrics[f"count/{name}"] = float(count)
+    if count:
+      metrics[f"metrics/route_acc_{name}"] = float((guess[mask] == index).float().mean())
+  return metrics
+
+
+def compute(
+  out: Output,
+  batch: dict[str, Tensor],
+  normalized_target: Tensor,
+  expert: Tensor | None,
+  cfg: Top1MoEACTConfig,
+) -> tuple[Tensor, dict[str, float]]:
+  """The total loss and its parts. ``normalized_target`` is ``batch["action"]`` normalized."""
+  action_l1 = l1(out.actions, normalized_target, batch.get(ACTION_PAD))
+  total = action_l1
+  metrics = {"loss/l1": float(action_l1.detach())}
+  if out.mu is not None and out.log_var is not None:
+    kl_loss = kl(out.mu, out.log_var)
+    total = total + cfg.kl_weight * kl_loss
+    metrics["loss/kl"] = float(kl_loss.detach())
+  if expert is not None:
+    expert = expert.reshape(-1).long()
+    ce = F.cross_entropy(out.route_logits.float(), expert)
+    total = total + cfg.route_weight * ce
+    metrics["loss/route_ce"] = float(ce.detach())
+    metrics |= route_metrics(out.route_logits.detach(), expert, cfg.expert_names)
+  metrics["loss/total"] = float(total.detach())
+  return total, metrics
+
+
+def per_expert_l1(
+  out: Output, normalized_target: Tensor, pad: Tensor | None, names: tuple[str, ...]
+) -> dict[str, float]:
+  """The L1 of the samples each expert decoded."""
+  metrics = {}
+  for index, name in enumerate(names):
+    mask = out.route_idx == index
+    if not bool(mask.any()):
+      continue
+    with torch.no_grad():
+      metrics[f"loss/l1_{name}"] = float(
+        l1(out.actions[mask], normalized_target[mask], None if pad is None else pad[mask])
+      )
+  return metrics

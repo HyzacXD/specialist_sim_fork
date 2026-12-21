@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "module": "sort_desk",
+  "class_name": "SortDesk",
+  "doc": "Put the red brick in the red bin and the blue brick in the blue bin.",
+  "dwell": 0.5,
+  "focus": [-0.08, 0.0, 0.0],
+  "lighting": null,
+  "embodiment": "ur5",
+  "hands": {"home_across": 0.16, "home_over_desk": 0.18, "jitter": 0.02, "tilt": 0.1745},
+  "fixtures": [
+    {"name": "tray", "part": "tray", "shape": "box", "pos": [-0.08, 0.0, 0.0], "yaw": 0.0,
+     "size": [0.145, 0.185, 0.0075], "rgba": [0.24, 0.24, 0.25, 1.0], "collide": true},
+    {"name": "red_bin", "part": "bin", "color": "red", "scale": 1.0, "shape": "box",
+     "pos": [0.23105, -0.0565, 0.0], "yaw": 3.141592653589793,
+     "size": [0.06895, 0.05235, 0.0381], "rgba": [0.74, 0.16, 0.17, 1.0], "collide": true},
+    {"name": "blue_bin", "part": "bin", "color": "blue", "scale": 1.0, "shape": "box",
+     "pos": [0.23105, 0.0565, 0.0], "yaw": 3.141592653589793,
+     "size": [0.06895, 0.05235, 0.0381], "rgba": [0.06, 0.19, 0.75, 1.0], "collide": true}
+  ],
+  "objects": [
+    {"name": "red_brick", "part": "brick", "color": "red", "scale": 1.0, "shape": "box",
+     "size": [0.015875, 0.0079375, 0.0056875], "rgba": [0.74, 0.11, 0.09, 1.0],
+     "mass": 0.0023, "friction": [0.8, 0.005, 0.0001],
+     "spawn": {"center": [-0.08, -0.04], "extent": [0.16, 0.18], "yaw": true, "clear": 0.004}},
+    {"name": "blue_brick", "part": "brick", "color": "blue", "scale": 1.0, "shape": "box",
+     "size": [0.015875, 0.0079375, 0.0056875], "rgba": [0.03, 0.33, 0.75, 1.0],
+     "mass": 0.0023, "friction": [0.8, 0.005, 0.0001],
+     "spawn": {"center": [-0.08, 0.04], "extent": [0.16, 0.18], "yaw": true, "clear": 0.004}}
+  ],
+  "goals": [
+    {"object": "red_brick", "target": "red_bin", "margin": 0.01, "released": true},
+    {"object": "blue_brick", "target": "blue_bin", "margin": 0.01, "released": true}
+  ],
+  "fail": {"fallen": true, "touch": {}}
+}

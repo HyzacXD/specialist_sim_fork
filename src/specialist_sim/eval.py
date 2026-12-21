@@ -1,4 +1,14 @@
-"""Policy evaluation: one episode protocol, one outcome, any policy, any env."""
+"""Policy evaluation: one episode protocol, one outcome, any policy, any env.
+
+  PYTHONPATH=src .venv-lerobot/bin/python -m specialist_sim.scripts.eval \\
+    kavin734/redblocksim_act_20261202_104519 --task sort --episodes 10 --time-limit 60
+"""
+
+# Watch a policy in the browser. --task is sort, sort-lego, sort-lego2,
+# sort_to_random, or pick-place. --floating flies the gripper with no arm.
+#   PYTHONPATH=src .venv-lerobot/bin/python -m specialist_sim.scripts.eval \
+#     kavin734/redblocksim_act_20261202_104519 \
+#     --task sort --view --episodes 3 --time-limit 30
 
 import hashlib
 import inspect

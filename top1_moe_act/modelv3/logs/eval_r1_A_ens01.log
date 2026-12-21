@@ -1,0 +1,36 @@
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+     "cuda:1"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   CUDA peer access:
+     Not supported
+   Kernel cache:
+     /home/student/.cache/warp/1.17.0
+sort_pile on floating  hands right  cameras right, overview  temporal ensemble 0.1  switch after 5  flush True  GRU router
+Module specialist_sim.camera.kernels 6ff31b2 load on device 'cuda:0' took 0.68 ms  (cached)
+seed    0  success 0  progress 0.10  time 180.0s  experts 0>2>0>2>1>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 42  flushes 21  oracle agreement 0.98
+seed    1  success 0  progress 0.00  time 27.8s  experts 0>2>0>2  flips 3  flushes 3  oracle agreement 0.95
+seed    2  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>0>2>0  flips 12  flushes 6  oracle agreement 0.99
+seed    3  success 0  progress 0.10  time 38.0s  experts 0>2>0>2>1>0>2>0>2>1>0>2  flips 14  flushes 11  oracle agreement 0.83
+seed    4  success 0  progress 0.00  time 11.6s  experts 0>2>0>2  flips 4  flushes 3  oracle agreement 0.75
+seed    5  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>1>0>1>0>2>0>2>0>2>0>2>0>2>0  flips 33  flushes 17  oracle agreement 0.97
+seed    6  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 42  flushes 42  oracle agreement 0.97
+seed    7  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 42  flushes 32  oracle agreement 0.98
+seed    8  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>0>2>0>2>0>2>0>2>0  flips 30  flushes 12  oracle agreement 0.99
+seed    9  success 0  progress 0.10  time 180.0s  experts 0>2>0>2>0>1>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 38  flushes 28  oracle agreement 0.97
+seed   10  success 0  progress 0.00  time 18.9s  experts 0>2>0  flips 3  flushes 2  oracle agreement 0.93
+seed   11  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>1>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 40  flushes 35  oracle agreement 0.96
+seed   12  success 0  progress 0.00  time 8.6s  experts 0>2>0  flips 2  flushes 2  oracle agreement 0.96
+seed   13  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 42  flushes 34  oracle agreement 0.98
+seed   14  success 0  progress 0.00  time 11.0s  experts 0>2>0>2>1  flips 4  flushes 4  oracle agreement 0.80
+seed   15  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 26  flushes 14  oracle agreement 0.99
+seed   16  success 0  progress 0.00  time 20.2s  experts 0>2>0>2>0>2>1  flips 8  flushes 6  oracle agreement 0.86
+seed   17  success 0  progress 0.00  time 8.9s  experts 0>2>0  flips 2  flushes 2  oracle agreement 0.94
+seed   18  success 0  progress 0.00  time 180.0s  experts 0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 42  flushes 42  oracle agreement 0.97
+seed   19  success 0  progress 0.10  time 180.0s  experts 0>2>0>2>0>1>2>1>2>1>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0>2>0  flips 46  flushes 46  oracle agreement 0.96
+oracle agreement 0.938
+router timelines in top1_moe_act/modelv3/traces/r1_020000_ens01_A
+success 0.000  progress 0.020  unstable 0.000  time_to_success nans  tracking 0.1 mm
+wrote top1_moe_act/modelv3/runs/r1_020000_ens01_A.json

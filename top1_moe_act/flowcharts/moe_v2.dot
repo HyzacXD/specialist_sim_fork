@@ -1,0 +1,27 @@
+digraph MoE_v2 {
+  rankdir=TB;
+  bgcolor="white";
+  splines=true;
+  nodesep=0.6;
+  ranksep=0.7;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=16, margin="0.16,0.10"];
+
+  title [label="MoE v2  (temporal GRU router)  -  simple", shape=plaintext, fontsize=24, fontname="Helvetica-Bold", style=""];
+  subtitle [label="Everything identical to MoE v1 except the orange router box", shape=plaintext, fontsize=13, fontcolor="#555555", style=""];
+
+  inputs [label="Inputs\n2 wrist cameras  +  16-dim state (both hands)", fillcolor="#dbeafe", color="#2563eb"];
+  vision [label="DINOv2 vision encoder (frozen)\n-> 1,352 patch tokens", fillcolor="#dcfce7", color="#16a34a"];
+  shared [label="Shared encoder (4 layers)\n-> 1,357 tokens  (incl. train-only CVAE latent)", fillcolor="#ede9fe", color="#7c3aed"];
+  summary [label="Router summary (2,048-dim)\nrouter readout tokens + state token", fillcolor="#ffedd5", color="#ea580c"];
+  router [label="MoE v2 ROUTER: GRU over time\nsummary -> 2-layer GRU -> 3 expert logits\n(hidden state carried across frames)", fillcolor="#ffedd5", color="#ea580c", penwidth=3];
+  dispatch [label="Pick ONE expert (hard Top-1)\nargmax at eval, ground truth in training", fillcolor="#fee2e2", color="#dc2626"];
+  experts [label="1 of 3 expert decoders\npickup  |  sort uncrossed  |  sort crossed", fillcolor="#ccfbf1", color="#0d9488"];
+  out [label="Action chunk (100 x 16)\nexecute first 20 steps, then replan", fillcolor="#fef9c3", color="#ca8a04"];
+
+  title -> subtitle [style=invis];
+  subtitle -> inputs [style=invis];
+  inputs -> vision -> shared;
+  shared -> summary [label="readouts"];
+  summary -> router -> dispatch -> experts -> out;
+  shared -> experts [label="enc_memory", color="#7c3aed"];
+}
